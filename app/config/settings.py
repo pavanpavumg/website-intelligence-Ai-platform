@@ -1,17 +1,18 @@
+from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
     # AI Models
-    OPENAI_API_KEY: str = ""
-    ANTHROPIC_API_KEY: str = ""
+    OPENAI_API_KEY: SecretStr = SecretStr("")
+    ANTHROPIC_API_KEY: SecretStr = SecretStr("")
 
     # Crawling
-    FIRECRAWL_API_KEY: str = ""
+    FIRECRAWL_API_KEY: SecretStr = SecretStr("")
 
     # Search
-    SERPER_API_KEY: str = ""
-    TAVILY_API_KEY: str = ""
+    SERPER_API_KEY: SecretStr = SecretStr("")
+    TAVILY_API_KEY: SecretStr = SecretStr("")
 
     # Application
     APP_NAME: str = "Website Intelligence Platform"

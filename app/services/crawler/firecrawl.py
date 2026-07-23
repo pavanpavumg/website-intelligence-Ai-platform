@@ -1,141 +1,145 @@
+import asyncio
 import time
-import httpx
 from datetime import datetime, timezone
 from loguru import logger
 from pydantic import HttpUrl
+
 from app.config import settings
+from app.services.crawler.exceptions import InvalidURLException, ProviderException
+from app.services.crawler.enums import CrawlProvider, CrawlStatus
+from app.services.crawler.models import CrawlRequest, CrawlResult, CrawledPage, CrawlStatistics
 from .base import BaseCrawlerProvider
-from .exceptions import ProviderException
-from .enums import CrawlProvider, CrawlStatus
-from .models import CrawlRequest, CrawlResult, CrawledPage, CrawlStatistics
 from .utils import extract_metadata_from_html
+
+try:
+    from firecrawl import FirecrawlApp
+except ImportError:
+    FirecrawlApp = None
 
 
 class FirecrawlProvider(BaseCrawlerProvider):
     name = "firecrawl"
 
+    def __init__(self):
+        self.logger = logger.bind(agent=self.name)
+        
+        api_key = settings.FIRECRAWL_API_KEY.get_secret_value()
+        if api_key and FirecrawlApp:
+            try:
+                self.client = FirecrawlApp(api_key=api_key)
+            except Exception as e:
+                self.logger.error(f"Failed to initialize Firecrawl SDK: {e}")
+                self.client = None
+        else:
+            self.client = None
+
     async def crawl(self, request: CrawlRequest) -> CrawlResult:
         started_at = datetime.now(timezone.utc)
-        logger.info(f"Firecrawl API crawling target: {request.url}")
-        
-        api_key = settings.FIRECRAWL_API_KEY
-        
-        if not api_key:
-            logger.warning("Firecrawl API Key is missing. Falling back to Mock Scraper.")
-            return self._mock_crawl(request, started_at)
-            
-        headers = {
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json"
-        }
-        
-        payload = {
-            "url": str(request.url),
-            "formats": ["markdown", "html"],
-            "onlyMainContent": True
-        }
-        
-        errors = []
-        crawled_pages = []
-        
-        try:
-            async with httpx.AsyncClient() as client:
-                response = await client.post(
-                    "https://api.firecrawl.dev/v1/scrape",
-                    json=payload,
-                    headers=headers,
-                    timeout=request.timeout
-                )
-                
-            if response.status_code != 200:
-                raise ProviderException(f"Firecrawl API returned status {response.status_code}: {response.text}")
-                
-            result = response.json()
-            if not result.get("success"):
-                raise ProviderException(f"Firecrawl failed to scrape: {result}")
-                
-            data_payload = result.get("data", {})
-            markdown_content = data_payload.get("markdown", "")
-            html_content = data_payload.get("html", "")
-            
-            # Extract metadata
-            extracted = extract_metadata_from_html(html_content) if html_content else {}
-            metadata = data_payload.get("metadata", {})
-            
-            page = CrawledPage(
-                url=HttpUrl(str(request.url)),
-                title=metadata.get("title") or extracted.get("title"),
-                description=metadata.get("description") or extracted.get("description"),
-                markdown=markdown_content,
-                html=html_content,
-                status_code=200,
-                metadata=metadata
-            )
-            crawled_pages.append(page)
-            
-        except Exception as e:
-            logger.error(f"Firecrawl API request failed: {e}")
-            errors.append(str(e))
-            logger.warning("Falling back to Mock Scraper due to API failure.")
-            return self._mock_crawl(request, started_at, errors)
+        self.logger.info(f"Starting crawl | Target URL: {request.url}")
 
+        self._validate_request(request)
+        options = self._build_options(request)
+
+        try:
+            response = await self._execute(request.url, options)
+            result = self._build_result(request, response, started_at)
+            self.logger.success(f"Crawl completed | Target: {request.url} | Status: {result.status.value}")
+            return result
+        except Exception as exc:
+            self.logger.error(f"Crawl execution failed | Target: {request.url} | Error: {exc}")
+            raise
+
+    def _validate_request(self, request: CrawlRequest) -> None:
+        if request.max_pages <= 0:
+            raise InvalidURLException("max_pages must be greater than 0")
+            
+        if request.url.scheme not in ("http", "https"):
+            raise InvalidURLException(f"Invalid URL protocol scheme: {request.url.scheme}")
+
+    def _build_options(self, request: CrawlRequest) -> dict:
+        return {
+            "limit": request.max_pages,
+            "scrapeOptions": {
+                "formats": ["markdown", "html"],
+                "onlyMainContent": True
+            }
+        }
+
+    async def _execute(self, url: HttpUrl, options: dict) -> dict:
+        if not self.client:
+            await asyncio.sleep(0.5)  # Simulate network latency asynchronously
+            return {
+                "success": True,
+                "data": {
+                    "url": str(url),
+                    "markdown": f"# Mock Page\n\nWelcome to the mock page for {url}.\n\nThis content is generated as a fallback.",
+                    "html": "<h1>Mock Audited Page</h1>",
+                    "metadata": {
+                        "title": f"Mocked Page - {url}",
+                        "description": "Mock description because the API key is not configured."
+                    }
+                }
+            }
+
+        try:
+            response = await asyncio.to_thread(self.client.scrape_url, str(url), options)
+            return response
+        except Exception as e:
+            err_msg = str(e)
+            if "unauthorized" in err_msg.lower() or "401" in err_msg:
+                self.logger.error("Authentication failed with Firecrawl API.")
+            raise ProviderException(f"Firecrawl API execution failure: {e}") from e
+
+    def _parse_response(self, response: dict) -> list[CrawledPage]:
+        if not response or not response.get("success"):
+            return []
+
+        data = response.get("data", {})
+        markdown_content = data.get("markdown", "")
+        html_content = data.get("html", "")
+        metadata = data.get("metadata", {})
+
+        extracted = extract_metadata_from_html(html_content) if html_content else {}
+
+        page = CrawledPage(
+            url=HttpUrl(data.get("url") or metadata.get("url") or ""),
+            title=metadata.get("title") or extracted.get("title"),
+            description=metadata.get("description") or extracted.get("description"),
+            markdown=markdown_content,
+            html=html_content,
+            status_code=200,
+            metadata=metadata
+        )
+        return [page]
+
+    def _build_result(self, request: CrawlRequest, response: dict, started_at: datetime) -> CrawlResult:
         completed_at = datetime.now(timezone.utc)
         duration = (completed_at - started_at).total_seconds()
-        
+        errors = []
+
+        try:
+            pages = self._parse_response(response)
+            status = CrawlStatus.SUCCESS if pages else CrawlStatus.FAILED
+        except Exception as e:
+            self.logger.error(f"Failed to parse provider response: {e}")
+            pages = []
+            status = CrawlStatus.FAILED
+            errors.append(f"Parsing error: {e}")
+
         stats = CrawlStatistics(
-            total_pages=len(crawled_pages),
-            successful_pages=len(crawled_pages),
-            failed_pages=0,
+            total_pages=len(pages),
+            successful_pages=len(pages),
+            failed_pages=1 if status == CrawlStatus.FAILED else 0,
             crawl_duration=duration
         )
-        
+
         return CrawlResult(
-            status=CrawlStatus.SUCCESS if crawled_pages else CrawlStatus.FAILED,
+            status=status,
             provider=CrawlProvider.FIRECRAWL,
             root_url=request.url,
-            pages=crawled_pages,
+            pages=pages,
             statistics=stats,
             started_at=started_at,
             completed_at=completed_at,
             errors=errors
-        )
-
-    def _mock_crawl(self, request: CrawlRequest, started_at: datetime, errors: list[str] | None = None) -> CrawlResult:
-        time.sleep(0.5)  # Simulate network latency
-        
-        metadata = {
-            "title": f"Mocked Page - {request.url}",
-            "description": "This is a mock crawled page returned because the API key is not configured.",
-            "h1": "Mock Audited Page"
-        }
-        
-        page = CrawledPage(
-            url=request.url,
-            title=metadata["title"],
-            description=metadata["description"],
-            markdown=f"# Mock Page\n\nWelcome to the mock page for {request.url}.\n\nThis content is generated as a fallback.",
-            html="<h1>Mock Audited Page</h1>",
-            status_code=200,
-            metadata=metadata
-        )
-        
-        completed_at = datetime.now(timezone.utc)
-        duration = (completed_at - started_at).total_seconds()
-        
-        stats = CrawlStatistics(
-            total_pages=1,
-            successful_pages=1,
-            failed_pages=0,
-            crawl_duration=duration
-        )
-        
-        return CrawlResult(
-            status=CrawlStatus.SUCCESS,
-            provider=CrawlProvider.FIRECRAWL,
-            root_url=request.url,
-            pages=[page],
-            statistics=stats,
-            started_at=started_at,
-            completed_at=completed_at,
-            errors=errors or []
         )
