@@ -7,3 +7,28 @@
 2026-07-22 17:48:19 | INFO | StorageManager | Initializing storage directory structure...
 2026-07-22 17:48:19 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
 2026-07-22 17:48:19 | INFO | System | Platform initialized. Ready for operations.
+2026-07-23 11:34:18 | INFO | WebCrawlerAgent | Starting WebCrawlerAgent
+2026-07-23 11:34:18 | INFO | System | Firecrawl crawling target: https://google.com
+2026-07-23 11:34:18 | WARNING | System | Firecrawl API Key is missing. Falling back to Mock Scraper.
+2026-07-23 11:34:18 | ERROR | System | Failed to save crawl cache: Object of type datetime is not JSON serializable
+2026-07-23 11:34:18 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.52s
+2026-07-23 11:35:16 | INFO | WebCrawlerAgent | Starting WebCrawlerAgent
+2026-07-23 11:35:16 | INFO | System | Cache hit for crawl target: https://google.com
+2026-07-23 11:35:16 | WARNING | System | Failed to load crawl cache: 1 validation error for CrawlerOutput
+  Invalid JSON: EOF while parsing a value at line 4 column 15 [type=json_invalid, input_value='{\n  "status": "success"...95103,\n  "timestamp": ', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid
+2026-07-23 11:35:16 | INFO | System | Firecrawl crawling target: https://google.com
+2026-07-23 11:35:16 | WARNING | System | Firecrawl API Key is missing. Falling back to Mock Scraper.
+2026-07-23 11:35:17 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_4b1e5a8adbf7eea5325214c07169e096.json
+2026-07-23 11:35:17 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.53s
+2026-07-23 11:35:28 | INFO | WebCrawlerAgent | Starting WebCrawlerAgent
+2026-07-23 11:35:28 | INFO | System | Cache hit for crawl target: https://google.com
+2026-07-23 11:35:28 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.02s
+2026-07-23 11:37:02 | INFO | WebCrawlerAgent | Starting WebCrawlerAgent
+2026-07-23 11:37:02 | INFO | System | Firecrawl API crawling target: https://google.com/
+2026-07-23 11:37:02 | WARNING | System | Firecrawl API Key is missing. Falling back to Mock Scraper.
+2026-07-23 11:37:02 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_e6419c575cc6ede2bf9bbf19d955b8fc.json
+2026-07-23 11:37:02 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.52s
+2026-07-23 11:37:12 | INFO | WebCrawlerAgent | Starting WebCrawlerAgent
+2026-07-23 11:37:12 | INFO | System | Cache hit for crawl target: https://google.com/
+2026-07-23 11:37:12 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.01s

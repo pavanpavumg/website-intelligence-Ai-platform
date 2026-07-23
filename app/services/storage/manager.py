@@ -62,13 +62,13 @@ class StorageManager:
     # Pydantic model serialization integration
     def save_model(self, path: Path, model: BaseModel) -> Path:
         """Serialize and save a Pydantic model to a JSON file."""
-        data = ModelSerializer.to_dict(model)
-        return self.save_json(path, data)
+        json_str = ModelSerializer.to_json(model)
+        return self.save_text(path, json_str)
 
     def load_model(self, path: Path, model_class: Type[ModelVar]) -> ModelVar:
         """Load and deserialize a JSON file into a Pydantic model."""
-        data = self.load_json(path)
-        return ModelSerializer.from_dict(model_class, data)
+        json_str = self.load_text(path)
+        return ModelSerializer.from_json(model_class, json_str)
 
 
 # Expose a default instance of the StorageManager
