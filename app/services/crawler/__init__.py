@@ -1,4 +1,4 @@
-from .base import BaseCrawlerProvider
+from .manager import CrawlerManager, crawler_manager
 from .enums import CrawlProvider, CrawlStatus, CrawlStrategy
 from .models import (
     CrawlRequest,
@@ -12,10 +12,10 @@ from .exceptions import (
     CrawlFailedException,
     ProviderException,
 )
-from .manager import CrawlerManager, crawler_manager
 
 __all__ = [
-    "BaseCrawlerProvider",
+    "CrawlerManager",
+    "crawler_manager",
     "CrawlProvider",
     "CrawlStatus",
     "CrawlStrategy",
@@ -27,6 +27,4 @@ __all__ = [
     "InvalidURLException",
     "CrawlFailedException",
     "ProviderException",
-    "CrawlerManager",
-    "crawler_manager",
 ]

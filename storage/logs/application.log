@@ -40,3 +40,8 @@
 2026-07-23 11:44:36 | SUCCESS | firecrawl | Crawl completed | Target: https://google.com/ | Status: success
 2026-07-23 11:44:36 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_e6419c575cc6ede2bf9bbf19d955b8fc.json
 2026-07-23 11:44:36 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.52s
+2026-07-23 12:04:56 | INFO | WebCrawlerAgent | Starting WebCrawlerAgent
+2026-07-23 12:04:56 | INFO | CrawlerManager | Starting crawl for https://google.com/
+2026-07-23 12:04:56 | INFO | System | Cache hit for crawl target: https://google.com/
+2026-07-23 12:04:56 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://google.com/
+2026-07-23 12:04:56 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.04s
