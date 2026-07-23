@@ -1,0 +1,9 @@
+2026-07-22 17:00:52 | INFO | TestAgent | This is a test message
+2026-07-22 17:00:52 | SUCCESS | TestAgent | This is a success message
+2026-07-22 17:02:34 | INFO | TestAgent | Test log works!
+2026-07-22 17:30:19 | INFO | DemoCrawler | Starting DemoCrawler
+2026-07-22 17:30:19 | SUCCESS | DemoCrawler | DemoCrawler completed in 0.00s
+2026-07-22 17:48:19 | INFO | System | Initializing Website Intelligence Platform...
+2026-07-22 17:48:19 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-22 17:48:19 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-22 17:48:19 | INFO | System | Platform initialized. Ready for operations.

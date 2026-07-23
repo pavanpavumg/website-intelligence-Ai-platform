@@ -1,0 +1,40 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path.cwd()
+
+STORAGE = PROJECT_ROOT / "storage"
+
+CACHE = STORAGE / "cache"
+
+CRAWLS = STORAGE / "crawls"
+RAW_CRAWLS = CRAWLS / "raw"
+PROCESSED_CRAWLS = CRAWLS / "processed"
+CRAWL_METADATA = CRAWLS / "metadata"
+
+REPORTS = STORAGE / "reports"
+
+PDF_REPORTS = REPORTS / "pdf"
+MARKDOWN_REPORTS = REPORTS / "markdown"
+JSON_REPORTS = REPORTS / "json"
+
+LOGS = STORAGE / "logs"
+
+TEMP = STORAGE / "temp"
+
+EXPORTS = STORAGE / "exports"
+
+BACKUPS = STORAGE / "backups"
+
+ALL_DIRECTORIES = (
+    CACHE,
+    RAW_CRAWLS,
+    PROCESSED_CRAWLS,
+    CRAWL_METADATA,
+    PDF_REPORTS,
+    MARKDOWN_REPORTS,
+    JSON_REPORTS,
+    LOGS,
+    TEMP,
+    EXPORTS,
+    BACKUPS,
+)
