@@ -436,3 +436,1720 @@
 2026-07-24 11:01:38 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
 2026-07-24 11:01:38 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
 2026-07-24 11:01:38 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 12:41:21 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 12:41:21 | INFO | System | CompetitorDiscoveryAgent started [e3b301d0-5fe9-4738-aab1-072685cff49f]
+2026-07-24 12:41:21 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 12:41:21 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 12:41:21 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 12:41:21 | SUCCESS | System | Discovery completed [e3b301d0-5fe9-4738-aab1-072685cff49f]
+2026-07-24 12:41:21 | INFO | web_crawler | Starting web_crawler
+2026-07-24 12:41:21 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 12:41:21 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 12:41:21 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 12:41:21 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 12:41:21 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 12:41:21 | SUCCESS | web_crawler | web_crawler completed in 0.03s
+2026-07-24 12:41:21 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 12:41:21 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 12:41:21 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 12:41:21 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2616242305600'>
+2026-07-24 12:41:21 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 12:41:22 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 12:41:22 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 12:41:22 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 12:41:22 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 12:46:45 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 12:46:45 | INFO | System | CompetitorDiscoveryAgent started [9e7f94ed-aa17-4da7-8209-0a2a1d8a0c39]
+2026-07-24 12:46:45 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 12:46:45 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 12:46:45 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 12:46:45 | SUCCESS | System | Discovery completed [9e7f94ed-aa17-4da7-8209-0a2a1d8a0c39]
+2026-07-24 12:46:45 | INFO | web_crawler | Starting web_crawler
+2026-07-24 12:46:45 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 12:46:45 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 12:46:45 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 12:46:45 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 12:46:45 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 12:46:45 | SUCCESS | web_crawler | web_crawler completed in 0.00s
+2026-07-24 12:46:45 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 12:46:45 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 12:46:45 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 12:46:45 | INFO | System | Extracting website snapshot
+2026-07-24 12:46:45 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 12:46:45 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2273147884880'>
+2026-07-24 12:46:45 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 12:46:45 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 12:46:45 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 12:46:45 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 12:46:45 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 13:00:26 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 13:00:26 | INFO | System | CompetitorDiscoveryAgent started [2b9ff66d-1b14-4bcc-b4c9-e920c0c76e3f]
+2026-07-24 13:00:26 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:00:26 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:00:26 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:00:26 | SUCCESS | System | Discovery completed [2b9ff66d-1b14-4bcc-b4c9-e920c0c76e3f]
+2026-07-24 13:00:26 | INFO | web_crawler | Starting web_crawler
+2026-07-24 13:00:26 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 13:00:26 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:00:26 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 13:00:26 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 13:00:26 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 13:00:26 | SUCCESS | web_crawler | web_crawler completed in 0.00s
+2026-07-24 13:00:26 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:00:26 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:00:26 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:00:26 | INFO | System | Extracting website snapshot
+2026-07-24 13:00:26 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 13:00:26 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2963144401280'>
+2026-07-24 13:00:26 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 13:00:26 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:00:26 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 13:00:26 | INFO | System | Extracting business features from example.com
+2026-07-24 13:00:26 | SUCCESS | System | 4 features detected
+2026-07-24 13:00:26 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 13:00:26 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 13:05:54 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 13:05:54 | INFO | System | CompetitorDiscoveryAgent started [9aa441e4-6015-4090-9edc-1a26913b1fcf]
+2026-07-24 13:05:54 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:05:54 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:05:54 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:05:54 | SUCCESS | System | Discovery completed [9aa441e4-6015-4090-9edc-1a26913b1fcf]
+2026-07-24 13:05:54 | INFO | web_crawler | Starting web_crawler
+2026-07-24 13:05:54 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 13:05:54 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:05:54 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 13:05:54 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 13:05:54 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 13:05:54 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 13:05:54 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:05:54 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:05:54 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:05:54 | INFO | System | Extracting website snapshot
+2026-07-24 13:05:54 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 13:05:54 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2316977678496'>
+2026-07-24 13:05:54 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 13:05:54 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:05:54 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 13:05:54 | INFO | System | Extracting business features from example.com
+2026-07-24 13:05:54 | SUCCESS | System | 4 features detected
+2026-07-24 13:05:54 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 13:05:54 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 13:05:54 | INFO | System | Detecting technologies for example.com
+2026-07-24 13:05:54 | SUCCESS | System | 3 technologies detected
+2026-07-24 13:10:22 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 13:10:22 | INFO | System | CompetitorDiscoveryAgent started [b871a3a8-85eb-4b56-ac8a-9a7ca63e4025]
+2026-07-24 13:10:22 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:10:22 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:10:22 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:10:22 | SUCCESS | System | Discovery completed [b871a3a8-85eb-4b56-ac8a-9a7ca63e4025]
+2026-07-24 13:10:23 | INFO | web_crawler | Starting web_crawler
+2026-07-24 13:10:23 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 13:10:23 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:10:23 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 13:10:23 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 13:10:23 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 13:10:23 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-24 13:10:23 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:10:23 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:10:23 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:10:23 | INFO | System | Extracting website snapshot
+2026-07-24 13:10:23 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 13:10:23 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1499765863968'>
+2026-07-24 13:10:23 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 13:10:23 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:10:23 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 13:10:23 | INFO | System | Extracting business features from example.com
+2026-07-24 13:10:23 | SUCCESS | System | 4 features detected
+2026-07-24 13:10:23 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 13:10:23 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 13:10:23 | INFO | System | Analyzing SEO for example.com
+2026-07-24 13:10:23 | SUCCESS | System | SEO Score = 59
+2026-07-24 13:10:23 | INFO | System | Detecting technologies for example.com
+2026-07-24 13:10:23 | SUCCESS | System | 3 technologies detected
+2026-07-24 13:12:51 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 13:12:51 | INFO | System | CompetitorDiscoveryAgent started [26e8f894-4aa6-4eda-9d7b-7a0b0744b68b]
+2026-07-24 13:12:51 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:12:51 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:12:51 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:12:51 | SUCCESS | System | Discovery completed [26e8f894-4aa6-4eda-9d7b-7a0b0744b68b]
+2026-07-24 13:12:51 | INFO | web_crawler | Starting web_crawler
+2026-07-24 13:12:51 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 13:12:51 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:12:51 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 13:12:51 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 13:12:51 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 13:12:51 | SUCCESS | web_crawler | web_crawler completed in 0.00s
+2026-07-24 13:12:51 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 13:12:51 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:12:51 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:12:51 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:12:51 | INFO | System | Extracting website snapshot
+2026-07-24 13:12:51 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 13:12:51 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2449678155744'>
+2026-07-24 13:12:51 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 13:12:51 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:12:51 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 13:12:51 | INFO | System | Extracting business features from example.com
+2026-07-24 13:12:51 | SUCCESS | System | 4 features detected
+2026-07-24 13:12:51 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 13:12:51 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 13:12:51 | INFO | System | Analyzing SEO for example.com
+2026-07-24 13:12:51 | SUCCESS | System | SEO Score = 59
+2026-07-24 13:12:51 | INFO | System | Detecting technologies for example.com
+2026-07-24 13:12:51 | SUCCESS | System | 3 technologies detected
+2026-07-24 13:15:12 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 13:15:12 | INFO | System | CompetitorDiscoveryAgent started [481f1832-d356-40e6-8f5c-a5d7f013ca8e]
+2026-07-24 13:15:12 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:15:12 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:15:12 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:15:12 | SUCCESS | System | Discovery completed [481f1832-d356-40e6-8f5c-a5d7f013ca8e]
+2026-07-24 13:15:12 | INFO | web_crawler | Starting web_crawler
+2026-07-24 13:15:12 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 13:15:12 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:15:12 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 13:15:12 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 13:15:12 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 13:15:12 | SUCCESS | web_crawler | web_crawler completed in 0.00s
+2026-07-24 13:15:12 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 13:15:12 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 13:15:12 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 13:15:12 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 13:15:12 | INFO | System | Extracting website snapshot
+2026-07-24 13:15:12 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 13:15:12 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='3130115935504'>
+2026-07-24 13:15:12 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 13:15:12 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 13:15:12 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 13:15:12 | INFO | System | Extracting business features from example.com
+2026-07-24 13:15:12 | SUCCESS | System | 4 features detected
+2026-07-24 13:15:12 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 13:15:12 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 13:15:12 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 13:15:12 | SUCCESS | System | Report generated successfully.
+2026-07-24 13:15:12 | INFO | System | Analyzing SEO for example.com
+2026-07-24 13:15:12 | SUCCESS | System | SEO Score = 59
+2026-07-24 13:15:12 | INFO | System | Detecting technologies for example.com
+2026-07-24 13:15:12 | SUCCESS | System | 3 technologies detected
+2026-07-24 14:44:03 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 14:44:03 | INFO | System | CompetitorDiscoveryAgent started [e5f0090e-4150-49c3-976a-78ec9d0ffe09]
+2026-07-24 14:44:03 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 14:44:03 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 14:44:03 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 14:44:03 | SUCCESS | System | Discovery completed [e5f0090e-4150-49c3-976a-78ec9d0ffe09]
+2026-07-24 14:44:03 | INFO | web_crawler | Starting web_crawler
+2026-07-24 14:44:03 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 14:44:03 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 14:44:03 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 14:44:03 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 14:44:03 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 14:44:03 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 14:44:03 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 14:44:03 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 14:44:03 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 14:44:03 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 14:44:03 | INFO | System | Extracting website snapshot
+2026-07-24 14:44:03 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 14:44:04 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2417412010592'>
+2026-07-24 14:44:04 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 14:44:04 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 14:44:04 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 14:44:04 | INFO | System | Extracting business features from example.com
+2026-07-24 14:44:04 | SUCCESS | System | 4 features detected
+2026-07-24 14:44:04 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 14:44:04 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 14:44:04 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 14:44:04 | SUCCESS | System | Report generated successfully.
+2026-07-24 14:44:04 | INFO | System | Analyzing SEO for example.com
+2026-07-24 14:44:04 | SUCCESS | System | SEO Score = 59
+2026-07-24 14:44:04 | INFO | System | Detecting technologies for example.com
+2026-07-24 14:44:04 | SUCCESS | System | 3 technologies detected
+2026-07-24 14:45:09 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 14:45:09 | INFO | System | CompetitorDiscoveryAgent started [8394ead3-5976-4412-a70b-d1e1314cca63]
+2026-07-24 14:45:09 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 14:45:09 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 14:45:09 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 14:45:09 | SUCCESS | System | Discovery completed [8394ead3-5976-4412-a70b-d1e1314cca63]
+2026-07-24 14:45:09 | INFO | web_crawler | Starting web_crawler
+2026-07-24 14:45:09 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 14:45:09 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 14:45:09 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 14:45:09 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 14:45:09 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 14:45:09 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-24 14:45:09 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 14:45:09 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 14:45:10 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 14:45:10 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 14:45:10 | INFO | System | Extracting website snapshot
+2026-07-24 14:45:10 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 14:45:10 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2476826574000'>
+2026-07-24 14:45:10 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 14:45:10 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 14:45:10 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 14:45:10 | INFO | System | Extracting business features from example.com
+2026-07-24 14:45:10 | SUCCESS | System | 4 features detected
+2026-07-24 14:45:10 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 14:45:10 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 14:45:10 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 14:45:10 | SUCCESS | System | Report generated successfully.
+2026-07-24 14:45:10 | INFO | System | Analyzing SEO for example.com
+2026-07-24 14:45:10 | SUCCESS | System | SEO Score = 59
+2026-07-24 14:45:10 | INFO | System | Detecting technologies for example.com
+2026-07-24 14:45:10 | SUCCESS | System | 3 technologies detected
+2026-07-24 14:45:28 | INFO | System | Running local development web server...
+2026-07-24 14:45:28 | INFO | System | Starting Website Intelligence Platform
+2026-07-24 14:45:28 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-24 14:45:28 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-24 14:47:16 | INFO | web_crawler | Starting web_crawler
+2026-07-24 14:47:16 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 14:47:16 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 14:47:16 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 14:47:16 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 14:47:16 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 14:47:16 | SUCCESS | web_crawler | web_crawler completed in 0.03s
+2026-07-24 14:47:18 | INFO | web_crawler | Starting web_crawler
+2026-07-24 14:47:18 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 14:47:18 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 14:47:18 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 14:47:19 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 14:47:19 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 14:47:19 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-24 14:47:37 | INFO | System | Incoming discovery request https://example.com/
+2026-07-24 14:47:37 | INFO | System | CompetitorDiscoveryAgent started [13f5c027-f248-41ec-b8cf-6186ab8d32d6]
+2026-07-24 14:47:37 | INFO | System | Starting competitor discovery for https://example.com/
+2026-07-24 14:47:37 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 14:47:37 | SUCCESS | System | Validated 3 competitors in 0.00s
+2026-07-24 14:47:37 | SUCCESS | System | Discovery completed [13f5c027-f248-41ec-b8cf-6186ab8d32d6]
+2026-07-24 15:00:56 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:00:56 | INFO | System | CompetitorDiscoveryAgent started [faad3a52-684d-4cdb-ba7e-6ba38f326772]
+2026-07-24 15:00:56 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:00:56 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:00:56 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:00:56 | SUCCESS | System | Discovery completed [faad3a52-684d-4cdb-ba7e-6ba38f326772]
+2026-07-24 15:00:56 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:00:56 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:00:56 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:00:56 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:00:56 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:00:56 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:00:56 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:00:56 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:00:56 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:00:56 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:00:56 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:00:56 | INFO | System | Extracting website snapshot
+2026-07-24 15:00:56 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:00:56 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2181688670688'>
+2026-07-24 15:00:56 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:00:56 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:00:56 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:00:56 | INFO | System | Extracting business features from example.com
+2026-07-24 15:00:56 | SUCCESS | System | 4 features detected
+2026-07-24 15:00:56 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:00:56 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:00:56 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:00:56 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:00:56 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:00:56 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:00:56 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:00:56 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:22:15 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:22:15 | INFO | System | CompetitorDiscoveryAgent started [7e5e2e8c-c76f-42ba-968d-571a45393ec3]
+2026-07-24 15:22:15 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:22:15 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:22:15 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:22:15 | SUCCESS | System | Discovery completed [7e5e2e8c-c76f-42ba-968d-571a45393ec3]
+2026-07-24 15:22:15 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:22:15 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:22:15 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:22:15 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:22:15 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:22:15 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:22:15 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:22:15 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:22:15 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:22:15 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:22:15 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:22:15 | INFO | System | Extracting website snapshot
+2026-07-24 15:22:15 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:22:15 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2129337072816'>
+2026-07-24 15:22:15 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:22:15 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:22:15 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:22:15 | INFO | System | Extracting business features from example.com
+2026-07-24 15:22:15 | SUCCESS | System | 4 features detected
+2026-07-24 15:22:15 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:22:15 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:22:15 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:22:15 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:22:15 | INFO | System | Extracting website snapshot
+2026-07-24 15:22:15 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:22:15 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:22:15 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:22:15 | INFO | System | Extracting website snapshot
+2026-07-24 15:22:15 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:22:15 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:22:15 | INFO | System | Extracting business features from target.com
+2026-07-24 15:22:15 | SUCCESS | System | 1 features detected
+2026-07-24 15:22:15 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:22:15 | SUCCESS | System | 2 features detected
+2026-07-24 15:22:15 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:22:15 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:22:15 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:22:15 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:22:15 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:22:15 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:22:15 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:22:15 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:22:15 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:22:15 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:22:15 | INFO | System | Executing ComparisonStep
+2026-07-24 15:22:15 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:22:15 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:22:15 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:22:15 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:22:15 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:22:15 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:22:15 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:23:22 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:23:22 | INFO | System | CompetitorDiscoveryAgent started [8891c2f4-298e-421e-9e5a-93504ae88a46]
+2026-07-24 15:23:22 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:23:22 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:23:22 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:23:22 | SUCCESS | System | Discovery completed [8891c2f4-298e-421e-9e5a-93504ae88a46]
+2026-07-24 15:23:22 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:23:22 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:23:22 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:23:22 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:23:22 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:23:22 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:23:22 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:23:22 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:23:22 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:23:22 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:23:22 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:23:22 | INFO | System | Extracting website snapshot
+2026-07-24 15:23:22 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:23:22 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1975279615440'>
+2026-07-24 15:23:22 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:23:22 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:23:22 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:23:22 | INFO | System | Extracting business features from example.com
+2026-07-24 15:23:23 | SUCCESS | System | 4 features detected
+2026-07-24 15:23:23 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:23:23 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:23:23 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:23:23 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:23:23 | INFO | System | Extracting website snapshot
+2026-07-24 15:23:23 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:23:23 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:23:23 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:23:23 | INFO | System | Extracting website snapshot
+2026-07-24 15:23:23 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:23:23 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:23:23 | INFO | System | Extracting business features from target.com
+2026-07-24 15:23:23 | SUCCESS | System | 1 features detected
+2026-07-24 15:23:23 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:23:23 | SUCCESS | System | 2 features detected
+2026-07-24 15:23:23 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:23:23 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:23:23 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:23:23 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:23:23 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:23:23 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:23:23 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:23:23 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:23:23 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:23:23 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:23:23 | INFO | System | Executing ComparisonStep
+2026-07-24 15:23:23 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:23:23 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:23:23 | INFO | System | Generating report for https://target.com
+2026-07-24 15:23:23 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:23:23 | SUCCESS | System | Analysis completed.
+2026-07-24 15:23:23 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:23:23 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:23:23 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:23:23 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:23:23 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:23:23 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:24:47 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:24:47 | INFO | System | CompetitorDiscoveryAgent started [2ed857ab-c54e-4390-a1c9-617811604bc6]
+2026-07-24 15:24:47 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:24:47 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:24:47 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:24:47 | SUCCESS | System | Discovery completed [2ed857ab-c54e-4390-a1c9-617811604bc6]
+2026-07-24 15:24:47 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:24:47 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:24:47 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:24:47 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:24:47 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:24:47 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:24:47 | SUCCESS | web_crawler | web_crawler completed in 0.04s
+2026-07-24 15:24:47 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:24:47 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:24:47 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:24:47 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:24:47 | INFO | System | Extracting website snapshot
+2026-07-24 15:24:47 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:24:47 | INFO | System | Crawling https://example.com
+2026-07-24 15:24:47 | INFO | System | Cache hit https://example.com
+2026-07-24 15:24:48 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1691531362912'>
+2026-07-24 15:24:48 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:24:48 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:24:48 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:24:48 | INFO | System | Extracting business features from example.com
+2026-07-24 15:24:48 | SUCCESS | System | 4 features detected
+2026-07-24 15:24:48 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:24:48 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:24:48 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:24:48 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:24:48 | INFO | System | Extracting website snapshot
+2026-07-24 15:24:48 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:24:48 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:24:48 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:24:48 | INFO | System | Extracting website snapshot
+2026-07-24 15:24:48 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:24:48 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:24:48 | INFO | System | Extracting business features from target.com
+2026-07-24 15:24:48 | SUCCESS | System | 1 features detected
+2026-07-24 15:24:48 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:24:48 | SUCCESS | System | 2 features detected
+2026-07-24 15:24:48 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:24:48 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:24:48 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:24:48 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:24:48 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:24:48 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:24:48 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:24:48 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:24:48 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:24:48 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:24:48 | INFO | System | Executing ComparisonStep
+2026-07-24 15:24:48 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:24:48 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:24:48 | INFO | System | Generating report for https://target.com
+2026-07-24 15:24:48 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:24:48 | SUCCESS | System | Analysis completed.
+2026-07-24 15:24:48 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:24:48 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:24:48 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:24:48 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:24:48 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:24:48 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:27:39 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:27:39 | INFO | System | CompetitorDiscoveryAgent started [14fb5738-37ff-47e8-8695-431b7a5d9348]
+2026-07-24 15:27:39 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:27:39 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:27:39 | SUCCESS | System | Validated 2 competitors in 0.01s
+2026-07-24 15:27:39 | SUCCESS | System | Discovery completed [14fb5738-37ff-47e8-8695-431b7a5d9348]
+2026-07-24 15:27:39 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:27:39 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:27:39 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:27:39 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:27:39 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:27:39 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:27:39 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-24 15:27:39 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:27:39 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:27:39 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:27:39 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:27:40 | INFO | System | Extracting website snapshot
+2026-07-24 15:27:40 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:27:40 | INFO | System | Crawling https://example.com
+2026-07-24 15:27:40 | INFO | System | Cache hit https://example.com
+2026-07-24 15:27:40 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2221166553152'>
+2026-07-24 15:27:40 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:27:40 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:27:40 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:27:40 | INFO | System | Extracting business features from example.com
+2026-07-24 15:27:40 | SUCCESS | System | 4 features detected
+2026-07-24 15:27:40 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:27:40 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:27:40 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:27:40 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:27:40 | INFO | System | Extracting website snapshot
+2026-07-24 15:27:40 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:27:40 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:27:40 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:27:40 | INFO | System | Extracting website snapshot
+2026-07-24 15:27:40 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:27:40 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:27:40 | INFO | System | Extracting business features from target.com
+2026-07-24 15:27:40 | SUCCESS | System | 1 features detected
+2026-07-24 15:27:40 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:27:40 | SUCCESS | System | 2 features detected
+2026-07-24 15:27:40 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:27:40 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:27:40 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:27:40 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:27:40 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:27:40 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:27:40 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:27:40 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:27:40 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:27:40 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:27:40 | INFO | System | Executing ComparisonStep
+2026-07-24 15:27:40 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:27:40 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:27:40 | INFO | System | Generating report for https://target.com
+2026-07-24 15:27:40 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:27:40 | SUCCESS | System | Analysis completed.
+2026-07-24 15:27:40 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:27:40 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:27:40 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:27:40 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:27:41 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:27:41 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:31:19 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:31:19 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:31:19 | INFO | System | Extracting website snapshot
+2026-07-24 15:31:19 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:31:19 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:31:19 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:31:19 | INFO | System | Extracting website snapshot
+2026-07-24 15:31:19 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:31:19 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:31:19 | INFO | System | Extracting business features from target.com
+2026-07-24 15:31:19 | SUCCESS | System | 1 features detected
+2026-07-24 15:31:19 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:31:19 | SUCCESS | System | 2 features detected
+2026-07-24 15:31:19 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:31:19 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:31:19 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:31:19 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:31:19 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:31:19 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:31:19 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:31:19 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:31:19 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:31:19 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:31:19 | INFO | System | Executing ComparisonStep
+2026-07-24 15:31:19 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:31:19 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:31:19 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:31:19 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:31:19 | SUCCESS | System | Analysis completed.
+2026-07-24 15:31:19 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:31:19 | INFO | System | CompetitorDiscoveryAgent started [c9d6471f-a24f-4fe9-87e9-2cb2900c00f4]
+2026-07-24 15:31:19 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:31:19 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:31:19 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:31:19 | SUCCESS | System | Discovery completed [c9d6471f-a24f-4fe9-87e9-2cb2900c00f4]
+2026-07-24 15:31:19 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:31:19 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:31:19 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:31:19 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:31:19 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:31:19 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:31:19 | SUCCESS | web_crawler | web_crawler completed in 0.00s
+2026-07-24 15:31:19 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:31:19 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:31:19 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:31:19 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:31:19 | INFO | System | Extracting website snapshot
+2026-07-24 15:31:19 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:31:19 | INFO | System | Crawling https://example.com
+2026-07-24 15:31:19 | INFO | System | Cache hit https://example.com
+2026-07-24 15:31:19 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1969471503824'>
+2026-07-24 15:31:19 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:31:20 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:31:20 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:31:20 | INFO | System | Extracting business features from example.com
+2026-07-24 15:31:20 | SUCCESS | System | 4 features detected
+2026-07-24 15:31:20 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:31:20 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:31:20 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:31:20 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:31:20 | INFO | System | Extracting website snapshot
+2026-07-24 15:31:20 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:31:20 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:31:20 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:31:20 | INFO | System | Extracting website snapshot
+2026-07-24 15:31:20 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:31:20 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:31:20 | INFO | System | Extracting business features from target.com
+2026-07-24 15:31:20 | SUCCESS | System | 1 features detected
+2026-07-24 15:31:20 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:31:20 | SUCCESS | System | 2 features detected
+2026-07-24 15:31:20 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:31:20 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:31:20 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:31:20 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:31:20 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:31:20 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:31:20 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:31:20 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:31:20 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:31:20 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:31:20 | INFO | System | Executing ComparisonStep
+2026-07-24 15:31:20 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:31:20 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:31:20 | INFO | System | Generating report for https://target.com
+2026-07-24 15:31:20 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:31:20 | SUCCESS | System | Analysis completed.
+2026-07-24 15:31:20 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:31:20 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:31:20 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:31:20 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:31:20 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:31:20 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:41:08 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:41:08 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:41:08 | INFO | System | Extracting website snapshot
+2026-07-24 15:41:08 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:41:08 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:41:08 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:41:08 | INFO | System | Extracting website snapshot
+2026-07-24 15:41:08 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:41:08 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:41:08 | INFO | System | Extracting business features from target.com
+2026-07-24 15:41:08 | SUCCESS | System | 1 features detected
+2026-07-24 15:41:08 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:41:08 | SUCCESS | System | 2 features detected
+2026-07-24 15:41:08 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:41:08 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:41:08 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:41:08 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:41:08 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:41:08 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:41:08 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:41:08 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:41:08 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:41:08 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:41:08 | INFO | System | Executing ComparisonStep
+2026-07-24 15:41:08 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:41:08 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:41:08 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:41:08 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:41:08 | SUCCESS | System | Analysis completed.
+2026-07-24 15:41:08 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:41:08 | INFO | System | CompetitorDiscoveryAgent started [c508e8a8-01ae-4180-92aa-50071da4a445]
+2026-07-24 15:41:08 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:41:08 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:41:08 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:41:08 | SUCCESS | System | Discovery completed [c508e8a8-01ae-4180-92aa-50071da4a445]
+2026-07-24 15:41:08 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:41:08 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:41:08 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:41:08 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:41:08 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:41:08 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:41:08 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:41:08 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:41:08 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:41:08 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:41:08 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:41:08 | INFO | System | Extracting website snapshot
+2026-07-24 15:41:08 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:41:08 | INFO | System | Crawling https://example.com
+2026-07-24 15:41:08 | INFO | System | Cache hit https://example.com
+2026-07-24 15:41:08 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2134151692800'>
+2026-07-24 15:41:08 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:41:08 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:41:08 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:41:08 | INFO | System | Extracting business features from example.com
+2026-07-24 15:41:08 | SUCCESS | System | 4 features detected
+2026-07-24 15:41:09 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:41:09 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:41:09 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:41:09 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:41:09 | INFO | System | Extracting website snapshot
+2026-07-24 15:41:09 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:41:09 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:41:09 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:41:09 | INFO | System | Extracting website snapshot
+2026-07-24 15:41:09 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:41:09 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:41:09 | INFO | System | Extracting business features from target.com
+2026-07-24 15:41:09 | SUCCESS | System | 1 features detected
+2026-07-24 15:41:09 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:41:09 | SUCCESS | System | 2 features detected
+2026-07-24 15:41:09 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:41:09 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:41:09 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:41:09 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:41:09 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:41:09 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:41:09 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:41:09 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:41:09 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:41:09 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:41:09 | INFO | System | Executing ComparisonStep
+2026-07-24 15:41:09 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:41:09 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:41:09 | INFO | System | Generating report for https://target.com
+2026-07-24 15:41:09 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:41:09 | SUCCESS | System | Analysis completed.
+2026-07-24 15:41:09 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:41:09 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:41:09 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:41:09 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:41:09 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:41:09 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:42:50 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:42:50 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:42:50 | INFO | System | Extracting website snapshot
+2026-07-24 15:42:50 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:42:50 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:42:50 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:42:50 | INFO | System | Extracting website snapshot
+2026-07-24 15:42:50 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:42:50 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:42:50 | INFO | System | Extracting business features from target.com
+2026-07-24 15:42:50 | SUCCESS | System | 1 features detected
+2026-07-24 15:42:50 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:42:50 | SUCCESS | System | 2 features detected
+2026-07-24 15:42:50 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:42:50 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:42:50 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:42:50 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:42:50 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:42:50 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:42:50 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:42:50 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:42:50 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:42:50 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:42:50 | INFO | System | Executing ComparisonStep
+2026-07-24 15:42:50 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:42:50 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:42:50 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:42:50 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:42:50 | SUCCESS | System | Analysis completed.
+2026-07-24 15:42:50 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:42:50 | INFO | System | CompetitorDiscoveryAgent started [db878088-b948-43ca-b194-88dda4ac54d0]
+2026-07-24 15:42:50 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:42:50 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:42:50 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:42:50 | SUCCESS | System | Discovery completed [db878088-b948-43ca-b194-88dda4ac54d0]
+2026-07-24 15:42:50 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:42:50 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:42:50 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:42:50 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:42:50 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:42:50 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:42:50 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:42:50 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:42:50 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:42:50 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:42:50 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:42:50 | INFO | System | Extracting website snapshot
+2026-07-24 15:42:50 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:42:50 | INFO | System | Crawling https://example.com
+2026-07-24 15:42:50 | INFO | System | Cache hit https://example.com
+2026-07-24 15:42:50 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1525942545024'>
+2026-07-24 15:42:50 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:42:50 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:42:50 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:42:50 | INFO | System | Extracting business features from example.com
+2026-07-24 15:42:50 | SUCCESS | System | 4 features detected
+2026-07-24 15:42:50 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:42:50 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:42:50 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:42:50 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:42:50 | INFO | System | Extracting website snapshot
+2026-07-24 15:42:50 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:42:50 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:42:50 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:42:50 | INFO | System | Extracting website snapshot
+2026-07-24 15:42:50 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:42:50 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:42:50 | INFO | System | Extracting business features from target.com
+2026-07-24 15:42:50 | SUCCESS | System | 1 features detected
+2026-07-24 15:42:50 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:42:50 | SUCCESS | System | 2 features detected
+2026-07-24 15:42:50 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:42:50 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:42:50 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:42:50 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:42:50 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:42:50 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:42:50 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:42:50 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:42:50 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:42:50 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:42:50 | INFO | System | Executing ComparisonStep
+2026-07-24 15:42:50 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:42:50 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:42:50 | INFO | System | Generating report for https://target.com
+2026-07-24 15:42:50 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:42:50 | SUCCESS | System | Analysis completed.
+2026-07-24 15:42:51 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:42:51 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:42:51 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:42:51 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:42:51 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:42:51 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:43:25 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:43:25 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:43:25 | INFO | System | Extracting website snapshot
+2026-07-24 15:43:25 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:43:25 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:43:25 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:43:25 | INFO | System | Extracting website snapshot
+2026-07-24 15:43:25 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:43:25 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:43:25 | INFO | System | Extracting business features from target.com
+2026-07-24 15:43:25 | SUCCESS | System | 1 features detected
+2026-07-24 15:43:25 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:43:25 | SUCCESS | System | 2 features detected
+2026-07-24 15:43:25 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:43:25 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:43:25 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:43:25 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:43:25 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:43:25 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:43:25 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:43:25 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:43:25 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:43:25 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:43:25 | INFO | System | Executing ComparisonStep
+2026-07-24 15:43:25 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:43:25 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:43:25 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:43:25 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:43:25 | SUCCESS | System | Analysis completed.
+2026-07-24 15:43:25 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:43:25 | INFO | System | CompetitorDiscoveryAgent started [5873a87b-cbfc-4946-95c1-5c1f952c846d]
+2026-07-24 15:43:25 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:43:25 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:43:25 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:43:25 | SUCCESS | System | Discovery completed [5873a87b-cbfc-4946-95c1-5c1f952c846d]
+2026-07-24 15:43:25 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:43:25 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:43:25 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:43:25 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:43:25 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:43:25 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:43:25 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:43:25 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:43:25 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:43:25 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:43:25 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:43:25 | INFO | System | Extracting website snapshot
+2026-07-24 15:43:25 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:43:25 | INFO | System | Crawling https://example.com
+2026-07-24 15:43:25 | INFO | System | Cache hit https://example.com
+2026-07-24 15:43:25 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2873217941040'>
+2026-07-24 15:43:25 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:43:25 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:43:25 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:43:25 | INFO | System | Extracting business features from example.com
+2026-07-24 15:43:25 | SUCCESS | System | 4 features detected
+2026-07-24 15:43:25 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:43:25 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:43:25 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:43:25 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:43:25 | INFO | System | Extracting website snapshot
+2026-07-24 15:43:25 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:43:25 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:43:25 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:43:25 | INFO | System | Extracting website snapshot
+2026-07-24 15:43:25 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:43:25 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:43:25 | INFO | System | Extracting business features from target.com
+2026-07-24 15:43:25 | SUCCESS | System | 1 features detected
+2026-07-24 15:43:25 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:43:25 | SUCCESS | System | 2 features detected
+2026-07-24 15:43:25 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:43:25 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:43:25 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:43:25 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:43:25 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:43:25 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:43:25 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:43:25 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:43:25 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:43:25 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:43:25 | INFO | System | Executing ComparisonStep
+2026-07-24 15:43:25 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:43:25 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:43:25 | INFO | System | Generating report for https://target.com
+2026-07-24 15:43:25 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:43:25 | SUCCESS | System | Analysis completed.
+2026-07-24 15:43:25 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:43:25 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:43:25 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:43:25 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:43:25 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:43:25 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:47:02 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:47:02 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:47:02 | INFO | System | Extracting website snapshot
+2026-07-24 15:47:02 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:47:02 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:47:02 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:47:02 | INFO | System | Extracting website snapshot
+2026-07-24 15:47:02 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:47:02 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:47:02 | INFO | System | Extracting business features from target.com
+2026-07-24 15:47:02 | SUCCESS | System | 1 features detected
+2026-07-24 15:47:02 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:47:02 | SUCCESS | System | 2 features detected
+2026-07-24 15:47:02 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:47:02 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:47:02 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:47:02 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:47:02 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:47:02 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:47:02 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:47:02 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:47:02 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:47:02 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:47:02 | INFO | System | Executing ComparisonStep
+2026-07-24 15:47:02 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:47:02 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:47:02 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:47:02 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:47:02 | SUCCESS | System | Analysis completed.
+2026-07-24 15:47:02 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:47:02 | INFO | System | CompetitorDiscoveryAgent started [64347f0b-01a2-44d6-a6d6-f2191d235c0e]
+2026-07-24 15:47:02 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:47:02 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:47:02 | SUCCESS | System | Validated 2 competitors in 0.02s
+2026-07-24 15:47:02 | SUCCESS | System | Discovery completed [64347f0b-01a2-44d6-a6d6-f2191d235c0e]
+2026-07-24 15:47:02 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:47:02 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:47:02 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:47:02 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:47:02 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:47:02 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:47:02 | SUCCESS | web_crawler | web_crawler completed in 0.05s
+2026-07-24 15:47:02 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:47:03 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:47:03 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:47:03 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:47:03 | INFO | System | Extracting website snapshot
+2026-07-24 15:47:03 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:47:03 | INFO | System | Crawling https://example.com
+2026-07-24 15:47:03 | INFO | System | Cache hit https://example.com
+2026-07-24 15:47:03 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1948447349248'>
+2026-07-24 15:47:03 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:47:03 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:47:03 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:47:04 | INFO | System | Extracting business features from example.com
+2026-07-24 15:47:04 | SUCCESS | System | 4 features detected
+2026-07-24 15:47:04 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:47:04 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:47:04 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:47:04 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:47:04 | INFO | System | Extracting website snapshot
+2026-07-24 15:47:04 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:47:04 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:47:04 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:47:04 | INFO | System | Extracting website snapshot
+2026-07-24 15:47:04 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:47:04 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:47:04 | INFO | System | Extracting business features from target.com
+2026-07-24 15:47:04 | SUCCESS | System | 1 features detected
+2026-07-24 15:47:04 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:47:04 | SUCCESS | System | 2 features detected
+2026-07-24 15:47:04 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:47:04 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:47:04 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:47:04 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:47:04 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:47:04 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:47:04 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:47:04 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:47:04 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:47:04 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:47:04 | INFO | System | Executing ComparisonStep
+2026-07-24 15:47:04 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:47:04 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:47:04 | INFO | System | Generating report for https://target.com
+2026-07-24 15:47:04 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:47:04 | SUCCESS | System | Analysis completed.
+2026-07-24 15:47:05 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:47:05 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:47:05 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:47:05 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:47:05 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:47:05 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:48:39 | INFO | System | Running local development web server...
+2026-07-24 15:48:39 | INFO | System | Starting Website Intelligence Platform
+2026-07-24 15:48:39 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-24 15:48:39 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-24 15:48:39 | INFO | System | Stopping Website Intelligence Platform
+2026-07-24 15:55:05 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:55:05 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:55:05 | INFO | System | Extracting website snapshot
+2026-07-24 15:55:05 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:55:05 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:55:05 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:55:05 | INFO | System | Extracting website snapshot
+2026-07-24 15:55:05 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:55:05 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:55:05 | INFO | System | Extracting business features from target.com
+2026-07-24 15:55:05 | SUCCESS | System | 1 features detected
+2026-07-24 15:55:05 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:55:05 | SUCCESS | System | 2 features detected
+2026-07-24 15:55:05 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:55:05 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:55:05 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:55:05 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:55:05 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:55:05 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:55:05 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:55:05 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:55:05 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:55:05 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:55:05 | INFO | System | Executing ComparisonStep
+2026-07-24 15:55:05 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:55:05 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:55:05 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:55:05 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:55:05 | SUCCESS | System | Analysis completed.
+2026-07-24 15:55:05 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:55:05 | INFO | System | CompetitorDiscoveryAgent started [b31b13ee-f968-48cf-a2d8-7ded37cb22fb]
+2026-07-24 15:55:05 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:55:05 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:55:05 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:55:05 | SUCCESS | System | Discovery completed [b31b13ee-f968-48cf-a2d8-7ded37cb22fb]
+2026-07-24 15:55:05 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:55:05 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:55:05 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:55:05 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:55:05 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:55:05 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:55:05 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:55:05 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:55:05 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:55:05 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:55:05 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:55:05 | INFO | System | Extracting website snapshot
+2026-07-24 15:55:05 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:55:05 | INFO | System | Crawling https://example.com
+2026-07-24 15:55:05 | INFO | System | Cache hit https://example.com
+2026-07-24 15:55:05 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='3083263758832'>
+2026-07-24 15:55:05 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:55:05 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:55:05 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:55:05 | INFO | System | Extracting business features from example.com
+2026-07-24 15:55:05 | SUCCESS | System | 4 features detected
+2026-07-24 15:55:05 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:55:05 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:55:05 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:55:05 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:55:05 | INFO | System | Extracting website snapshot
+2026-07-24 15:55:05 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:55:05 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:55:05 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:55:05 | INFO | System | Extracting website snapshot
+2026-07-24 15:55:05 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:55:05 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:55:05 | INFO | System | Extracting business features from target.com
+2026-07-24 15:55:05 | SUCCESS | System | 1 features detected
+2026-07-24 15:55:05 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:55:05 | SUCCESS | System | 2 features detected
+2026-07-24 15:55:05 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:55:05 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:55:05 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:55:05 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:55:05 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:55:05 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:55:05 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:55:05 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:55:05 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:55:05 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:55:05 | INFO | System | Executing ComparisonStep
+2026-07-24 15:55:05 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:55:05 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:55:05 | INFO | System | Generating report for https://target.com
+2026-07-24 15:55:05 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:55:05 | SUCCESS | System | Analysis completed.
+2026-07-24 15:55:05 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:55:05 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:55:05 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:55:05 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:55:05 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:55:05 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:56:13 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:56:13 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:56:13 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:13 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:56:13 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:56:13 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:56:13 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:13 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:56:13 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:56:13 | INFO | System | Extracting business features from target.com
+2026-07-24 15:56:13 | SUCCESS | System | 1 features detected
+2026-07-24 15:56:13 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:56:13 | SUCCESS | System | 2 features detected
+2026-07-24 15:56:13 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:56:13 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:56:13 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:13 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:56:13 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:13 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:56:13 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:56:13 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:13 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:56:13 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:13 | INFO | System | Executing ComparisonStep
+2026-07-24 15:56:13 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:56:13 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:56:13 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:56:13 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:56:13 | SUCCESS | System | Analysis completed.
+2026-07-24 15:56:13 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:56:13 | INFO | System | CompetitorDiscoveryAgent started [d64afc5c-2a75-4ea9-94b8-e04ae87d9ac9]
+2026-07-24 15:56:13 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:56:13 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:56:13 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:56:13 | SUCCESS | System | Discovery completed [d64afc5c-2a75-4ea9-94b8-e04ae87d9ac9]
+2026-07-24 15:56:13 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:56:13 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:56:13 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:56:13 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:56:13 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:56:13 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:56:13 | SUCCESS | web_crawler | web_crawler completed in 0.03s
+2026-07-24 15:56:14 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:56:14 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:56:14 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:56:14 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:56:14 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:14 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:56:14 | INFO | System | Crawling https://example.com
+2026-07-24 15:56:14 | INFO | System | Cache hit https://example.com
+2026-07-24 15:56:14 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='3109937829344'>
+2026-07-24 15:56:14 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:56:14 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:56:14 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:56:14 | INFO | System | Extracting business features from example.com
+2026-07-24 15:56:14 | SUCCESS | System | 4 features detected
+2026-07-24 15:56:15 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:56:15 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:56:15 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:56:15 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:56:15 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:15 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:56:15 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:56:15 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:56:15 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:15 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:56:15 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:56:15 | INFO | System | Extracting business features from target.com
+2026-07-24 15:56:15 | SUCCESS | System | 1 features detected
+2026-07-24 15:56:15 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:56:15 | SUCCESS | System | 2 features detected
+2026-07-24 15:56:15 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:56:15 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:56:15 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:15 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:56:15 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:15 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:56:15 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:56:15 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:15 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:56:15 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:15 | INFO | System | Executing ComparisonStep
+2026-07-24 15:56:15 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:56:15 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:56:15 | INFO | System | Generating report for https://target.com
+2026-07-24 15:56:15 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:56:15 | SUCCESS | System | Analysis completed.
+2026-07-24 15:56:15 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:56:15 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:56:15 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:56:15 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:56:15 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:56:15 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:56:33 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:56:33 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:56:33 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:33 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:56:33 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:56:33 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:56:33 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:33 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:56:33 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:56:33 | INFO | System | Extracting business features from target.com
+2026-07-24 15:56:33 | SUCCESS | System | 1 features detected
+2026-07-24 15:56:33 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:56:33 | SUCCESS | System | 2 features detected
+2026-07-24 15:56:33 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:56:33 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:56:33 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:33 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:56:33 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:33 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:56:33 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:56:33 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:33 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:56:33 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:33 | INFO | System | Executing ComparisonStep
+2026-07-24 15:56:33 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:56:33 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:56:33 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:56:33 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:56:33 | SUCCESS | System | Analysis completed.
+2026-07-24 15:56:33 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:56:33 | INFO | System | CompetitorDiscoveryAgent started [27d9f311-9188-4f77-bb0f-e3bc46c7d3c4]
+2026-07-24 15:56:33 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:56:33 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:56:33 | SUCCESS | System | Validated 2 competitors in 0.01s
+2026-07-24 15:56:33 | SUCCESS | System | Discovery completed [27d9f311-9188-4f77-bb0f-e3bc46c7d3c4]
+2026-07-24 15:56:33 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:56:33 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:56:33 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:56:33 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:56:33 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:56:33 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:56:33 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-24 15:56:33 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:56:33 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:56:33 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:56:33 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:56:33 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:33 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:56:33 | INFO | System | Crawling https://example.com
+2026-07-24 15:56:33 | INFO | System | Cache hit https://example.com
+2026-07-24 15:56:33 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2618274830656'>
+2026-07-24 15:56:33 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:56:33 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:56:33 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:56:33 | INFO | System | Extracting business features from example.com
+2026-07-24 15:56:33 | SUCCESS | System | 4 features detected
+2026-07-24 15:56:33 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:56:33 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:56:33 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:56:33 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:56:33 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:33 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:56:33 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:56:33 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:56:33 | INFO | System | Extracting website snapshot
+2026-07-24 15:56:33 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:56:33 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:56:33 | INFO | System | Extracting business features from target.com
+2026-07-24 15:56:33 | SUCCESS | System | 1 features detected
+2026-07-24 15:56:33 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:56:33 | SUCCESS | System | 2 features detected
+2026-07-24 15:56:33 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:56:33 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:56:33 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:33 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:56:33 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:56:33 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:56:33 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:56:33 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:33 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:56:33 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:56:33 | INFO | System | Executing ComparisonStep
+2026-07-24 15:56:33 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:56:33 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:56:33 | INFO | System | Generating report for https://target.com
+2026-07-24 15:56:33 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:56:33 | SUCCESS | System | Analysis completed.
+2026-07-24 15:56:33 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:56:33 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:56:33 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:56:33 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:56:33 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:56:33 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:57:05 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:57:05 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 15:57:05 | INFO | System | Extracting website snapshot
+2026-07-24 15:57:05 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:57:05 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:57:05 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 15:57:05 | INFO | System | Extracting website snapshot
+2026-07-24 15:57:05 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:57:05 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:57:05 | INFO | System | Extracting business features from target.com
+2026-07-24 15:57:05 | SUCCESS | System | 1 features detected
+2026-07-24 15:57:05 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:57:05 | SUCCESS | System | 2 features detected
+2026-07-24 15:57:05 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:57:05 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:57:05 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:57:05 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:57:05 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:57:05 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:57:05 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:57:05 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:57:05 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:57:05 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:57:05 | INFO | System | Executing ComparisonStep
+2026-07-24 15:57:05 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:57:05 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:57:05 | INFO | System | Generating report for https://target.com/
+2026-07-24 15:57:05 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:57:05 | SUCCESS | System | Analysis completed.
+2026-07-24 15:57:06 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 15:57:06 | INFO | System | CompetitorDiscoveryAgent started [a8a6ef34-c36c-4cc4-881d-18c690afd7e1]
+2026-07-24 15:57:06 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:57:06 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:57:06 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:57:06 | SUCCESS | System | Discovery completed [a8a6ef34-c36c-4cc4-881d-18c690afd7e1]
+2026-07-24 15:57:06 | INFO | web_crawler | Starting web_crawler
+2026-07-24 15:57:06 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 15:57:06 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:57:06 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 15:57:06 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 15:57:06 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 15:57:06 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 15:57:06 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:57:06 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 15:57:06 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 15:57:06 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 15:57:06 | INFO | System | Extracting website snapshot
+2026-07-24 15:57:06 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 15:57:06 | INFO | System | Crawling https://example.com
+2026-07-24 15:57:06 | INFO | System | Cache hit https://example.com
+2026-07-24 15:57:06 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2028832643056'>
+2026-07-24 15:57:06 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 15:57:06 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 15:57:06 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 15:57:06 | INFO | System | Extracting business features from example.com
+2026-07-24 15:57:06 | SUCCESS | System | 4 features detected
+2026-07-24 15:57:06 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 15:57:06 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 15:57:06 | INFO | System | Starting website intelligence analysis.
+2026-07-24 15:57:06 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 15:57:06 | INFO | System | Extracting website snapshot
+2026-07-24 15:57:06 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 15:57:06 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 15:57:06 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 15:57:06 | INFO | System | Extracting website snapshot
+2026-07-24 15:57:06 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 15:57:06 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 15:57:06 | INFO | System | Extracting business features from target.com
+2026-07-24 15:57:06 | SUCCESS | System | 1 features detected
+2026-07-24 15:57:06 | INFO | System | Extracting business features from competitor.com
+2026-07-24 15:57:06 | SUCCESS | System | 2 features detected
+2026-07-24 15:57:06 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 15:57:06 | INFO | System | Detecting technologies for target.com
+2026-07-24 15:57:06 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:57:06 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 15:57:06 | SUCCESS | System | 1 technologies detected
+2026-07-24 15:57:06 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 15:57:06 | INFO | System | Analyzing SEO for target.com
+2026-07-24 15:57:06 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:57:06 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 15:57:06 | SUCCESS | System | SEO Score = 54
+2026-07-24 15:57:06 | INFO | System | Executing ComparisonStep
+2026-07-24 15:57:06 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 15:57:06 | INFO | System | Executing ReportGenerationStep
+2026-07-24 15:57:06 | INFO | System | Generating report for https://target.com
+2026-07-24 15:57:06 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:57:06 | SUCCESS | System | Analysis completed.
+2026-07-24 15:57:06 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 15:57:06 | SUCCESS | System | Report generated successfully.
+2026-07-24 15:57:06 | INFO | System | Analyzing SEO for example.com
+2026-07-24 15:57:06 | SUCCESS | System | SEO Score = 59
+2026-07-24 15:57:06 | INFO | System | Detecting technologies for example.com
+2026-07-24 15:57:06 | SUCCESS | System | 3 technologies detected
+2026-07-24 15:58:51 | INFO | System | Stopping Website Intelligence Platform
+2026-07-24 15:59:06 | INFO | System | Running local development web server...
+2026-07-24 15:59:06 | INFO | System | Starting Website Intelligence Platform
+2026-07-24 15:59:06 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-24 15:59:06 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-24 16:00:50 | INFO | web_crawler | Starting web_crawler
+2026-07-24 16:00:50 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 16:00:50 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 16:00:50 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 16:00:50 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 16:00:50 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 16:00:50 | SUCCESS | web_crawler | web_crawler completed in 0.04s
+2026-07-24 16:01:00 | INFO | System | Incoming discovery request https://example.com/
+2026-07-24 16:01:00 | INFO | System | CompetitorDiscoveryAgent started [cb752692-24b2-45eb-be69-a078f454b424]
+2026-07-24 16:01:00 | INFO | System | Starting competitor discovery for https://example.com/
+2026-07-24 16:01:00 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:01:00 | SUCCESS | System | Validated 3 competitors in 0.00s
+2026-07-24 16:01:00 | SUCCESS | System | Discovery completed [cb752692-24b2-45eb-be69-a078f454b424]
+2026-07-24 16:01:01 | INFO | System | Incoming discovery request https://example.com/
+2026-07-24 16:01:01 | INFO | System | CompetitorDiscoveryAgent started [38e2aaf9-a03f-4b06-a23a-63d4a52f4290]
+2026-07-24 16:01:01 | INFO | System | Starting competitor discovery for https://example.com/
+2026-07-24 16:01:01 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:01:01 | SUCCESS | System | Validated 3 competitors in 0.00s
+2026-07-24 16:01:01 | SUCCESS | System | Discovery completed [38e2aaf9-a03f-4b06-a23a-63d4a52f4290]
+2026-07-24 16:01:18 | INFO | System | Starting website intelligence analysis.
+2026-07-24 16:01:18 | INFO | System | Executing TargetExtractionStep for https://example.com/
+2026-07-24 16:03:30 | INFO | System | Starting website intelligence analysis.
+2026-07-24 16:03:30 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 16:03:30 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:30 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 16:03:30 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 16:03:30 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 16:03:30 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:30 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 16:03:30 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 16:03:30 | INFO | System | Extracting business features from target.com
+2026-07-24 16:03:30 | SUCCESS | System | 1 features detected
+2026-07-24 16:03:30 | INFO | System | Extracting business features from competitor.com
+2026-07-24 16:03:30 | SUCCESS | System | 2 features detected
+2026-07-24 16:03:30 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 16:03:30 | INFO | System | Detecting technologies for target.com
+2026-07-24 16:03:30 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:30 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 16:03:30 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:30 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 16:03:30 | INFO | System | Analyzing SEO for target.com
+2026-07-24 16:03:30 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:30 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 16:03:30 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:30 | INFO | System | Executing ComparisonStep
+2026-07-24 16:03:30 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:03:30 | INFO | System | Executing ReportGenerationStep
+2026-07-24 16:03:30 | INFO | System | Generating report for https://target.com/
+2026-07-24 16:03:30 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:03:30 | SUCCESS | System | Analysis completed.
+2026-07-24 16:03:30 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 16:03:30 | INFO | System | CompetitorDiscoveryAgent started [7b6546e0-d5ae-496b-9960-88c96b88daaf]
+2026-07-24 16:03:30 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 16:03:30 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:03:30 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 16:03:30 | SUCCESS | System | Discovery completed [7b6546e0-d5ae-496b-9960-88c96b88daaf]
+2026-07-24 16:03:30 | INFO | web_crawler | Starting web_crawler
+2026-07-24 16:03:30 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 16:03:30 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 16:03:30 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 16:03:30 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 16:03:30 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 16:03:30 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 16:03:30 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:03:30 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 16:03:30 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:03:30 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 16:03:30 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:30 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 16:03:30 | INFO | System | Crawling https://example.com
+2026-07-24 16:03:30 | INFO | System | Cache hit https://example.com
+2026-07-24 16:03:30 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2117752811600'>
+2026-07-24 16:03:30 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 16:03:30 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 16:03:30 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 16:03:30 | INFO | System | Extracting business features from example.com
+2026-07-24 16:03:30 | SUCCESS | System | 4 features detected
+2026-07-24 16:03:30 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 16:03:30 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 16:03:30 | INFO | System | Starting website intelligence analysis.
+2026-07-24 16:03:30 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 16:03:30 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:30 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 16:03:30 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 16:03:30 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 16:03:30 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:30 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 16:03:30 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 16:03:30 | INFO | System | Extracting business features from target.com
+2026-07-24 16:03:30 | SUCCESS | System | 1 features detected
+2026-07-24 16:03:30 | INFO | System | Extracting business features from competitor.com
+2026-07-24 16:03:30 | SUCCESS | System | 2 features detected
+2026-07-24 16:03:30 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 16:03:30 | INFO | System | Detecting technologies for target.com
+2026-07-24 16:03:30 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:30 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 16:03:30 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:30 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 16:03:30 | INFO | System | Analyzing SEO for target.com
+2026-07-24 16:03:30 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:30 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 16:03:30 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:31 | INFO | System | Executing ComparisonStep
+2026-07-24 16:03:31 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:03:31 | INFO | System | Executing ReportGenerationStep
+2026-07-24 16:03:31 | INFO | System | Generating report for https://target.com
+2026-07-24 16:03:31 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:03:31 | SUCCESS | System | Analysis completed.
+2026-07-24 16:03:31 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 16:03:31 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:03:31 | INFO | System | Analyzing SEO for example.com
+2026-07-24 16:03:31 | SUCCESS | System | SEO Score = 59
+2026-07-24 16:03:31 | INFO | System | Detecting technologies for example.com
+2026-07-24 16:03:31 | SUCCESS | System | 3 technologies detected
+2026-07-24 16:03:47 | INFO | System | Starting website intelligence analysis.
+2026-07-24 16:03:47 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 16:03:47 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:47 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 16:03:47 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 16:03:47 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 16:03:47 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:47 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 16:03:47 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 16:03:47 | INFO | System | Extracting business features from target.com
+2026-07-24 16:03:47 | SUCCESS | System | 1 features detected
+2026-07-24 16:03:47 | INFO | System | Extracting business features from competitor.com
+2026-07-24 16:03:47 | SUCCESS | System | 2 features detected
+2026-07-24 16:03:47 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 16:03:47 | INFO | System | Detecting technologies for target.com
+2026-07-24 16:03:47 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:47 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 16:03:47 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:47 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 16:03:47 | INFO | System | Analyzing SEO for target.com
+2026-07-24 16:03:47 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:47 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 16:03:47 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:47 | INFO | System | Executing ComparisonStep
+2026-07-24 16:03:47 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:03:47 | INFO | System | Executing ReportGenerationStep
+2026-07-24 16:03:47 | INFO | System | Generating report for https://target.com/
+2026-07-24 16:03:47 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:03:47 | SUCCESS | System | Analysis completed.
+2026-07-24 16:03:47 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 16:03:47 | INFO | System | CompetitorDiscoveryAgent started [60c92ae3-fba9-414f-852f-b0632141f3cf]
+2026-07-24 16:03:47 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 16:03:47 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:03:47 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 16:03:47 | SUCCESS | System | Discovery completed [60c92ae3-fba9-414f-852f-b0632141f3cf]
+2026-07-24 16:03:47 | INFO | web_crawler | Starting web_crawler
+2026-07-24 16:03:47 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 16:03:47 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 16:03:47 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 16:03:47 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 16:03:47 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 16:03:47 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 16:03:47 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:03:47 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 16:03:47 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:03:47 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 16:03:47 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:47 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 16:03:47 | INFO | System | Crawling https://example.com
+2026-07-24 16:03:47 | INFO | System | Cache hit https://example.com
+2026-07-24 16:03:47 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2468688981664'>
+2026-07-24 16:03:47 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 16:03:47 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 16:03:47 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 16:03:47 | INFO | System | Extracting business features from example.com
+2026-07-24 16:03:47 | SUCCESS | System | 4 features detected
+2026-07-24 16:03:47 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 16:03:47 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 16:03:47 | INFO | System | Starting website intelligence analysis.
+2026-07-24 16:03:47 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 16:03:47 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:47 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 16:03:47 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 16:03:47 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 16:03:47 | INFO | System | Extracting website snapshot
+2026-07-24 16:03:47 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 16:03:47 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 16:03:47 | INFO | System | Extracting business features from target.com
+2026-07-24 16:03:47 | SUCCESS | System | 1 features detected
+2026-07-24 16:03:47 | INFO | System | Extracting business features from competitor.com
+2026-07-24 16:03:47 | SUCCESS | System | 2 features detected
+2026-07-24 16:03:47 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 16:03:47 | INFO | System | Detecting technologies for target.com
+2026-07-24 16:03:47 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:47 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 16:03:47 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:03:47 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 16:03:47 | INFO | System | Analyzing SEO for target.com
+2026-07-24 16:03:47 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:47 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 16:03:47 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:03:47 | INFO | System | Executing ComparisonStep
+2026-07-24 16:03:47 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:03:47 | INFO | System | Executing ReportGenerationStep
+2026-07-24 16:03:47 | INFO | System | Generating report for https://target.com
+2026-07-24 16:03:47 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:03:47 | SUCCESS | System | Analysis completed.
+2026-07-24 16:03:47 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 16:03:47 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:03:47 | INFO | System | Analyzing SEO for example.com
+2026-07-24 16:03:47 | SUCCESS | System | SEO Score = 59
+2026-07-24 16:03:47 | INFO | System | Detecting technologies for example.com
+2026-07-24 16:03:47 | SUCCESS | System | 3 technologies detected
+2026-07-24 16:13:34 | INFO | System | Stopping Website Intelligence Platform
+2026-07-24 16:40:17 | INFO | System | Running local development web server...
+2026-07-24 16:40:26 | INFO | System | Starting Website Intelligence Platform
+2026-07-24 16:40:26 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-24 16:40:26 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-24 16:41:50 | INFO | System | Starting website intelligence analysis.
+2026-07-24 16:41:50 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-24 16:41:50 | INFO | System | Extracting website snapshot
+2026-07-24 16:41:50 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 16:41:50 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 16:41:50 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-24 16:41:50 | INFO | System | Extracting website snapshot
+2026-07-24 16:41:50 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 16:41:50 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 16:41:50 | INFO | System | Extracting business features from target.com
+2026-07-24 16:41:50 | SUCCESS | System | 1 features detected
+2026-07-24 16:41:50 | INFO | System | Extracting business features from competitor.com
+2026-07-24 16:41:50 | SUCCESS | System | 2 features detected
+2026-07-24 16:41:50 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 16:41:50 | INFO | System | Detecting technologies for target.com
+2026-07-24 16:41:50 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:41:50 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 16:41:50 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:41:50 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 16:41:50 | INFO | System | Analyzing SEO for target.com
+2026-07-24 16:41:50 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:41:50 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 16:41:50 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:41:50 | INFO | System | Executing ComparisonStep
+2026-07-24 16:41:50 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:41:50 | INFO | System | Executing ReportGenerationStep
+2026-07-24 16:41:50 | INFO | System | Generating report for https://target.com/
+2026-07-24 16:41:50 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:41:50 | SUCCESS | System | Analysis completed.
+2026-07-24 16:41:50 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 16:41:50 | INFO | System | CompetitorDiscoveryAgent started [e6acac85-80bd-4ccd-9bd0-919e08edfab5]
+2026-07-24 16:41:50 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 16:41:50 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:41:50 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 16:41:50 | SUCCESS | System | Discovery completed [e6acac85-80bd-4ccd-9bd0-919e08edfab5]
+2026-07-24 16:41:50 | INFO | web_crawler | Starting web_crawler
+2026-07-24 16:41:50 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 16:41:50 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 16:41:50 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 16:41:50 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 16:41:50 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 16:41:50 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 16:41:50 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:41:50 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 16:41:50 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 16:41:50 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 16:41:50 | INFO | System | Extracting website snapshot
+2026-07-24 16:41:50 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-24 16:41:50 | INFO | System | Crawling https://example.com
+2026-07-24 16:41:50 | INFO | System | Cache hit https://example.com
+2026-07-24 16:41:50 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2312032831248'>
+2026-07-24 16:41:50 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 16:41:50 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 16:41:50 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 16:41:51 | INFO | System | Extracting business features from example.com
+2026-07-24 16:41:51 | SUCCESS | System | 4 features detected
+2026-07-24 16:41:51 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 16:41:51 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 16:41:51 | INFO | System | Starting website intelligence analysis.
+2026-07-24 16:41:51 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-24 16:41:51 | INFO | System | Extracting website snapshot
+2026-07-24 16:41:51 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-24 16:41:51 | INFO | System | Executing CompetitorExtractionStep
+2026-07-24 16:41:51 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-24 16:41:51 | INFO | System | Extracting website snapshot
+2026-07-24 16:41:51 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-24 16:41:51 | INFO | System | Executing FeatureExtractionStep
+2026-07-24 16:41:51 | INFO | System | Extracting business features from target.com
+2026-07-24 16:41:51 | SUCCESS | System | 1 features detected
+2026-07-24 16:41:51 | INFO | System | Extracting business features from competitor.com
+2026-07-24 16:41:51 | SUCCESS | System | 2 features detected
+2026-07-24 16:41:51 | INFO | System | Executing TechnologyDetectionStep
+2026-07-24 16:41:51 | INFO | System | Detecting technologies for target.com
+2026-07-24 16:41:51 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:41:51 | INFO | System | Detecting technologies for competitor.com
+2026-07-24 16:41:51 | SUCCESS | System | 1 technologies detected
+2026-07-24 16:41:51 | INFO | System | Executing SEOAnalysisStep
+2026-07-24 16:41:51 | INFO | System | Analyzing SEO for target.com
+2026-07-24 16:41:51 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:41:51 | INFO | System | Analyzing SEO for competitor.com
+2026-07-24 16:41:51 | SUCCESS | System | SEO Score = 54
+2026-07-24 16:41:51 | INFO | System | Executing ComparisonStep
+2026-07-24 16:41:51 | INFO | System | Comparing target.com vs competitor.com
+2026-07-24 16:41:51 | INFO | System | Executing ReportGenerationStep
+2026-07-24 16:41:51 | INFO | System | Generating report for https://target.com
+2026-07-24 16:41:51 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:41:51 | SUCCESS | System | Analysis completed.
+2026-07-24 16:41:51 | INFO | System | Generating report for tezhealth.ai
+2026-07-24 16:41:51 | SUCCESS | System | Report generated successfully.
+2026-07-24 16:41:51 | INFO | System | Analyzing SEO for example.com
+2026-07-24 16:41:51 | SUCCESS | System | SEO Score = 59
+2026-07-24 16:41:51 | INFO | System | Detecting technologies for example.com
+2026-07-24 16:41:51 | SUCCESS | System | 3 technologies detected

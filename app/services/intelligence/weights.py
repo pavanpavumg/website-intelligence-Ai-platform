@@ -1,0 +1,11 @@
+"""
+Default scoring weights.
+"""
+
+FEATURE_WEIGHT = 0.40
+
+TECHNOLOGY_WEIGHT = 0.25
+
+SEO_WEIGHT = 0.20
+
+CONTENT_WEIGHT = 0.15

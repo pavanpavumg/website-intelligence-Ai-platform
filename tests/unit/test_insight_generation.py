@@ -1,0 +1,39 @@
+import pytest
+
+from app.ai.providers.base import LLMProvider
+from app.ai.insight_generator import InsightGenerator
+from app.services.intelligence.models import IntelligenceReport, ComparisonResult, WebsiteSnapshot
+
+
+class MockLLMProvider(LLMProvider):
+
+    async def generate(self, prompt: str, temperature: float = 0.2) -> str:
+        return "## Executive Summary\nMock analysis output."
+
+    async def health_check(self) -> bool:
+        return True
+
+
+@pytest.mark.asyncio
+async def test_insight_generator():
+    provider = MockLLMProvider()
+    generator = InsightGenerator(provider)
+
+    report = IntelligenceReport(
+        target=WebsiteSnapshot(url="https://target.com", domain="target.com"),
+        competitors=[
+            ComparisonResult(
+                competitor="competitor.com",
+                feature_score=80.0,
+                technology_score=80.0,
+                seo_score=80.0,
+                overall_score=80.0,
+                missing_features=["Dashboard"],
+            )
+        ],
+        strengths=["Strong SEO"],
+        weaknesses=["Missing features"],
+    )
+
+    markdown = await generator.generate(report)
+    assert markdown == "## Executive Summary\nMock analysis output."

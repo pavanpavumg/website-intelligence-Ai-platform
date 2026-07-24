@@ -1,0 +1,13 @@
+"""
+SEO scoring rules.
+"""
+
+TITLE_MIN = 30
+TITLE_MAX = 60
+
+DESCRIPTION_MIN = 120
+DESCRIPTION_MAX = 160
+
+MAX_H1 = 1
+
+MIN_H2 = 2

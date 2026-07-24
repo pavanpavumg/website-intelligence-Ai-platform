@@ -70,3 +70,23 @@ website-intelligence-platform/
    ```bash
    pytest
    ```
+
+
+Interactive Documentation: Open http://127.0.0.1:8000/docs in your web browser to view, test, and query all endpoints.
+
+
+Alternative Redoc API View: Open http://127.0.0.1:8000/redoc.
+
+
+
+.\.venv\Scripts\python.exe -m app.main
+
+python -m app.main
+
+
+cd website-intelligence-platform
+.\.venv\Scripts\Activate.ps1
+
+
+coverage run -m pytest
+coverage report
