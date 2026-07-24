@@ -94,23 +94,34 @@ class FirecrawlProvider(BaseCrawlerProvider):
         if not response or not response.get("success"):
             return []
 
-        data = response.get("data", {})
-        markdown_content = data.get("markdown", "")
-        html_content = data.get("html", "")
-        metadata = data.get("metadata", {})
+        raw_data = response.get("data", {})
+        
+        # Support both single-page scraping (dict) and multi-page crawls (list)
+        if isinstance(raw_data, list):
+            data_items = raw_data
+        else:
+            data_items = [raw_data]
 
-        extracted = extract_metadata_from_html(html_content) if html_content else {}
+        pages = []
+        for data in data_items:
+            markdown_content = data.get("markdown", "")
+            html_content = data.get("html", "")
+            metadata = data.get("metadata", {})
 
-        page = CrawledPage(
-            url=HttpUrl(data.get("url") or metadata.get("url") or ""),
-            title=metadata.get("title") or extracted.get("title"),
-            description=metadata.get("description") or extracted.get("description"),
-            markdown=markdown_content,
-            html=html_content,
-            status_code=200,
-            metadata=metadata
-        )
-        return [page]
+            extracted = extract_metadata_from_html(html_content) if html_content else {}
+
+            page = CrawledPage(
+                url=HttpUrl(data.get("url") or metadata.get("url") or ""),
+                title=metadata.get("title") or extracted.get("title"),
+                description=metadata.get("description") or extracted.get("description"),
+                markdown=markdown_content,
+                html=html_content,
+                status_code=200,
+                metadata=metadata
+            )
+            pages.append(page)
+
+        return pages
 
     def _build_result(self, request: CrawlRequest, response: dict, started_at: datetime) -> CrawlResult:
         completed_at = datetime.now(timezone.utc)

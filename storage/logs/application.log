@@ -45,3 +45,188 @@
 2026-07-23 12:04:56 | INFO | System | Cache hit for crawl target: https://google.com/
 2026-07-23 12:04:56 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://google.com/
 2026-07-23 12:04:56 | SUCCESS | WebCrawlerAgent | WebCrawlerAgent completed in 0.04s
+2026-07-23 12:11:22 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:11:22 | INFO | CrawlerManager | Starting crawl for https://google.com/
+2026-07-23 12:11:22 | INFO | System | Cache hit for crawl target: https://google.com/
+2026-07-23 12:11:22 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://google.com/
+2026-07-23 12:11:22 | SUCCESS | web_crawler | web_crawler completed in 0.03s
+2026-07-23 12:21:04 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:21:04 | INFO | web_crawler | Starting crawl: https://google.com/
+2026-07-23 12:21:04 | INFO | CrawlerManager | Starting crawl for https://google.com/
+2026-07-23 12:21:04 | INFO | System | Cache hit for crawl target: https://google.com/
+2026-07-23 12:21:04 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://google.com/
+2026-07-23 12:21:04 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:21:04 | SUCCESS | web_crawler | web_crawler completed in 0.00s
+2026-07-23 12:22:48 | INFO | System | Running local development web server...
+2026-07-23 12:22:48 | INFO | System | Starting Website Intelligence Platform REST API...
+2026-07-23 12:22:48 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-23 12:22:48 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-23 12:22:48 | SUCCESS | System | Web server startup sequence completed successfully.
+2026-07-23 12:23:21 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:23:21 | INFO | web_crawler | Starting crawl: https://openai.com/
+2026-07-23 12:23:21 | INFO | CrawlerManager | Starting crawl for https://openai.com/
+2026-07-23 12:23:21 | INFO | firecrawl | Starting crawl | Target URL: https://openai.com/
+2026-07-23 12:23:22 | SUCCESS | firecrawl | Crawl completed | Target: https://openai.com/ | Status: success
+2026-07-23 12:23:22 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_3142332623534aebfeb1f3ccffd8d43b.json
+2026-07-23 12:23:22 | SUCCESS | CrawlerManager | Crawled 1 pages successfully.
+2026-07-23 12:23:22 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:23:22 | SUCCESS | web_crawler | web_crawler completed in 0.53s
+2026-07-23 12:32:14 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2092497265072'>
+2026-07-23 12:32:40 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:32:40 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:32:40 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:32:40 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:32:41 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:32:41 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_5bd2a72910bbfd3e2dea22e9d64a4821.json
+2026-07-23 12:32:41 | SUCCESS | CrawlerManager | Crawled 1 pages successfully.
+2026-07-23 12:32:41 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:32:41 | SUCCESS | web_crawler | web_crawler completed in 0.54s
+2026-07-23 12:32:41 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2332520280384'>
+2026-07-23 12:32:41 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:32:58 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:32:58 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:32:58 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:32:58 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:32:58 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:32:58 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:32:58 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-23 12:32:58 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2121491918592'>
+2026-07-23 12:32:58 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:33:20 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:33:20 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:33:20 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:33:20 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:33:20 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:33:20 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:33:20 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 12:33:20 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1936808652880'>
+2026-07-23 12:33:20 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:34:07 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:34:07 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:34:07 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:34:07 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:34:07 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:34:07 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:34:07 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-23 12:34:07 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2108875896496'>
+2026-07-23 12:34:07 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:34:07 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:34:07 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:34:10 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:34:10 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:34:10 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:34:10 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:34:10 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:34:10 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:34:10 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 12:34:10 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2370133996368'>
+2026-07-23 12:34:10 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:34:10 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:34:10 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:34:44 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:34:44 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:34:44 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:34:44 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:34:44 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:34:44 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:34:44 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 12:34:44 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2127969951408'>
+2026-07-23 12:34:44 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:34:44 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:34:44 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 12:34:44 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:34:44 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:36:06 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:36:06 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:36:06 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:36:06 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:36:06 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:36:06 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:36:06 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-23 12:36:06 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1741651829504'>
+2026-07-23 12:36:06 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:36:06 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:36:06 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 12:36:06 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:36:06 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:43:57 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:43:57 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:43:57 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:43:57 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:43:57 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:43:57 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:43:57 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-23 12:43:57 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2178618801280'>
+2026-07-23 12:43:57 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:43:57 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:43:57 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 12:43:57 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:43:57 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:45:51 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:45:51 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:45:51 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:45:51 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:45:51 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:45:51 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:45:51 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-23 12:45:51 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2691905054112'>
+2026-07-23 12:45:51 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:45:51 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:45:51 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 12:45:51 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:45:51 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:47:23 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:47:23 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:47:23 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:47:23 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:47:23 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:47:23 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:47:23 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 12:47:23 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1792999137904'>
+2026-07-23 12:47:23 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 12:47:23 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:47:23 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 12:47:23 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:47:23 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:47:49 | INFO | System | Running local development web server...
+2026-07-23 12:47:49 | INFO | System | Starting Website Intelligence Platform
+2026-07-23 12:47:49 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-23 12:47:49 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-23 12:49:33 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:49:33 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:49:33 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:49:33 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 12:49:33 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 12:49:33 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_0049fc92dadb67132a2e7f54288fcdb8.json
+2026-07-23 12:49:33 | SUCCESS | CrawlerManager | Crawled 1 pages successfully.
+2026-07-23 12:49:34 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:49:34 | SUCCESS | web_crawler | web_crawler completed in 0.53s
+2026-07-23 12:51:07 | INFO | System | Running local development web server...
+2026-07-23 12:51:07 | INFO | System | Starting Website Intelligence Platform
+2026-07-23 12:51:07 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-23 12:51:07 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-23 12:51:07 | INFO | System | Stopping Website Intelligence Platform
+2026-07-23 12:51:35 | INFO | System | Running local development web server...
+2026-07-23 12:51:35 | INFO | System | Starting Website Intelligence Platform
+2026-07-23 12:51:35 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-23 12:51:35 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-23 12:51:35 | INFO | System | Stopping Website Intelligence Platform
+2026-07-23 12:53:13 | INFO | System | Running local development web server...
+2026-07-23 12:53:13 | INFO | System | Starting Website Intelligence Platform
+2026-07-23 12:53:13 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-23 12:53:13 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-23 12:53:13 | INFO | System | Stopping Website Intelligence Platform
+2026-07-23 12:53:57 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:53:57 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:53:57 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:53:57 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:53:57 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:53:57 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:53:57 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-23 12:54:27 | INFO | web_crawler | Starting web_crawler
+2026-07-23 12:54:27 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 12:54:27 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 12:54:27 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 12:54:27 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 12:54:27 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 12:54:27 | SUCCESS | web_crawler | web_crawler completed in 0.02s

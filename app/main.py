@@ -1,15 +1,44 @@
 import sys
+import uvicorn
+from fastapi import FastAPI
 from loguru import logger
+
+from contextlib import asynccontextmanager
+from app.config import settings
 from app.services.storage import storage
+from app.api.v1.router import api_router
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    """
+    Startup
+    """
+    logger.info("Starting Website Intelligence Platform")
+    storage.initialize()
+    yield
+    """
+    Shutdown
+    """
+    logger.info("Stopping Website Intelligence Platform")
+
+
+# Initialize FastAPI application
+app = FastAPI(
+    title=settings.APP_NAME,
+    version=settings.APP_VERSION,
+    lifespan=lifespan,
+)
+
+# Include v1 API router
+app.include_router(
+    api_router,
+    prefix="/api/v1",
+)
 
 def main():
-    logger.info("Initializing Website Intelligence Platform...")
-    
-    # Initialize storage structure and verify permissions
-    storage.initialize()
-    
-    # Entry point for orchestrating workflows and agents
-    logger.info("Platform initialized. Ready for operations.")
+    logger.info("Running local development web server...")
+    # Start local uvicorn server on port 8000
+    uvicorn.run("app.main:app", host="127.0.0.1", port=8000, reload=False)
 
 if __name__ == "__main__":
     try:
@@ -20,4 +49,3 @@ if __name__ == "__main__":
     except Exception as e:
         logger.error(f"Unexpected error: {e}")
         sys.exit(1)
-

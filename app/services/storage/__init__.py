@@ -20,6 +20,8 @@ from .local import LocalStorage
 from .serializers import ModelSerializer
 from .manager import StorageManager, storage
 
+storage_manager = storage
+
 __all__ = [
     "PROJECT_ROOT",
     "STORAGE",
@@ -41,4 +43,5 @@ __all__ = [
     "ModelSerializer",
     "StorageManager",
     "storage",
+    "storage_manager",
 ]

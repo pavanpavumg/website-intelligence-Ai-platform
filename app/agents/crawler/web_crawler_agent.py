@@ -1,29 +1,58 @@
-import asyncio
-import concurrent.futures
-from app.agents.base import BaseAgent
-from app.services.crawler.models import CrawlRequest, CrawlResult
+"""
+Web Crawler Agent
+
+Responsibilities:
+- Accept validated crawler input
+- Execute the crawl workflow
+- Persist crawl results
+- Return typed output
+
+This agent intentionally contains no crawling logic.
+"""
+
+from app.core.agent import BaseAgent
+from app.core.context import AgentContext
+
+from app.schemas.crawler import (
+    CrawlerInput,
+    CrawlerOutput,
+)
+
 from app.services.crawler import crawler_manager
+from app.services.storage import storage_manager
 
 
-class WebCrawlerAgent(BaseAgent[CrawlRequest, CrawlResult]):
-    """
-    Agent responsible for discovering, scraping, and parsing page contents from websites.
-    """
-    
-    name = "WebCrawlerAgent"
-    description = "Discovers and crawls web pages converting them to structured markdown."
+class WebCrawlerAgent(
+    BaseAgent[CrawlerInput, CrawlerOutput]
+):
+    """Production Web Crawler Agent."""
 
-    def execute(self, data: CrawlRequest) -> CrawlResult:
-        # Resolve the async execution of the crawler manager synchronously.
-        # This bridges BaseAgent's sync run cycle with the crawler's async Playwright/HTTPX engines.
-        try:
-            loop = asyncio.get_running_loop()
-        except RuntimeError:
-            loop = None
-            
-        if loop and loop.is_running():
-            with concurrent.futures.ThreadPoolExecutor() as executor:
-                future = executor.submit(lambda: asyncio.run(crawler_manager.crawl(data)))
-                return future.result()
-        else:
-            return asyncio.run(crawler_manager.crawl(data))
+    name = "web_crawler"
+
+    description = "Crawls websites using configured providers."
+
+    async def execute(
+        self,
+        context: AgentContext,
+        input_data: CrawlerInput,
+    ) -> CrawlerOutput:
+
+        self.logger.info(
+            f"Starting crawl: {input_data.url}"
+        )
+
+        crawl_result = await crawler_manager.crawl(
+            input_data
+        )
+
+        await storage_manager.save_crawl(
+            crawl_result
+        )
+
+        self.logger.success(
+            f"Crawl completed ({len(crawl_result.pages)} pages)"
+        )
+
+        return CrawlerOutput(
+            crawl_result=crawl_result
+        )

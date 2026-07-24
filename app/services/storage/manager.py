@@ -70,6 +70,19 @@ class StorageManager:
         json_str = self.load_text(path)
         return ModelSerializer.from_json(model_class, json_str)
 
+    async def save_crawl(self, result: Any) -> Path:
+        """Save crawl results asynchronously to the RAW_CRAWLS path."""
+        from .paths import RAW_CRAWLS
+        import asyncio
+        
+        domain = result.root_url.host or "unknown"
+        timestamp_str = result.started_at.strftime("%Y%m%d_%H%M%S")
+        filename = f"crawl_{domain}_{timestamp_str}.json"
+        path = RAW_CRAWLS / filename
+        
+        await asyncio.to_thread(self.save_model, path, result)
+        return path
+
 
 # Expose a default instance of the StorageManager
 storage = StorageManager()

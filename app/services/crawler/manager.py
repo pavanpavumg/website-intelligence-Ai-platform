@@ -1,3 +1,4 @@
+from typing import Any
 from app.utils.logger import get_logger
 from app.services.crawler.factory import CrawlerFactory
 from app.services.crawler.models import CrawlRequest, CrawlResult
@@ -10,9 +11,20 @@ logger = get_logger("CrawlerManager")
 class CrawlerManager:
     async def crawl(
         self,
-        request: CrawlRequest,
+        request: CrawlRequest | Any,
         bypass_cache: bool = False,
     ) -> CrawlResult:
+        # Normalize CrawlerInput to CrawlRequest if needed (avoids circular imports)
+        if not isinstance(request, CrawlRequest):
+            request = CrawlRequest(
+                url=request.url,
+                max_pages=getattr(request, "max_pages", 50),
+                follow_links=getattr(request, "follow_links", True),
+                provider=getattr(request, "provider", "firecrawl"),
+                strategy=getattr(request, "strategy", "full_site"),
+                use_cache=getattr(request, "use_cache", True)
+            )
+
         logger.info(f"Starting crawl for {request.url}")
 
         # 1. Cache lookup
