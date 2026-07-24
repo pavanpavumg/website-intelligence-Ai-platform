@@ -230,3 +230,209 @@
 2026-07-23 12:54:27 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
 2026-07-23 12:54:27 | SUCCESS | web_crawler | Crawl completed (1 pages)
 2026-07-23 12:54:27 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-23 16:10:23 | INFO | web_crawler | Starting web_crawler
+2026-07-23 16:10:23 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 16:10:23 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 16:10:23 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 16:10:23 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 16:10:23 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 16:10:23 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 16:10:23 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2247918842560'>
+2026-07-23 16:10:23 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 16:10:23 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 16:10:23 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 16:10:23 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 16:10:23 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 16:14:30 | INFO | web_crawler | Starting web_crawler
+2026-07-23 16:14:30 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 16:14:30 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 16:14:30 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 16:14:30 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 16:14:30 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 16:14:31 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 16:14:31 | INFO | CompetitorDiscoveryManager | Starting competitor discovery for: https://deepmind.google/
+2026-07-23 16:14:31 | SUCCESS | CompetitorDiscoveryManager | Discovery finished. Found 2 validated competitors (rejected 1).
+2026-07-23 16:14:31 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2103698132048'>
+2026-07-23 16:14:31 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 16:14:31 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 16:14:31 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 16:14:31 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 16:14:31 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 16:15:11 | INFO | competitor_discovery | Starting competitor_discovery
+2026-07-23 16:15:11 | INFO | competitor_discovery | Starting competitor discovery agent for: https://deepmind.google/
+2026-07-23 16:15:11 | INFO | CompetitorDiscoveryManager | Starting competitor discovery for: https://deepmind.google/
+2026-07-23 16:15:11 | SUCCESS | CompetitorDiscoveryManager | Discovery finished. Found 2 validated competitors (rejected 1).
+2026-07-23 16:15:11 | SUCCESS | competitor_discovery | competitor_discovery completed in 0.00s
+2026-07-23 16:15:11 | INFO | web_crawler | Starting web_crawler
+2026-07-23 16:15:11 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 16:15:11 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 16:15:11 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 16:15:11 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 16:15:11 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 16:15:11 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 16:15:11 | INFO | CompetitorDiscoveryManager | Starting competitor discovery for: https://deepmind.google/
+2026-07-23 16:15:11 | SUCCESS | CompetitorDiscoveryManager | Discovery finished. Found 2 validated competitors (rejected 1).
+2026-07-23 16:15:11 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1710277942768'>
+2026-07-23 16:15:11 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 16:15:11 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 16:15:11 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 16:15:11 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 16:15:11 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 17:52:56 | INFO | competitor_discovery | Starting competitor_discovery
+2026-07-23 17:52:56 | INFO | competitor_discovery | Starting competitor discovery agent for: https://deepmind.google/
+2026-07-23 17:52:56 | INFO | CompetitorDiscoveryManager | Starting competitor discovery for: https://deepmind.google/
+2026-07-23 17:52:56 | SUCCESS | CompetitorDiscoveryManager | Discovery finished. Found 2 validated competitors (rejected 1).
+2026-07-23 17:52:56 | SUCCESS | competitor_discovery | competitor_discovery completed in 0.00s
+2026-07-23 17:52:56 | INFO | web_crawler | Starting web_crawler
+2026-07-23 17:52:56 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 17:52:56 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 17:52:56 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 17:52:56 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 17:52:56 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 17:52:56 | SUCCESS | web_crawler | web_crawler completed in 0.04s
+2026-07-23 17:52:56 | INFO | CompetitorDiscoveryManager | Starting competitor discovery for: https://deepmind.google/
+2026-07-23 17:52:56 | SUCCESS | CompetitorDiscoveryManager | Discovery finished. Found 2 validated competitors (rejected 1).
+2026-07-23 17:52:56 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1962438146480'>
+2026-07-23 17:52:56 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 17:52:56 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 17:52:56 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 17:52:56 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 17:52:56 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-23 17:54:57 | INFO | competitor_discovery | Starting competitor_discovery
+2026-07-23 17:54:57 | INFO | competitor_discovery | Starting competitor discovery agent for: https://deepmind.google/
+2026-07-23 17:54:57 | INFO | CompetitorDiscoveryManager | Starting competitor discovery for: https://deepmind.google/
+2026-07-23 17:54:57 | SUCCESS | CompetitorDiscoveryManager | Discovery finished. Found 2 validated competitors (rejected 1).
+2026-07-23 17:54:57 | SUCCESS | competitor_discovery | competitor_discovery completed in 0.01s
+2026-07-23 17:54:57 | INFO | web_crawler | Starting web_crawler
+2026-07-23 17:54:57 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-23 17:54:57 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 17:54:57 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-23 17:54:57 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-23 17:54:57 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-23 17:54:57 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-23 17:54:57 | INFO | CompetitorDiscoveryManager | Starting competitor discovery for: https://deepmind.google/
+2026-07-23 17:54:57 | SUCCESS | CompetitorDiscoveryManager | Discovery finished. Found 2 validated competitors (rejected 1).
+2026-07-23 17:54:57 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2634476301792'>
+2026-07-23 17:54:57 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-23 17:54:57 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-23 17:54:57 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-23 17:54:57 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-23 17:54:57 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 10:16:59 | INFO | competitor_discovery | Starting competitor_discovery
+2026-07-24 10:16:59 | INFO | competitor_discovery | Starting competitor discovery agent for: https://deepmind.google/
+2026-07-24 10:16:59 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 10:16:59 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:16:59 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 10:16:59 | SUCCESS | competitor_discovery | competitor_discovery completed in 0.00s
+2026-07-24 10:16:59 | INFO | web_crawler | Starting web_crawler
+2026-07-24 10:16:59 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 10:16:59 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:16:59 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 10:16:59 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 10:16:59 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 10:16:59 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 10:16:59 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 10:16:59 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:16:59 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 10:16:59 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1893474593936'>
+2026-07-24 10:16:59 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 10:16:59 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:16:59 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 10:16:59 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 10:16:59 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 10:20:01 | INFO | System | Running local development web server...
+2026-07-24 10:20:01 | INFO | System | Starting Website Intelligence Platform
+2026-07-24 10:20:01 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-24 10:20:01 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-24 10:21:03 | INFO | competitor_discovery | Starting competitor_discovery
+2026-07-24 10:21:03 | INFO | competitor_discovery | Starting competitor discovery agent for: https://example.com/
+2026-07-24 10:21:03 | INFO | System | Starting competitor discovery for https://example.com/
+2026-07-24 10:21:03 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:21:03 | SUCCESS | System | Validated 3 competitors in 0.00s
+2026-07-24 10:21:03 | SUCCESS | competitor_discovery | competitor_discovery completed in 0.01s
+2026-07-24 10:21:19 | INFO | web_crawler | Starting web_crawler
+2026-07-24 10:21:19 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 10:21:19 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:21:19 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 10:21:19 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 10:21:19 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 10:21:19 | SUCCESS | web_crawler | web_crawler completed in 0.05s
+2026-07-24 10:21:22 | INFO | web_crawler | Starting web_crawler
+2026-07-24 10:21:22 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 10:21:22 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:21:22 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 10:21:22 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 10:21:22 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 10:21:22 | SUCCESS | web_crawler | web_crawler completed in 0.05s
+2026-07-24 10:21:42 | INFO | competitor_discovery | Starting competitor_discovery
+2026-07-24 10:21:42 | INFO | competitor_discovery | Starting competitor discovery agent for: https://example.com/
+2026-07-24 10:21:42 | INFO | System | Starting competitor discovery for https://example.com/
+2026-07-24 10:21:42 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:21:42 | SUCCESS | System | Validated 3 competitors in 0.00s
+2026-07-24 10:21:42 | SUCCESS | competitor_discovery | competitor_discovery completed in 0.01s
+2026-07-24 10:56:41 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 10:56:41 | INFO | System | CompetitorDiscoveryAgent started [64673171-8db7-4065-baa5-753be3ecd5b6]
+2026-07-24 10:56:41 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 10:56:41 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:56:41 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 10:56:41 | SUCCESS | System | Discovery completed [64673171-8db7-4065-baa5-753be3ecd5b6]
+2026-07-24 10:56:41 | INFO | web_crawler | Starting web_crawler
+2026-07-24 10:56:41 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 10:56:41 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:56:41 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 10:56:41 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 10:56:41 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 10:56:41 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 10:56:41 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 10:56:41 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:56:41 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 10:56:41 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='2755566885136'>
+2026-07-24 10:56:41 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 10:56:41 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:56:41 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 10:56:41 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 10:56:41 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 10:58:25 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 10:58:25 | INFO | System | CompetitorDiscoveryAgent started [807c9e69-d1d2-4fc8-8ee1-aabb919bffac]
+2026-07-24 10:58:25 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 10:58:25 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:58:25 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 10:58:25 | SUCCESS | System | Discovery completed [807c9e69-d1d2-4fc8-8ee1-aabb919bffac]
+2026-07-24 10:58:25 | INFO | web_crawler | Starting web_crawler
+2026-07-24 10:58:25 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 10:58:25 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:58:25 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 10:58:25 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 10:58:25 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 10:58:25 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-24 10:58:25 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 10:58:25 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 10:58:25 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 10:58:25 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1416697626016'>
+2026-07-24 10:58:25 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 10:58:25 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 10:58:25 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 10:58:25 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 10:58:25 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-24 11:01:38 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-24 11:01:38 | INFO | System | CompetitorDiscoveryAgent started [50d156f2-4f14-4f4b-afc6-e3334b6a7597]
+2026-07-24 11:01:38 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 11:01:38 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 11:01:38 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 11:01:38 | SUCCESS | System | Discovery completed [50d156f2-4f14-4f4b-afc6-e3334b6a7597]
+2026-07-24 11:01:38 | INFO | web_crawler | Starting web_crawler
+2026-07-24 11:01:38 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-24 11:01:38 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 11:01:38 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-24 11:01:38 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-24 11:01:38 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-24 11:01:38 | SUCCESS | web_crawler | web_crawler completed in 0.03s
+2026-07-24 11:01:38 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-24 11:01:38 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-24 11:01:38 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-24 11:01:38 | INFO | web_crawler | Starting crawl: <Mock name='mock.url' id='1556201931216'>
+2026-07-24 11:01:38 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-24 11:01:38 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-24 11:01:38 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-24 11:01:38 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-24 11:01:38 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success

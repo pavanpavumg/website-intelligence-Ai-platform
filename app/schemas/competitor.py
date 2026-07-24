@@ -1,16 +1,14 @@
-from pydantic import BaseModel
-from .common import BaseAgentInput, BaseAgentOutput
+from pydantic import BaseModel, HttpUrl
+from app.services.competitors.enums import DiscoveryProvider
+from app.services.competitors.models import CompetitorDiscoveryResult
 
 
-class Competitor(BaseModel):
-    domain: str
-    company_name: str | None = None
-    score: float | None = None
+class CompetitorDiscoveryInput(BaseModel):
+    url: HttpUrl
+    max_results: int = 10
+    provider: DiscoveryProvider = DiscoveryProvider.HYBRID
 
 
-class CompetitorDiscoveryInput(BaseAgentInput):
-    max_results: int = 5
-
-
-class CompetitorDiscoveryOutput(BaseAgentOutput):
-    competitors: list[Competitor]
+class CompetitorDiscoveryOutput(BaseModel):
+    discovery_result: CompetitorDiscoveryResult
+    execution_time: float = 0.0

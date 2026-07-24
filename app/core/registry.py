@@ -1,4 +1,5 @@
 from app.agents.crawler import WebCrawlerAgent
+from app.agents.competitors import CompetitorDiscoveryAgent
 
 
 class AgentRegistry:
@@ -14,6 +15,5 @@ class AgentRegistry:
 
 registry = AgentRegistry()
 
-registry.register(
-    WebCrawlerAgent()
-)
+registry.register(WebCrawlerAgent())
+registry.register(CompetitorDiscoveryAgent())

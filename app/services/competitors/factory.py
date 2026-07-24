@@ -1,0 +1,30 @@
+"""
+Competitor search provider factory.
+"""
+
+from .providers import BaseSearchProvider, MockSearchProvider
+from .enums import DiscoveryProvider
+
+
+class DiscoveryProviderFactory:
+    """
+    Creates competitor discovery providers.
+    """
+
+    @staticmethod
+    def create(
+        provider: DiscoveryProvider,
+    ) -> BaseSearchProvider:
+
+        if provider == DiscoveryProvider.SEARCH:
+            return MockSearchProvider()
+
+        if provider == DiscoveryProvider.HYBRID:
+            return MockSearchProvider()
+
+        if provider == DiscoveryProvider.LLM:
+            return MockSearchProvider()
+
+        raise ValueError(
+            f"Unsupported provider: {provider}"
+        )
