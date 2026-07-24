@@ -29,11 +29,17 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+from fastapi.responses import RedirectResponse
+
 # Include v1 API router
 app.include_router(
     api_router,
     prefix="/api/v1",
 )
+
+@app.get("/", include_in_schema=False)
+async def root_redirect():
+    return RedirectResponse(url="/docs")
 
 def main():
     logger.info("Running local development web server...")
