@@ -2,7 +2,8 @@ from fastapi import APIRouter, Depends, HTTPException, status
 
 from app.agents.crawler import WebCrawlerAgent
 from app.core.context import AgentContext
-from app.schemas.crawler import CrawlerInput, CrawlerOutput
+from app.models.reports.website_report import WebsiteReport
+from app.schemas.crawler import CrawlerInput
 
 router = APIRouter(
     prefix="/crawler",
@@ -25,14 +26,14 @@ async def get_context() -> AgentContext:
 
 @router.post(
     "/crawl",
-    response_model=CrawlerOutput,
+    response_model=WebsiteReport,
     status_code=status.HTTP_200_OK,
     summary="Crawl a website",
 )
 async def crawl_website(
     request: CrawlerInput,
     context: AgentContext = Depends(get_context),
-) -> CrawlerOutput:
+) -> WebsiteReport:
     """
     Crawl a website using the configured provider.
     """

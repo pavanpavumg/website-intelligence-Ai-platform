@@ -12,16 +12,14 @@ This agent intentionally contains no crawling logic.
 
 from app.core.agent import BaseAgent
 from app.core.context import AgentContext
-from app.schemas.crawler import (
-    CrawlerInput,
-    CrawlerOutput,
-)
+from app.schemas.crawler import CrawlerInput
+from app.models.reports.website_report import WebsiteReport
 from app.services.crawler import crawler_manager
 from app.services.storage import storage_manager
 
 
 class WebCrawlerAgent(
-    BaseAgent[CrawlerInput, CrawlerOutput]
+    BaseAgent[CrawlerInput, WebsiteReport]
 ):
     """Production Web Crawler Agent."""
 
@@ -33,7 +31,7 @@ class WebCrawlerAgent(
         self,
         context: AgentContext,
         input_data: CrawlerInput,
-    ) -> CrawlerOutput:
+    ) -> WebsiteReport:
 
         self.logger.info(
             f"Starting crawl: {input_data.url}"
@@ -51,6 +49,7 @@ class WebCrawlerAgent(
             f"Crawl completed ({len(crawl_result.pages)} pages)"
         )
 
-        return CrawlerOutput(
-            crawl_result=crawl_result
+        return WebsiteReport(
+            url=str(input_data.url),
+            crawl=crawl_result.model_dump()
         )

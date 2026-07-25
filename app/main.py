@@ -67,7 +67,7 @@ async def root_redirect():
 def main():
     logger.info("Running local development web server...")
     # Start local uvicorn server on port 8000
-    uvicorn.run("app.main:app", host="127.0.0.1", port=8000, reload=False)
+    uvicorn.run("app.main:app", host="127.0.0.1", port=8000, reload=True)
 
 if __name__ == "__main__":
     try:

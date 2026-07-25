@@ -38,10 +38,15 @@ async def test_agent_calls_manager(mocker):
 
     agent = WebCrawlerAgent()
 
-    await agent.execute(
+    input_data = mocker.Mock()
+    input_data.url = "https://example.com"
+
+    result = await agent.execute(
         context=mocker.Mock(),
-        input_data=mocker.Mock(),
+        input_data=input_data,
     )
 
+    assert result.url == "https://example.com"
+    assert result.crawl is not None
     manager.crawl.assert_called_once()
     storage.save_crawl.assert_called_once()
