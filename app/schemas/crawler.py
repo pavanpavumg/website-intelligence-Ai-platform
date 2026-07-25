@@ -13,6 +13,7 @@ class CrawlerInput(BaseModel):
     follow_links: bool = True
     provider: CrawlProvider = CrawlProvider.FIRECRAWL
     strategy: CrawlStrategy = CrawlStrategy.FULL_SITE
+    use_cache: bool = True
 
 
 class CrawlerOutput(BaseModel):
