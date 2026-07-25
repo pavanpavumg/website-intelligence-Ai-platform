@@ -64,11 +64,8 @@ class FirecrawlProvider(BaseCrawlerProvider):
 
     def _build_options(self, request: CrawlRequest) -> dict:
         return {
-            "limit": request.max_pages,
-            "scrapeOptions": {
-                "formats": ["markdown", "html"],
-                "onlyMainContent": True
-            }
+            "formats": ["markdown", "html"],
+            "only_main_content": True
         }
 
     async def _execute(self, url: HttpUrl, options: dict) -> dict:
@@ -88,15 +85,10 @@ class FirecrawlProvider(BaseCrawlerProvider):
             }
 
         try:
-            scrape_opts = options.get("scrapeOptions", {})
-            formats = scrape_opts.get("formats", ["markdown", "html"])
-            only_main_content = scrape_opts.get("onlyMainContent", True)
-
             doc = await asyncio.to_thread(
                 self.client.scrape,
                 str(url),
-                formats=formats,
-                only_main_content=only_main_content,
+                **options,
             )
             
             doc_dict = doc.model_dump() if hasattr(doc, "model_dump") else (doc if isinstance(doc, dict) else {})
