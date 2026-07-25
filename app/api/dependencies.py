@@ -1,16 +1,16 @@
 from functools import lru_cache
 
 from app.services.intelligence.manager import IntelligenceManager
-from app.services.intelligence.pipeline import IntelligencePipeline
 from app.services.intelligence.orchestrator import (
-    TargetExtractionStep,
+    ComparisonStep,
     CompetitorExtractionStep,
     FeatureExtractionStep,
-    TechnologyDetectionStep,
-    SEOAnalysisStep,
-    ComparisonStep,
     ReportGenerationStep,
+    SEOAnalysisStep,
+    TargetExtractionStep,
+    TechnologyDetectionStep,
 )
+from app.services.intelligence.pipeline import IntelligencePipeline
 
 
 @lru_cache

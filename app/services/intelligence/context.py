@@ -3,11 +3,10 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from app.services.intelligence.models import (
-    WebsiteSnapshot,
-    IntelligenceReport,
     ComparisonResult,
+    IntelligenceReport,
+    WebsiteSnapshot,
 )
-
 from app.services.intelligence.seo_models import SEOAudit
 
 

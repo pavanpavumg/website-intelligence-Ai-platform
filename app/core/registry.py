@@ -1,5 +1,5 @@
-from app.agents.crawler import WebCrawlerAgent
 from app.agents.competitors import CompetitorDiscoveryAgent
+from app.agents.crawler import WebCrawlerAgent
 
 
 class AgentRegistry:

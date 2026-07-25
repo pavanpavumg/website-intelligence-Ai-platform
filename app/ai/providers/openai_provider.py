@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import asyncio
 import time
-from openai import AsyncOpenAI
+
 from loguru import logger
+from openai import AsyncOpenAI
 
 from app.config import settings
-from .base import LLMProvider, LLMResponse, LLMProviderError
+
+from .base import LLMProvider, LLMProviderError, LLMResponse
 
 
 class OpenAIProvider(LLMProvider):

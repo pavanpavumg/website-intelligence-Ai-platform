@@ -12,12 +12,10 @@ This agent intentionally contains no crawling logic.
 
 from app.core.agent import BaseAgent
 from app.core.context import AgentContext
-
 from app.schemas.crawler import (
     CrawlerInput,
     CrawlerOutput,
 )
-
 from app.services.crawler import crawler_manager
 from app.services.storage import storage_manager
 

@@ -3,7 +3,6 @@ Competitor discovery models.
 """
 
 from datetime import datetime
-from typing import List
 
 from pydantic import BaseModel, Field, HttpUrl
 
@@ -71,11 +70,11 @@ class CompetitorDiscoveryResult(BaseModel):
 
     provider: DiscoveryProvider
 
-    competitors: List[Competitor] = Field(default_factory=list)
+    competitors: list[Competitor] = Field(default_factory=list)
 
     statistics: CompetitorDiscoveryStatistics
 
-    errors: List[str] = Field(default_factory=list)
+    errors: list[str] = Field(default_factory=list)
 
     started_at: datetime
 

@@ -1,13 +1,13 @@
 from __future__ import annotations
 
 import uuid
-from sqlalchemy import ForeignKey, String, Float, Text, JSON
+
+from sqlalchemy import JSON, Float, ForeignKey, String, Text
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
-from app.db.mixins import TimestampMixin
-from app.db.mixins import UUIDMixin
+from app.db.mixins import TimestampMixin, UUIDMixin
 
 
 class CompetitorModel(

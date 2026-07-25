@@ -1,13 +1,19 @@
 import asyncio
-import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
+
 from loguru import logger
 from pydantic import HttpUrl
 
 from app.config import settings
-from app.services.crawler.exceptions import InvalidURLException, ProviderException
 from app.services.crawler.enums import CrawlProvider, CrawlStatus
-from app.services.crawler.models import CrawlRequest, CrawlResult, CrawledPage, CrawlStatistics
+from app.services.crawler.exceptions import InvalidURLException, ProviderException
+from app.services.crawler.models import (
+    CrawledPage,
+    CrawlRequest,
+    CrawlResult,
+    CrawlStatistics,
+)
+
 from .base import BaseCrawlerProvider
 from .utils import extract_metadata_from_html
 
@@ -34,7 +40,7 @@ class FirecrawlProvider(BaseCrawlerProvider):
             self.client = None
 
     async def crawl(self, request: CrawlRequest) -> CrawlResult:
-        started_at = datetime.now(timezone.utc)
+        started_at = datetime.now(UTC)
         self.logger.info(f"Starting crawl | Target URL: {request.url}")
 
         self._validate_request(request)
@@ -82,8 +88,27 @@ class FirecrawlProvider(BaseCrawlerProvider):
             }
 
         try:
-            response = await asyncio.to_thread(self.client.scrape_url, str(url), options)
-            return response
+            scrape_opts = options.get("scrapeOptions", {})
+            formats = scrape_opts.get("formats", ["markdown", "html"])
+            only_main_content = scrape_opts.get("onlyMainContent", True)
+
+            doc = await asyncio.to_thread(
+                self.client.scrape,
+                str(url),
+                formats=formats,
+                only_main_content=only_main_content,
+            )
+            
+            doc_dict = doc.model_dump() if hasattr(doc, "model_dump") else (doc if isinstance(doc, dict) else {})
+            return {
+                "success": True,
+                "data": {
+                    "url": str(url),
+                    "markdown": doc_dict.get("markdown"),
+                    "html": doc_dict.get("html"),
+                    "metadata": doc_dict.get("metadata", {}),
+                }
+            }
         except Exception as e:
             err_msg = str(e)
             if "unauthorized" in err_msg.lower() or "401" in err_msg:
@@ -124,7 +149,7 @@ class FirecrawlProvider(BaseCrawlerProvider):
         return pages
 
     def _build_result(self, request: CrawlRequest, response: dict, started_at: datetime) -> CrawlResult:
-        completed_at = datetime.now(timezone.utc)
+        completed_at = datetime.now(UTC)
         duration = (completed_at - started_at).total_seconds()
         errors = []
 

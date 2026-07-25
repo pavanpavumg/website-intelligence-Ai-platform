@@ -1,9 +1,9 @@
 import pytest
 
 from app.services.intelligence.comparison import ComparisonEngine
-from app.services.intelligence.models import WebsiteSnapshot, Feature, Technology
-from app.services.intelligence.seo_models import SEOAudit
 from app.services.intelligence.enums import FeatureCategory, TechnologyCategory
+from app.services.intelligence.models import Feature, Technology, WebsiteSnapshot
+from app.services.intelligence.seo_models import SEOAudit
 
 
 @pytest.mark.asyncio

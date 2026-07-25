@@ -1,20 +1,21 @@
-import pytest
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from unittest.mock import patch
 
+import pytest
+
+from app.services.crawler.enums import CrawlProvider, CrawlStatus
+from app.services.crawler.models import CrawledPage, CrawlResult, CrawlStatistics
 from app.services.intelligence import (
-    IntelligencePipeline,
-    IntelligenceManager,
-    TargetExtractionStep,
+    ComparisonStep,
     CompetitorExtractionStep,
     FeatureExtractionStep,
-    TechnologyDetectionStep,
-    SEOAnalysisStep,
-    ComparisonStep,
+    IntelligenceManager,
+    IntelligencePipeline,
     ReportGenerationStep,
+    SEOAnalysisStep,
+    TargetExtractionStep,
+    TechnologyDetectionStep,
 )
-from app.services.crawler.models import CrawlResult, CrawledPage, CrawlStatistics
-from app.services.crawler.enums import CrawlStatus, CrawlProvider
 
 
 @pytest.mark.asyncio
@@ -51,8 +52,8 @@ async def test_intelligence_pipeline():
         root_url="https://target.com",
         pages=[mock_target_page],
         statistics=CrawlStatistics(),
-        started_at=datetime.now(timezone.utc),
-        completed_at=datetime.now(timezone.utc)
+        started_at=datetime.now(UTC),
+        completed_at=datetime.now(UTC)
     )
 
     mock_competitor_crawl = CrawlResult(
@@ -61,8 +62,8 @@ async def test_intelligence_pipeline():
         root_url="https://competitor.com",
         pages=[mock_competitor_page],
         statistics=CrawlStatistics(),
-        started_at=datetime.now(timezone.utc),
-        completed_at=datetime.now(timezone.utc)
+        started_at=datetime.now(UTC),
+        completed_at=datetime.now(UTC)
     )
 
     with patch("app.services.intelligence.orchestrator.crawler_manager.crawl") as mock_crawl:

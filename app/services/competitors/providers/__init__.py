@@ -4,7 +4,7 @@ from .search_provider import MockSearchProvider
 
 __all__ = [
     "BaseSearchProvider",
+    "MockSearchProvider",
     "SearchCandidate",
     "SearchResponse",
-    "MockSearchProvider",
 ]

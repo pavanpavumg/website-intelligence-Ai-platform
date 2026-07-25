@@ -1,13 +1,13 @@
 from __future__ import annotations
 
 import uuid
-from sqlalchemy import ForeignKey, Text, JSON
+
+from sqlalchemy import JSON, ForeignKey, Text
 from sqlalchemy.dialects.postgresql import UUID
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
-from app.db.mixins import TimestampMixin
-from app.db.mixins import UUIDMixin
+from app.db.mixins import TimestampMixin, UUIDMixin
 
 
 class ReportModel(

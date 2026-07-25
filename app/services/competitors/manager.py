@@ -6,18 +6,18 @@ Coordinates the complete competitor discovery workflow.
 
 from __future__ import annotations
 
-from datetime import datetime, UTC
+from datetime import UTC, datetime
 from time import perf_counter
 
 from loguru import logger
 
+from .enums import DiscoveryStatus
 from .factory import DiscoveryProviderFactory
 from .models import (
     CompetitorDiscoveryRequest,
     CompetitorDiscoveryResult,
     CompetitorDiscoveryStatistics,
 )
-from .enums import DiscoveryStatus
 from .validator import CompetitorValidator
 
 

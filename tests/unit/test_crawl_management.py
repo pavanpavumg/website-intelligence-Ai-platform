@@ -1,5 +1,6 @@
-import pytest
 from unittest.mock import AsyncMock
+
+import pytest
 
 from app.providers.crawl_provider import CrawlProvider
 from app.services.crawl_manager import CrawlManager

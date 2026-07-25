@@ -1,2 +1,2 @@
-from .settings import settings
 from .constants import *
+from .settings import settings

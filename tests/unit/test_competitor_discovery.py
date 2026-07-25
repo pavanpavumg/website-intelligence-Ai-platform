@@ -1,11 +1,11 @@
 import pytest
 
 from app.services.competitors import discovery_manager
-from app.services.competitors.models import CompetitorDiscoveryRequest
 from app.services.competitors.enums import DiscoveryProvider, DiscoveryStatus
+from app.services.competitors.models import CompetitorDiscoveryRequest
+from app.services.competitors.providers.models import SearchCandidate
 from app.services.competitors.providers.search_provider import MockSearchProvider
 from app.services.competitors.validator import CompetitorValidator
-from app.services.competitors.providers.models import SearchCandidate
 
 
 @pytest.mark.asyncio

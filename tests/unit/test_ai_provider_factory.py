@@ -1,11 +1,12 @@
-import pytest
 from unittest.mock import patch
+
+import pytest
 from pydantic import SecretStr
 
-from app.config import settings
 from app.ai.providers.factory import AIProviderFactory
 from app.ai.providers.gemini_provider import GeminiProvider
 from app.ai.providers.openai_provider import OpenAIProvider
+from app.config import settings
 
 
 def test_factory_creates_correct_provider():

@@ -7,12 +7,12 @@ from __future__ import annotations
 from loguru import logger
 
 from app.services.crawler import crawler_manager
+from app.services.intelligence.comparison import ComparisonEngine
 from app.services.intelligence.extractor import ContentExtractor
 from app.services.intelligence.feature_extractor import FeatureExtractor
-from app.services.intelligence.technology_detector import TechnologyDetector
-from app.services.intelligence.seo import SEOAnalyzer
-from app.services.intelligence.comparison import ComparisonEngine
 from app.services.intelligence.report import ReportGenerator
+from app.services.intelligence.seo import SEOAnalyzer
+from app.services.intelligence.technology_detector import TechnologyDetector
 
 from .context import IntelligenceContext
 from .interfaces import PipelineStep

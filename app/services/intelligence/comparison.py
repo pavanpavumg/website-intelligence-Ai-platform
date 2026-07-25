@@ -16,7 +16,6 @@ from .comparators import (
     SEOComparator,
     TechnologyComparator,
 )
-
 from .weights import (
     CONTENT_WEIGHT,
     FEATURE_WEIGHT,

@@ -123,7 +123,7 @@ class AgentOrchestrator:
                     duration_seconds=perf_counter() - timer,
                     attempts=attempts,
                 )
-            except asyncio.TimeoutError as exc:
+            except TimeoutError as exc:
                 last_error = AgentExecutionError(
                     agent_name, f"timed out after {metadata.timeout_seconds}s", cause=exc
                 )

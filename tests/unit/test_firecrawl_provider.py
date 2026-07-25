@@ -1,10 +1,10 @@
-import pytest
 from unittest.mock import AsyncMock
-from datetime import datetime, timezone
 
+import pytest
+
+from app.services.crawler.enums import CrawlProvider, CrawlStrategy
 from app.services.crawler.firecrawl import FirecrawlProvider
 from app.services.crawler.models import CrawlRequest
-from app.services.crawler.enums import CrawlProvider, CrawlStrategy
 
 
 @pytest.mark.asyncio

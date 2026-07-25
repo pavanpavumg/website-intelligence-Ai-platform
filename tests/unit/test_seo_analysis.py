@@ -1,7 +1,6 @@
 import pytest
 
-from app.services.intelligence.models import SEOData
-from app.services.intelligence.models import WebsiteSnapshot
+from app.services.intelligence.models import SEOData, WebsiteSnapshot
 from app.services.intelligence.seo import SEOAnalyzer
 
 

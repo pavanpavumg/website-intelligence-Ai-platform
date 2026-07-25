@@ -1,4 +1,5 @@
 from pydantic import BaseModel, HttpUrl
+
 from app.services.competitors.enums import DiscoveryProvider
 from app.services.competitors.models import CompetitorDiscoveryResult
 

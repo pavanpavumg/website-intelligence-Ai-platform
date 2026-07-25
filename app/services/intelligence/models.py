@@ -2,16 +2,16 @@
 Domain models for Website Intelligence.
 """
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Any
 
 from pydantic import BaseModel, Field, HttpUrl
 
 from .enums import (
     FeatureCategory,
+    ReportStatus,
     TechnologyCategory,
     WebsiteType,
-    ReportStatus,
 )
 
 
@@ -171,5 +171,5 @@ class IntelligenceReport(BaseModel):
     recommendations: list[str] = Field(default_factory=list)
 
     generated_at: datetime = Field(
-        default_factory=lambda: datetime.now(timezone.utc),
+        default_factory=lambda: datetime.now(UTC),
     )

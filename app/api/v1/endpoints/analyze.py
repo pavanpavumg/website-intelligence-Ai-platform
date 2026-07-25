@@ -1,10 +1,8 @@
-from fastapi import APIRouter
-from fastapi import Depends
+from fastapi import APIRouter, Depends
 
 from app.api.dependencies import (
     get_intelligence_manager,
 )
-
 from app.schemas.analyze import (
     AnalyzeRequest,
     AnalyzeResponse,

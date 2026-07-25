@@ -1,7 +1,7 @@
 from app.services.crawler.base import BaseCrawlerProvider
+from app.services.crawler.crawl4ai import Crawl4AIProvider
 from app.services.crawler.enums import CrawlProvider
 from app.services.crawler.firecrawl import FirecrawlProvider
-from app.services.crawler.crawl4ai import Crawl4AIProvider
 
 
 class CrawlerFactory:

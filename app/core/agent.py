@@ -5,6 +5,7 @@ from typing import Generic, TypeVar
 from pydantic import BaseModel
 
 from app.utils import get_logger
+
 from .context import AgentContext
 
 InputModel = TypeVar("InputModel", bound=BaseModel)
@@ -50,4 +51,3 @@ class BaseAgent(ABC, Generic[InputModel, OutputModel]):
         """
         Business logic implemented by child classes.
         """
-        pass

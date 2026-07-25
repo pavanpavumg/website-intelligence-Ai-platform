@@ -1,7 +1,9 @@
 import hashlib
-from pathlib import Path
+
 from loguru import logger
-from app.services.storage import storage, CACHE
+
+from app.services.storage import CACHE, storage
+
 from .models import CrawlRequest, CrawlResult
 
 

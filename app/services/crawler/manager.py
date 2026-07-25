@@ -1,12 +1,12 @@
 import asyncio
 import time
-from typing import Any, Protocol
+from typing import Protocol
 
-from app.utils.logger import get_logger
-from app.services.crawler.factory import CrawlerFactory
-from app.services.crawler.models import CrawlRequest, CrawlResult
 from app.services.crawler.cache import CrawlerCache
 from app.services.crawler.enums import CrawlStatus
+from app.services.crawler.factory import CrawlerFactory
+from app.services.crawler.models import CrawlRequest, CrawlResult
+from app.utils.logger import get_logger
 
 logger = get_logger("CrawlerManager")
 

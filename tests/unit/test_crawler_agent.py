@@ -1,10 +1,11 @@
-import pytest
+from datetime import UTC, datetime
 from unittest.mock import AsyncMock
-from datetime import datetime, timezone
+
+import pytest
 
 from app.agents.crawler.web_crawler_agent import WebCrawlerAgent
+from app.services.crawler.enums import CrawlProvider, CrawlStatus
 from app.services.crawler.models import CrawlResult, CrawlStatistics
-from app.services.crawler.enums import CrawlStatus, CrawlProvider
 
 
 @pytest.mark.asyncio
@@ -18,8 +19,8 @@ async def test_agent_calls_manager(mocker):
         root_url="https://example.com",
         pages=[],
         statistics=CrawlStatistics.model_construct(total_pages=0, successful_pages=0, failed_pages=0, crawl_duration=0.1),
-        started_at=datetime.now(timezone.utc),
-        completed_at=datetime.now(timezone.utc),
+        started_at=datetime.now(UTC),
+        completed_at=datetime.now(UTC),
         errors=[]
     )
     manager.crawl.return_value = mock_result

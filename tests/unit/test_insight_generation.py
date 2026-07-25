@@ -1,8 +1,12 @@
 import pytest
 
-from app.ai.providers.base import LLMProvider, LLMResponse
 from app.ai.insight_generator import InsightGenerator
-from app.services.intelligence.models import IntelligenceReport, ComparisonResult, WebsiteSnapshot
+from app.ai.providers.base import LLMProvider, LLMResponse
+from app.services.intelligence.models import (
+    ComparisonResult,
+    IntelligenceReport,
+    WebsiteSnapshot,
+)
 
 
 class MockLLMProvider(LLMProvider):

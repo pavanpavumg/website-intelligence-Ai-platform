@@ -1,12 +1,14 @@
 import sys
+from contextlib import asynccontextmanager
+
 import uvicorn
 from fastapi import FastAPI
 from loguru import logger
 
-from contextlib import asynccontextmanager
+from app.api.v1.router import api_router
 from app.config import settings
 from app.services.storage import storage
-from app.api.v1.router import api_router
+
 
 def _check_provider_keys():
     provider = settings.AI_PROVIDER.lower()

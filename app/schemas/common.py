@@ -1,5 +1,6 @@
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from enum import Enum
+
 from pydantic import BaseModel, Field
 
 
@@ -17,4 +18,4 @@ class BaseAgentInput(BaseModel):
 class BaseAgentOutput(BaseModel):
     status: AgentStatus
     execution_time: float
-    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+    timestamp: datetime = Field(default_factory=lambda: datetime.now(UTC))

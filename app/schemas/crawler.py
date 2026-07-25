@@ -1,4 +1,5 @@
 from pydantic import BaseModel, HttpUrl
+
 from app.services.crawler.enums import (
     CrawlProvider,
     CrawlStrategy,

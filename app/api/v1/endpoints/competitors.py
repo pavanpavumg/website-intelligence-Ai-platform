@@ -2,7 +2,7 @@
 Competitor Discovery API.
 """
 
-from datetime import datetime, UTC
+from datetime import UTC, datetime
 from uuid import uuid4
 
 from fastapi import APIRouter, HTTPException
@@ -12,13 +12,11 @@ from app.agents.competitors import (
     CompetitorAgentContext,
     CompetitorDiscoveryAgent,
 )
-
 from app.schemas.competitors import (
     CompetitorDiscoverRequest,
     CompetitorDiscoverResponse,
     CompetitorResponse,
 )
-
 from app.services.competitors.models import (
     CompetitorDiscoveryRequest,
 )

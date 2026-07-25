@@ -1,8 +1,10 @@
-import pytest
 from unittest.mock import patch
-from app.providers.firecrawl_provider import FirecrawlProvider, CrawlProviderError
-from app.config import settings
+
+import pytest
 from pydantic import SecretStr
+
+from app.config import settings
+from app.providers.firecrawl_provider import CrawlProviderError, FirecrawlProvider
 
 
 def test_validation_raises_on_empty_api_key():
@@ -22,7 +24,7 @@ async def test_crawl_normalizes_response():
             "metadata": {"title": "Mock Title"}
         }
         
-        with patch.object(provider.client, "scrape_url", return_value=mock_result) as mock_scrape:
+        with patch.object(provider.client, "scrape", return_value=mock_result) as mock_scrape:
             res = await provider.crawl("https://example.com")
             
             assert res["url"] == "https://example.com"
@@ -37,7 +39,7 @@ async def test_crawl_retries_and_raises():
     with patch.object(settings, "FIRECRAWL_API_KEY", SecretStr("test-key")):
         provider = FirecrawlProvider()
         
-        with patch.object(provider.client, "scrape_url", side_effect=Exception("API Error")) as mock_scrape:
+        with patch.object(provider.client, "scrape", side_effect=Exception("API Error")) as mock_scrape:
             with patch("asyncio.sleep", return_value=None) as mock_sleep:
                 with pytest.raises(CrawlProviderError, match="Failed to crawl https://example.com after 3 attempts"):
                     await provider.crawl("https://example.com")

@@ -1,12 +1,10 @@
 from __future__ import annotations
 
-from sqlalchemy import Enum
-from sqlalchemy import String
+from sqlalchemy import Enum, String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db.base import Base
-from app.db.mixins import TimestampMixin
-from app.db.mixins import UUIDMixin
+from app.db.mixins import TimestampMixin, UUIDMixin
 
 from .enums import AnalysisStatus
 

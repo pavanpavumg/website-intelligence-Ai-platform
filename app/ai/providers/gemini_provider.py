@@ -2,11 +2,14 @@ from __future__ import annotations
 
 import asyncio
 import time
-import google.generativeai as genai
+
+from google import genai
+from google.genai import types
 from loguru import logger
 
 from app.config import settings
-from .base import LLMProvider, LLMResponse, LLMProviderError
+
+from .base import LLMProvider, LLMProviderError, LLMResponse
 
 
 class GeminiProvider(LLMProvider):
@@ -22,12 +25,8 @@ class GeminiProvider(LLMProvider):
         if not api_key:
             raise ValueError("GEMINI_API_KEY is missing.")
 
-        genai.configure(
+        self.client = genai.Client(
             api_key=api_key,
-        )
-
-        self.model = genai.GenerativeModel(
-            settings.GEMINI_MODEL
         )
 
     async def generate(
@@ -42,11 +41,12 @@ class GeminiProvider(LLMProvider):
         for attempt in range(3):
             try:
                 response = await asyncio.wait_for(
-                    self.model.generate_content_async(
-                        prompt,
-                        generation_config={
-                            "temperature": temperature,
-                        },
+                    self.client.aio.models.generate_content(
+                        model=settings.GEMINI_MODEL,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            temperature=temperature,
+                        ),
                     ),
                     timeout=60,
                 )
@@ -78,7 +78,10 @@ class GeminiProvider(LLMProvider):
 
         try:
             await asyncio.wait_for(
-                self.model.generate_content_async("Hello"),
+                self.client.aio.models.generate_content(
+                    model=settings.GEMINI_MODEL,
+                    contents="Hello",
+                ),
                 timeout=10,
             )
             return True

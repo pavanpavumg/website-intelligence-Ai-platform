@@ -1,18 +1,18 @@
-import pytest
-from datetime import datetime, timezone
+from datetime import UTC, datetime
+
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
 from app.db.base import Base
 from app.models import (
     Analysis,
-    WebsiteSnapshot,
+    AuditLogModel,
     CompetitorModel,
-    ReportModel,
     CrawlResultModel,
     JobModel,
+    ReportModel,
     UserModel,
-    AuditLogModel,
+    WebsiteSnapshot,
 )
 from app.models.enums import AnalysisStatus
 
@@ -51,8 +51,8 @@ def test_metadata_compiles():
         provider="firecrawl",
         root_url="https://example.com",
         total_pages=5,
-        started_at=datetime.now(timezone.utc),
-        completed_at=datetime.now(timezone.utc)
+        started_at=datetime.now(UTC),
+        completed_at=datetime.now(UTC)
     )
     session.add(crawl_res)
 

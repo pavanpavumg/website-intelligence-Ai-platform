@@ -1,11 +1,13 @@
 from pathlib import Path
-from typing import Any, Type, TypeVar
+from typing import Any, TypeVar
+
 from pydantic import BaseModel
 
 from app.utils import get_logger
-from .paths import ALL_DIRECTORIES
-from .local import LocalStorage
+
 from .base import BaseStorage
+from .local import LocalStorage
+from .paths import ALL_DIRECTORIES
 from .serializers import ModelSerializer
 
 logger = get_logger("StorageManager")
@@ -65,15 +67,16 @@ class StorageManager:
         json_str = ModelSerializer.to_json(model)
         return self.save_text(path, json_str)
 
-    def load_model(self, path: Path, model_class: Type[ModelVar]) -> ModelVar:
+    def load_model(self, path: Path, model_class: type[ModelVar]) -> ModelVar:
         """Load and deserialize a JSON file into a Pydantic model."""
         json_str = self.load_text(path)
         return ModelSerializer.from_json(model_class, json_str)
 
     async def save_crawl(self, result: Any) -> Path:
         """Save crawl results asynchronously to the RAW_CRAWLS path."""
-        from .paths import RAW_CRAWLS
         import asyncio
+
+        from .paths import RAW_CRAWLS
         
         domain = result.root_url.host or "unknown"
         timestamp_str = result.started_at.strftime("%Y%m%d_%H%M%S")

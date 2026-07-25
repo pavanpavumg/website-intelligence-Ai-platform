@@ -1,11 +1,11 @@
+from unittest.mock import AsyncMock, MagicMock, patch
+
 import pytest
-from unittest.mock import patch, MagicMock, AsyncMock
 from pydantic import SecretStr
 
-from app.config import settings
 from app.ai.providers.gemini_provider import GeminiProvider
 from app.ai.providers.openai_provider import OpenAIProvider
-from app.ai.providers.base import LLMProviderError
+from app.config import settings
 
 
 def test_gemini_raises_on_empty_api_key():
@@ -54,7 +54,7 @@ async def test_gemini_generate_normalizes_dto():
         mock_response = MagicMock()
         mock_response.text = "## Hello from mock Gemini"
         
-        with patch.object(provider.model, "generate_content_async", new_callable=AsyncMock) as mock_generate:
+        with patch.object(provider.client.aio.models, "generate_content", new_callable=AsyncMock) as mock_generate:
             mock_generate.return_value = mock_response
             res = await provider.generate("Write a greeting")
             

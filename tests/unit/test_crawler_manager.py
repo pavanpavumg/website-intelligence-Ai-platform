@@ -1,9 +1,10 @@
-import pytest
 from unittest.mock import AsyncMock
 
+import pytest
+
+from app.services.crawler.enums import CrawlProvider, CrawlStatus, CrawlStrategy
 from app.services.crawler.manager import CrawlerManager
 from app.services.crawler.models import CrawlRequest
-from app.services.crawler.enums import CrawlStatus, CrawlProvider, CrawlStrategy
 
 
 @pytest.mark.asyncio

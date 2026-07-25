@@ -1,7 +1,8 @@
 from fastapi import APIRouter
-from app.api.v1.endpoints.crawler import router as crawler_router
-from app.api.v1.endpoints.competitors import router as competitors_router
+
 from app.api.v1.endpoints.analyze import router as analyze_router
+from app.api.v1.endpoints.competitors import router as competitors_router
+from app.api.v1.endpoints.crawler import router as crawler_router
 from app.api.v1.endpoints.health import router as health_router
 from app.api.v1.endpoints.version import router as version_router
 

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import asyncio
 import time
+
 from firecrawl import FirecrawlApp
 from loguru import logger
 
@@ -42,7 +43,7 @@ class FirecrawlProvider(CrawlProvider):
             try:
                 result = await asyncio.wait_for(
                     asyncio.to_thread(
-                        self.client.scrape_url,
+                        self.client.scrape,
                         url,
                         formats=["markdown", "html"],
                     ),
@@ -57,11 +58,12 @@ class FirecrawlProvider(CrawlProvider):
                     },
                 )
 
+                res_dict = result.model_dump() if hasattr(result, "model_dump") else (result if isinstance(result, dict) else {})
                 return {
                     "url": url,
-                    "markdown": result.get("markdown") if result else None,
-                    "html": result.get("html") if result else None,
-                    "metadata": result.get("metadata", {}) if result else {},
+                    "markdown": res_dict.get("markdown"),
+                    "html": res_dict.get("html"),
+                    "metadata": res_dict.get("metadata", {}),
                 }
             except Exception as exc:
                 last_error = exc
@@ -92,7 +94,7 @@ class FirecrawlProvider(CrawlProvider):
         try:
             await asyncio.wait_for(
                 asyncio.to_thread(
-                    self.client.scrape_url,
+                    self.client.scrape,
                     "https://example.com",
                 ),
                 timeout=10,

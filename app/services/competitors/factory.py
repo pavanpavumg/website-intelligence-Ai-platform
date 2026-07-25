@@ -2,8 +2,8 @@
 Competitor search provider factory.
 """
 
-from .providers import BaseSearchProvider, MockSearchProvider
 from .enums import DiscoveryProvider
+from .providers import BaseSearchProvider, MockSearchProvider
 
 
 class DiscoveryProviderFactory:

@@ -1,21 +1,27 @@
-import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from urllib.parse import urljoin
+
 from bs4 import BeautifulSoup
-from playwright.async_api import async_playwright
 from loguru import logger
+from playwright.async_api import async_playwright
 from pydantic import HttpUrl
+
 from .base import BaseCrawlerProvider
 from .enums import CrawlProvider, CrawlStatus
-from .models import CrawlRequest, CrawlResult, CrawledPage, CrawlStatistics
-from .utils import extract_metadata_from_html, html_to_markdown, clean_url, is_valid_sublink
+from .models import CrawledPage, CrawlRequest, CrawlResult, CrawlStatistics
+from .utils import (
+    clean_url,
+    extract_metadata_from_html,
+    html_to_markdown,
+    is_valid_sublink,
+)
 
 
 class Crawl4AIProvider(BaseCrawlerProvider):
     name = "crawl4ai"
 
     async def crawl(self, request: CrawlRequest) -> CrawlResult:
-        started_at = datetime.now(timezone.utc)
+        started_at = datetime.now(UTC)
         logger.info(f"Crawl4AI (Local Playwright Async) crawling target: {request.url}")
         
         crawled_pages = []
@@ -86,7 +92,7 @@ class Crawl4AIProvider(BaseCrawlerProvider):
             errors.append(f"Global driver failure: {e}")
             return await self._fallback_httpx_crawl(request, started_at, errors)
             
-        completed_at = datetime.now(timezone.utc)
+        completed_at = datetime.now(UTC)
         duration = (completed_at - started_at).total_seconds()
         
         stats = CrawlStatistics(
@@ -138,7 +144,7 @@ class Crawl4AIProvider(BaseCrawlerProvider):
             failed_urls.append(str(request.url))
             errors.append(f"Fallback crawl error: {ex}")
             
-        completed_at = datetime.now(timezone.utc)
+        completed_at = datetime.now(UTC)
         duration = (completed_at - started_at).total_seconds()
         
         stats = CrawlStatistics(

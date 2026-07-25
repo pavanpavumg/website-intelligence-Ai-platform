@@ -1,12 +1,13 @@
-import pytest
-import httpx
-from httpx import AsyncClient
+from datetime import UTC, datetime
 from unittest.mock import patch
-from datetime import datetime, timezone
+
+import httpx
+import pytest
+from httpx import AsyncClient
 
 from app.main import app
-from app.services.crawler.models import CrawlResult, CrawledPage, CrawlStatistics
-from app.services.crawler.enums import CrawlStatus, CrawlProvider
+from app.services.crawler.enums import CrawlProvider, CrawlStatus
+from app.services.crawler.models import CrawledPage, CrawlResult, CrawlStatistics
 
 
 @pytest.mark.asyncio
@@ -43,8 +44,8 @@ async def test_analyze_endpoint():
         root_url="https://target.com",
         pages=[mock_target_page],
         statistics=CrawlStatistics(),
-        started_at=datetime.now(timezone.utc),
-        completed_at=datetime.now(timezone.utc)
+        started_at=datetime.now(UTC),
+        completed_at=datetime.now(UTC)
     )
 
     mock_competitor_crawl = CrawlResult(
@@ -53,8 +54,8 @@ async def test_analyze_endpoint():
         root_url="https://competitor.com",
         pages=[mock_competitor_page],
         statistics=CrawlStatistics(),
-        started_at=datetime.now(timezone.utc),
-        completed_at=datetime.now(timezone.utc)
+        started_at=datetime.now(UTC),
+        completed_at=datetime.now(UTC)
     )
 
     with patch("app.services.intelligence.orchestrator.crawler_manager.crawl") as mock_crawl:

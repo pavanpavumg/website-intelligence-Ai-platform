@@ -1,7 +1,7 @@
 import pytest
 
-from app.services.intelligence.report import ReportGenerator
 from app.services.intelligence.models import ComparisonResult
+from app.services.intelligence.report import ReportGenerator
 
 
 @pytest.mark.asyncio

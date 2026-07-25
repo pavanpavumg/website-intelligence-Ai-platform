@@ -1,7 +1,7 @@
-from .agent import BaseAgent, AgentMetadata, WorkflowContext
+from .agent import AgentMetadata, BaseAgent, WorkflowContext
 
 __all__ = [
-    "BaseAgent",
     "AgentMetadata",
+    "BaseAgent",
     "WorkflowContext",
 ]
