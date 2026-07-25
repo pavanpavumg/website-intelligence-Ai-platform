@@ -1,6 +1,19 @@
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
+from dataclasses import dataclass
+
+
+@dataclass(slots=True)
+class LLMResponse:
+    text: str
+    model: str
+    provider: str
+    latency_ms: int
+
+
+class LLMProviderError(Exception):
+    """Raised when the configured LLM provider fails."""
 
 
 class LLMProvider(ABC):
@@ -13,9 +26,9 @@ class LLMProvider(ABC):
         self,
         prompt: str,
         temperature: float = 0.2,
-    ) -> str:
+    ) -> LLMResponse:
         """
-        Generate text.
+        Generate text response.
         """
 
     @abstractmethod

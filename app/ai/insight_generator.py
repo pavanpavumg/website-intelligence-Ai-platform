@@ -17,6 +17,7 @@ class InsightGenerator:
             report
         )
 
-        return await self.provider.generate(
+        response = await self.provider.generate(
             prompt
         )
+        return response.text

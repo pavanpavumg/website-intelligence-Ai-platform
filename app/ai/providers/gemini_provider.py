@@ -1,9 +1,12 @@
 from __future__ import annotations
 
+import asyncio
+import time
 import google.generativeai as genai
+from loguru import logger
 
 from app.config import settings
-from .base import LLMProvider
+from .base import LLMProvider, LLMResponse, LLMProviderError
 
 
 class GeminiProvider(LLMProvider):
@@ -16,37 +19,68 @@ class GeminiProvider(LLMProvider):
             else settings.GEMINI_API_KEY
         )
 
+        if not api_key:
+            raise ValueError("GEMINI_API_KEY is missing.")
+
         genai.configure(
             api_key=api_key,
         )
 
         self.model = genai.GenerativeModel(
-            "gemini-2.5-pro"
+            settings.GEMINI_MODEL
         )
 
     async def generate(
         self,
         prompt: str,
         temperature: float = 0.2,
-    ) -> str:
+    ) -> LLMResponse:
+        
+        start = time.perf_counter()
+        last_error = None
+        
+        for attempt in range(3):
+            try:
+                response = await asyncio.wait_for(
+                    self.model.generate_content_async(
+                        prompt,
+                        generation_config={
+                            "temperature": temperature,
+                        },
+                    ),
+                    timeout=60,
+                )
 
-        response = await self.model.generate_content_async(
-            prompt,
-            generation_config={
-                "temperature": temperature,
-            },
-        )
+                text = getattr(response, "text", None)
+                if not text:
+                    raise LLMProviderError("Gemini returned an empty response.")
 
-        return response.text
+                latency_ms = int((time.perf_counter() - start) * 1000)
+                
+                return LLMResponse(
+                    text=text,
+                    model=settings.GEMINI_MODEL,
+                    provider="gemini",
+                    latency_ms=latency_ms,
+                )
+            except Exception as exc:
+                last_error = exc
+                logger.warning(
+                    f"Gemini generation attempt {attempt + 1} failed: {exc}. Retrying..."
+                )
+                if attempt == 2:
+                    break
+                await asyncio.sleep(2 ** attempt)
+
+        raise LLMProviderError("Gemini generation failed after 3 attempts.") from last_error
 
     async def health_check(self) -> bool:
 
         try:
-
-            await self.model.generate_content_async("Hello")
-
+            await asyncio.wait_for(
+                self.model.generate_content_async("Hello"),
+                timeout=10,
+            )
             return True
-
         except Exception:
-
             return False

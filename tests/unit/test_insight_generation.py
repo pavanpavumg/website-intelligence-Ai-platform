@@ -1,14 +1,19 @@
 import pytest
 
-from app.ai.providers.base import LLMProvider
+from app.ai.providers.base import LLMProvider, LLMResponse
 from app.ai.insight_generator import InsightGenerator
 from app.services.intelligence.models import IntelligenceReport, ComparisonResult, WebsiteSnapshot
 
 
 class MockLLMProvider(LLMProvider):
 
-    async def generate(self, prompt: str, temperature: float = 0.2) -> str:
-        return "## Executive Summary\nMock analysis output."
+    async def generate(self, prompt: str, temperature: float = 0.2) -> LLMResponse:
+        return LLMResponse(
+            text="## Executive Summary\nMock analysis output.",
+            model="mock-model",
+            provider="mock",
+            latency_ms=10,
+        )
 
     async def health_check(self) -> bool:
         return True

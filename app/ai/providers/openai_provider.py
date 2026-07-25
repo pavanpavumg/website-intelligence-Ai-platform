@@ -1,9 +1,12 @@
 from __future__ import annotations
 
+import asyncio
+import time
 from openai import AsyncOpenAI
+from loguru import logger
 
 from app.config import settings
-from .base import LLMProvider
+from .base import LLMProvider, LLMResponse, LLMProviderError
 
 
 class OpenAIProvider(LLMProvider):
@@ -17,6 +20,9 @@ class OpenAIProvider(LLMProvider):
             else settings.OPENAI_API_KEY
         )
 
+        if not api_key:
+            raise ValueError("OPENAI_API_KEY is missing.")
+
         self.client = AsyncOpenAI(
             api_key=api_key
         )
@@ -26,20 +32,50 @@ class OpenAIProvider(LLMProvider):
         prompt: str,
         temperature: float = 0.2,
         **kwargs,
-    ) -> str:
+    ) -> LLMResponse:
+        
+        start = time.perf_counter()
+        last_error = None
+        model = kwargs.get("model", settings.OPENAI_MODEL)
+        
+        for attempt in range(3):
+            try:
+                response = await asyncio.wait_for(
+                    self.client.chat.completions.create(
+                        model=model,
+                        messages=[
+                            {
+                                "role": "user",
+                                "content": prompt,
+                            }
+                        ],
+                        temperature=kwargs.get("temperature", temperature),
+                    ),
+                    timeout=60,
+                )
 
-        response = await self.client.chat.completions.create(
-            model=kwargs.get("model", "gpt-4"),
-            messages=[
-                {
-                    "role": "user",
-                    "content": prompt,
-                }
-            ],
-            temperature=kwargs.get("temperature", temperature),
-        )
+                text = response.choices[0].message.content
+                if not text:
+                    raise LLMProviderError("OpenAI returned an empty response.")
 
-        return response.choices[0].message.content or ""
+                latency_ms = int((time.perf_counter() - start) * 1000)
+                
+                return LLMResponse(
+                    text=text,
+                    model=model,
+                    provider="openai",
+                    latency_ms=latency_ms,
+                )
+            except Exception as exc:
+                last_error = exc
+                logger.warning(
+                    f"OpenAI generation attempt {attempt + 1} failed: {exc}. Retrying..."
+                )
+                if attempt == 2:
+                    break
+                await asyncio.sleep(2 ** attempt)
+
+        raise LLMProviderError("OpenAI generation failed after 3 attempts.") from last_error
 
     async def health_check(self) -> bool:
         return bool(settings.OPENAI_API_KEY)
