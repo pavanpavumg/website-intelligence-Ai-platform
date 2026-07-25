@@ -1,57 +1,72 @@
+from __future__ import annotations
+
 from abc import ABC, abstractmethod
-from time import perf_counter
-from typing import Generic, TypeVar
+from dataclasses import dataclass, field
+from typing import Any, ClassVar, Generic, TypeVar
 
-from pydantic import BaseModel
-
-from app.utils import get_logger
-
-InputModel = TypeVar("InputModel", bound=BaseModel)
-OutputModel = TypeVar("OutputModel", bound=BaseModel)
+InputT = TypeVar("InputT")
+OutputT = TypeVar("OutputT")
 
 
-class BaseAgent(ABC, Generic[InputModel, OutputModel]):
+@dataclass(frozen=True, slots=True)
+class AgentMetadata:
     """
-    Base class for all platform agents.
+    Declarative facts about an agent, used by the registry/planner.
     """
 
-    name: str = "BaseAgent"
-    description: str = "Base Agent"
+    name: str
+    depends_on: tuple[str, ...] = field(default_factory=tuple)
+    timeout_seconds: float = 30.0
+    max_retries: int = 0
+    retry_backoff_seconds: float = 1.0
 
-    def __init__(self):
-        self.logger = get_logger(self.name)
+    def __post_init__(self) -> None:
+        if not self.name:
+            raise ValueError("AgentMetadata.name must be non-empty")
+        if self.timeout_seconds <= 0:
+            raise ValueError("timeout_seconds must be positive")
+        if self.max_retries < 0:
+            raise ValueError("max_retries cannot be negative")
 
-    def run(self, data: InputModel) -> OutputModel:
-        """
-        Common execution lifecycle.
-        """
 
-        self.logger.info(f"Starting {self.name}")
+class WorkflowContext:
+    """
+    Carries outputs between agents within a single workflow run.
+    """
 
-        start = perf_counter()
+    def __init__(self, *, request: Any) -> None:
+        self.request = request
+        self._outputs: dict[str, Any] = {}
 
+    def set_output(self, agent_name: str, output: Any) -> None:
+        self._outputs[agent_name] = output
+
+    def get_output(self, agent_name: str) -> Any:
         try:
-            result = self.execute(data)
+            return self._outputs[agent_name]
+        except KeyError as exc:
+            raise KeyError(
+                f"No output recorded for agent '{agent_name}' — it either "
+                "hasn't run yet or was skipped due to a failed dependency"
+            ) from exc
 
-            elapsed = perf_counter() - start
+    def has_output(self, agent_name: str) -> bool:
+        return agent_name in self._outputs
 
-            # Automatically set execution time in output result
-            if hasattr(result, "execution_time"):
-                result.execution_time = round(elapsed, 4)
 
-            self.logger.success(
-                f"{self.name} completed in {elapsed:.2f}s"
-            )
+class BaseAgent(ABC, Generic[InputT, OutputT]):
+    """
+    Base class for every agent in the platform.
+    """
 
-            return result
-
-        except Exception as exc:
-            self.logger.exception(exc)
-            raise
+    metadata: ClassVar[AgentMetadata]
 
     @abstractmethod
-    def execute(self, data: InputModel) -> OutputModel:
+    async def run(self, input_data: InputT, context: WorkflowContext) -> OutputT:
+        ...
+
+    async def health_check(self) -> bool:
         """
-        Business logic implemented by child classes.
+        Cheap liveness check. Default assumes healthy.
         """
-        pass
+        return True
