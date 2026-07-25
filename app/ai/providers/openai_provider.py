@@ -13,6 +13,7 @@ from .base import LLMProvider, LLMProviderError, LLMResponse
 
 class OpenAIProvider(LLMProvider):
     """OpenAI implementation."""
+    provider_name = "openai"
 
     def __init__(self):
         

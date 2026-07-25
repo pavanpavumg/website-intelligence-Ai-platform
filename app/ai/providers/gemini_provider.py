@@ -13,6 +13,7 @@ from .base import LLMProvider, LLMProviderError, LLMResponse
 
 
 class GeminiProvider(LLMProvider):
+    provider_name = "gemini"
 
     def __init__(self):
         

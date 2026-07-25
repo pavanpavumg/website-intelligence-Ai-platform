@@ -6475,3 +6475,910 @@ app.services.crawler.exceptions.ProviderException: Firecrawl API execution failu
 2026-07-25 15:41:12 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://slack.com/
 2026-07-25 15:41:12 | SUCCESS | web_crawler | Crawl completed (1 pages)
 2026-07-25 15:41:12 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-25 15:41:57 | INFO | System | Running local development web server...
+2026-07-25 15:41:59 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 15:41:59 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 15:41:59 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 15:42:11 | INFO | web_crawler | Starting web_crawler
+2026-07-25 15:42:11 | INFO | web_crawler | Starting crawl: https://slack.com/
+2026-07-25 15:42:11 | INFO | CrawlerManager | Starting crawl for https://slack.com/
+2026-07-25 15:42:11 | INFO | System | Cache hit for crawl target: https://slack.com/
+2026-07-25 15:42:11 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://slack.com/
+2026-07-25 15:42:11 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 15:42:11 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-25 15:44:48 | INFO | System | Running local development web server...
+2026-07-25 15:44:50 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 15:44:50 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 15:44:50 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 15:45:48 | INFO | web_crawler | Starting web_crawler
+2026-07-25 15:45:48 | INFO | web_crawler | Starting crawl: https://slack.com/
+2026-07-25 15:45:48 | INFO | CrawlerManager | Starting crawl for https://slack.com/
+2026-07-25 15:45:48 | INFO | System | Cache hit for crawl target: https://slack.com/
+2026-07-25 15:45:48 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://slack.com/
+2026-07-25 15:45:48 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 15:45:48 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-25 15:45:51 | INFO | web_crawler | Starting web_crawler
+2026-07-25 15:45:51 | INFO | web_crawler | Starting crawl: https://slack.com/
+2026-07-25 15:45:51 | INFO | CrawlerManager | Starting crawl for https://slack.com/
+2026-07-25 15:45:51 | INFO | System | Cache hit for crawl target: https://slack.com/
+2026-07-25 15:45:51 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://slack.com/
+2026-07-25 15:45:51 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 15:45:51 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-25 15:53:46 | INFO | System | Starting website intelligence analysis.
+2026-07-25 15:53:46 | INFO | System | Executing TargetExtractionStep for https://google.com/
+2026-07-25 15:54:11 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 15:54:15 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 15:54:15 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 15:54:15 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 15:54:16 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 15:54:20 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 15:54:20 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 15:54:20 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 15:55:36 | INFO | System | Starting website intelligence analysis.
+2026-07-25 15:55:36 | INFO | System | Executing TargetExtractionStep for https://slack.com/
+2026-07-25 15:55:36 | INFO | CrawlerManager | Starting crawl for https://slack.com/
+2026-07-25 15:55:36 | INFO | System | Cache hit for crawl target: https://slack.com/
+2026-07-25 15:55:36 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://slack.com/
+2026-07-25 15:55:36 | INFO | System | Extracting website snapshot
+2026-07-25 15:55:36 | SUCCESS | System | Website snapshot created [slack.com]
+2026-07-25 15:55:36 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 15:55:36 | INFO | System | Crawling competitor URL: https://www.zoho.com/cliq/
+2026-07-25 15:55:36 | INFO | CrawlerManager | Starting crawl for https://www.zoho.com/cliq/
+2026-07-25 15:55:36 | INFO | firecrawl | Starting crawl | Target URL: https://www.zoho.com/cliq/
+2026-07-25 15:55:42 | SUCCESS | firecrawl | Crawl completed | Target: https://www.zoho.com/cliq/ | Status: success
+2026-07-25 15:55:42 | INFO | CrawlerManager | Crawl finished in 5.97s
+2026-07-25 15:55:42 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_e7f1ba2e572372f28b49f3334188d951.json
+2026-07-25 15:55:42 | SUCCESS | CrawlerManager | Crawled 1 pages successfully.
+2026-07-25 15:55:42 | INFO | System | Extracting website snapshot
+2026-07-25 15:55:42 | SUCCESS | System | Website snapshot created [www.zoho.com]
+2026-07-25 15:55:42 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 15:55:42 | INFO | System | Extracting business features from slack.com
+2026-07-25 15:55:42 | SUCCESS | System | 8 features detected
+2026-07-25 15:55:42 | INFO | System | Extracting business features from www.zoho.com
+2026-07-25 15:55:42 | SUCCESS | System | 8 features detected
+2026-07-25 15:55:42 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 15:55:42 | INFO | System | Detecting technologies for slack.com
+2026-07-25 15:55:42 | SUCCESS | System | 1 technologies detected
+2026-07-25 15:55:42 | INFO | System | Detecting technologies for www.zoho.com
+2026-07-25 15:55:42 | SUCCESS | System | 0 technologies detected
+2026-07-25 15:55:42 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 15:55:42 | INFO | System | Analyzing SEO for slack.com
+2026-07-25 15:55:42 | SUCCESS | System | SEO Score = 52
+2026-07-25 15:55:42 | INFO | System | Analyzing SEO for www.zoho.com
+2026-07-25 15:55:42 | SUCCESS | System | SEO Score = 42
+2026-07-25 15:55:42 | INFO | System | Executing ComparisonStep
+2026-07-25 15:55:42 | INFO | System | Comparing slack.com vs www.zoho.com
+2026-07-25 15:55:42 | INFO | System | Executing ReportGenerationStep
+2026-07-25 15:55:42 | INFO | System | Generating report for https://slack.com/
+2026-07-25 15:55:42 | SUCCESS | System | Report generated successfully.
+2026-07-25 15:55:42 | SUCCESS | System | Analysis completed.
+2026-07-25 16:03:08 | INFO | System | Running local development web server...
+2026-07-25 16:03:11 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 16:03:11 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 16:03:11 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 16:03:22 | INFO | System | Starting website intelligence analysis.
+2026-07-25 16:03:22 | INFO | System | Executing TargetExtractionStep for https://google.com/
+2026-07-25 16:03:22 | INFO | CrawlerManager | Starting crawl for https://google.com/
+2026-07-25 16:03:22 | INFO | System | Cache hit for crawl target: https://google.com/
+2026-07-25 16:03:22 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://google.com/
+2026-07-25 16:03:22 | INFO | System | Extracting website snapshot
+2026-07-25 16:03:22 | SUCCESS | System | Website snapshot created [google.com]
+2026-07-25 16:03:22 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 16:03:22 | INFO | System | Crawling competitor URL: https://bing.com/
+2026-07-25 16:03:22 | INFO | CrawlerManager | Starting crawl for https://bing.com/
+2026-07-25 16:03:22 | INFO | firecrawl | Starting crawl | Target URL: https://bing.com/
+2026-07-25 16:03:24 | SUCCESS | firecrawl | Crawl completed | Target: https://bing.com/ | Status: success
+2026-07-25 16:03:24 | INFO | CrawlerManager | Crawl finished in 2.09s
+2026-07-25 16:03:24 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_a1e242a04451bb1003b8828024078003.json
+2026-07-25 16:03:24 | SUCCESS | CrawlerManager | Crawled 1 pages successfully.
+2026-07-25 16:03:24 | INFO | System | Extracting website snapshot
+2026-07-25 16:03:24 | SUCCESS | System | Website snapshot created [bing.com]
+2026-07-25 16:03:24 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 16:03:24 | INFO | System | Extracting business features from google.com
+2026-07-25 16:03:24 | SUCCESS | System | 0 features detected
+2026-07-25 16:03:24 | INFO | System | Extracting business features from bing.com
+2026-07-25 16:03:24 | SUCCESS | System | 1 features detected
+2026-07-25 16:03:24 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 16:03:24 | INFO | System | Detecting technologies for google.com
+2026-07-25 16:03:24 | SUCCESS | System | 0 technologies detected
+2026-07-25 16:03:24 | INFO | System | Detecting technologies for bing.com
+2026-07-25 16:03:24 | SUCCESS | System | 0 technologies detected
+2026-07-25 16:03:24 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 16:03:24 | INFO | System | Analyzing SEO for google.com
+2026-07-25 16:03:24 | SUCCESS | System | SEO Score = 39
+2026-07-25 16:03:24 | INFO | System | Analyzing SEO for bing.com
+2026-07-25 16:03:24 | SUCCESS | System | SEO Score = 29
+2026-07-25 16:03:24 | INFO | System | Executing ComparisonStep
+2026-07-25 16:03:24 | INFO | System | Comparing google.com vs bing.com
+2026-07-25 16:03:24 | INFO | System | Executing ReportGenerationStep
+2026-07-25 16:03:24 | INFO | System | Generating report for https://google.com/
+2026-07-25 16:03:24 | SUCCESS | System | Report generated successfully.
+2026-07-25 16:03:24 | SUCCESS | System | Analysis completed.
+2026-07-25 16:03:43 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 16:03:47 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 16:03:47 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 16:03:47 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 16:10:44 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 16:10:44 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 16:10:44 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 16:10:44 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 16:10:44 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 16:10:44 | INFO | System | Executing workflow: 4 stage(s), 5 agent(s)
+2026-07-25 16:10:44 | INFO | System | Stage 0: ('web_crawler',)
+2026-07-25 16:10:44 | INFO | System | Stage 1: ('competitor_crawler', 'competitor_discovery')
+2026-07-25 16:10:44 | INFO | System | Stage 2: ('seo_audit',)
+2026-07-25 16:10:44 | INFO | System | Stage 3: ('performance',)
+2026-07-25 16:10:44 | INFO | System | Workflow complete: 5/5 succeeded
+2026-07-25 16:12:21 | INFO | System | Running local development web server...
+2026-07-25 16:12:24 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 16:12:24 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 16:12:24 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 16:13:11 | INFO | System | Starting website intelligence analysis.
+2026-07-25 16:13:11 | INFO | System | Executing TargetExtractionStep for https://google.com/
+2026-07-25 16:13:11 | INFO | CrawlerManager | Starting crawl for https://google.com/
+2026-07-25 16:13:11 | INFO | System | Cache hit for crawl target: https://google.com/
+2026-07-25 16:13:11 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://google.com/
+2026-07-25 16:13:11 | INFO | System | Extracting website snapshot
+2026-07-25 16:13:11 | SUCCESS | System | Website snapshot created [google.com]
+2026-07-25 16:13:11 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 16:13:11 | INFO | System | Crawling competitor URL: https://bing.com/
+2026-07-25 16:13:11 | INFO | CrawlerManager | Starting crawl for https://bing.com/
+2026-07-25 16:13:11 | INFO | System | Cache hit for crawl target: https://bing.com/
+2026-07-25 16:13:11 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://bing.com/
+2026-07-25 16:13:11 | INFO | System | Extracting website snapshot
+2026-07-25 16:13:11 | SUCCESS | System | Website snapshot created [bing.com]
+2026-07-25 16:13:11 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 16:13:11 | INFO | System | Extracting business features from google.com
+2026-07-25 16:13:11 | SUCCESS | System | 0 features detected
+2026-07-25 16:13:11 | INFO | System | Extracting business features from bing.com
+2026-07-25 16:13:11 | SUCCESS | System | 1 features detected
+2026-07-25 16:13:11 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 16:13:11 | INFO | System | Detecting technologies for google.com
+2026-07-25 16:13:11 | SUCCESS | System | 0 technologies detected
+2026-07-25 16:13:11 | INFO | System | Detecting technologies for bing.com
+2026-07-25 16:13:11 | SUCCESS | System | 0 technologies detected
+2026-07-25 16:13:11 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 16:13:11 | INFO | System | Analyzing SEO for google.com
+2026-07-25 16:13:11 | SUCCESS | System | SEO Score = 39
+2026-07-25 16:13:11 | INFO | System | Analyzing SEO for bing.com
+2026-07-25 16:13:11 | SUCCESS | System | SEO Score = 29
+2026-07-25 16:13:11 | INFO | System | Executing ComparisonStep
+2026-07-25 16:13:11 | INFO | System | Comparing google.com vs bing.com
+2026-07-25 16:13:11 | INFO | System | Executing ReportGenerationStep
+2026-07-25 16:13:11 | INFO | System | Generating report for https://google.com/
+2026-07-25 16:13:11 | SUCCESS | System | Report generated successfully.
+2026-07-25 16:13:11 | SUCCESS | System | Analysis completed.
+2026-07-25 16:14:04 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 16:14:04 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 16:14:04 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 16:14:04 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 16:14:04 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 16:14:04 | INFO | System | Executing workflow: 4 stage(s), 5 agent(s)
+2026-07-25 16:14:04 | INFO | System | Stage 0: ('web_crawler',)
+2026-07-25 16:14:04 | INFO | System | Stage 1: ('competitor_crawler', 'competitor_discovery')
+2026-07-25 16:14:04 | INFO | System | Stage 2: ('seo_audit',)
+2026-07-25 16:14:04 | INFO | System | Stage 3: ('performance',)
+2026-07-25 16:14:04 | INFO | System | Workflow complete: 5/5 succeeded
+2026-07-25 16:51:45 | INFO | System | Running local development web server...
+2026-07-25 16:51:47 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 16:51:47 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 16:51:47 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 16:52:29 | INFO | System | Starting website intelligence analysis.
+2026-07-25 16:52:29 | INFO | System | Executing TargetExtractionStep for https://apple.com/
+2026-07-25 16:52:29 | INFO | CrawlerManager | Starting crawl for https://apple.com/
+2026-07-25 16:52:29 | INFO | firecrawl | Starting crawl | Target URL: https://apple.com/
+2026-07-25 16:52:33 | SUCCESS | firecrawl | Crawl completed | Target: https://apple.com/ | Status: success
+2026-07-25 16:52:33 | INFO | CrawlerManager | Crawl finished in 3.71s
+2026-07-25 16:52:33 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_ce717b4ccbc84e0968cca86f17cb8dc7.json
+2026-07-25 16:52:33 | SUCCESS | CrawlerManager | Crawled 1 pages successfully.
+2026-07-25 16:52:33 | INFO | System | Extracting website snapshot
+2026-07-25 16:52:33 | SUCCESS | System | Website snapshot created [apple.com]
+2026-07-25 16:52:33 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 16:52:33 | INFO | System | Crawling competitor URL: https://flipkart.com/
+2026-07-25 16:52:33 | INFO | CrawlerManager | Starting crawl for https://flipkart.com/
+2026-07-25 16:52:33 | INFO | firecrawl | Starting crawl | Target URL: https://flipkart.com/
+2026-07-25 16:52:45 | SUCCESS | firecrawl | Crawl completed | Target: https://flipkart.com/ | Status: success
+2026-07-25 16:52:45 | INFO | CrawlerManager | Crawl finished in 12.19s
+2026-07-25 16:52:45 | INFO | System | Cached crawl results to C:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform\storage\cache\crawl_2726dbadd884ca2ca5babfeb35a40e47.json
+2026-07-25 16:52:45 | SUCCESS | CrawlerManager | Crawled 1 pages successfully.
+2026-07-25 16:52:45 | INFO | System | Extracting website snapshot
+2026-07-25 16:52:46 | SUCCESS | System | Website snapshot created [flipkart.com]
+2026-07-25 16:52:46 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 16:52:46 | INFO | System | Extracting business features from apple.com
+2026-07-25 16:52:46 | SUCCESS | System | 0 features detected
+2026-07-25 16:52:46 | INFO | System | Extracting business features from flipkart.com
+2026-07-25 16:52:46 | SUCCESS | System | 5 features detected
+2026-07-25 16:52:46 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 16:52:46 | INFO | System | Detecting technologies for apple.com
+2026-07-25 16:52:46 | SUCCESS | System | 0 technologies detected
+2026-07-25 16:52:46 | INFO | System | Detecting technologies for flipkart.com
+2026-07-25 16:52:46 | SUCCESS | System | 0 technologies detected
+2026-07-25 16:52:46 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 16:52:46 | INFO | System | Analyzing SEO for apple.com
+2026-07-25 16:52:46 | SUCCESS | System | SEO Score = 42
+2026-07-25 16:52:46 | INFO | System | Analyzing SEO for flipkart.com
+2026-07-25 16:52:46 | SUCCESS | System | SEO Score = 42
+2026-07-25 16:52:46 | INFO | System | Executing ComparisonStep
+2026-07-25 16:52:46 | INFO | System | Comparing apple.com vs flipkart.com
+2026-07-25 16:52:46 | INFO | System | Executing ReportGenerationStep
+2026-07-25 16:52:46 | INFO | System | Generating report for https://apple.com/
+2026-07-25 16:52:46 | SUCCESS | System | Report generated successfully.
+2026-07-25 16:52:46 | SUCCESS | System | Analysis completed.
+2026-07-25 16:53:23 | INFO | System | Starting website intelligence analysis.
+2026-07-25 16:53:23 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-25 16:53:23 | INFO | System | Extracting website snapshot
+2026-07-25 16:53:23 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 16:53:23 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 16:53:23 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-25 16:53:23 | INFO | System | Extracting website snapshot
+2026-07-25 16:53:23 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 16:53:23 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 16:53:23 | INFO | System | Extracting business features from target.com
+2026-07-25 16:53:23 | SUCCESS | System | 1 features detected
+2026-07-25 16:53:23 | INFO | System | Extracting business features from competitor.com
+2026-07-25 16:53:23 | SUCCESS | System | 2 features detected
+2026-07-25 16:53:23 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 16:53:23 | INFO | System | Detecting technologies for target.com
+2026-07-25 16:53:23 | SUCCESS | System | 1 technologies detected
+2026-07-25 16:53:23 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 16:53:23 | SUCCESS | System | 1 technologies detected
+2026-07-25 16:53:23 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 16:53:23 | INFO | System | Analyzing SEO for target.com
+2026-07-25 16:53:23 | SUCCESS | System | SEO Score = 54
+2026-07-25 16:53:23 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 16:53:23 | SUCCESS | System | SEO Score = 54
+2026-07-25 16:53:23 | INFO | System | Executing ComparisonStep
+2026-07-25 16:53:23 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 16:53:23 | INFO | System | Executing ReportGenerationStep
+2026-07-25 16:53:23 | INFO | System | Generating report for https://target.com/
+2026-07-25 16:53:23 | SUCCESS | System | Report generated successfully.
+2026-07-25 16:53:23 | SUCCESS | System | Analysis completed.
+2026-07-25 16:53:23 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-25 16:53:23 | INFO | System | CompetitorDiscoveryAgent started [b240c02d-17a4-4845-832d-d9a0c1b29301]
+2026-07-25 16:53:23 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 16:53:23 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 16:53:23 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-25 16:53:23 | SUCCESS | System | Discovery completed [b240c02d-17a4-4845-832d-d9a0c1b29301]
+2026-07-25 16:53:23 | INFO | web_crawler | Starting web_crawler
+2026-07-25 16:53:23 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-25 16:53:23 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 16:53:23 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-25 16:53:23 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-25 16:53:23 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 16:53:23 | SUCCESS | web_crawler | web_crawler completed in 0.01s
+2026-07-25 16:53:25 | INFO | System | Starting crawl
+2026-07-25 16:53:25 | INFO | System | Crawl completed
+2026-07-25 16:53:25 | INFO | System | Starting crawl
+2026-07-25 16:53:25 | WARNING | System | Crawl attempt 1 failed for https://example.com: API Error. Retrying...
+2026-07-25 16:53:25 | WARNING | System | Crawl attempt 2 failed for https://example.com: API Error. Retrying...
+2026-07-25 16:53:28 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 16:53:28 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 16:53:28 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 16:53:28 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-25 16:53:28 | INFO | System | Extracting website snapshot
+2026-07-25 16:53:28 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-25 16:53:28 | INFO | System | Crawling https://example.com
+2026-07-25 16:53:28 | INFO | System | Cache hit https://example.com
+2026-07-25 16:53:28 | INFO | web_crawler | Starting crawl: https://example.com
+2026-07-25 16:53:28 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-25 16:53:28 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 16:53:28 | INFO | CrawlerManager | Crawl finished in 0.00s
+2026-07-25 16:53:28 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-25 16:53:28 | INFO | System | Extracting business features from example.com
+2026-07-25 16:53:28 | SUCCESS | System | 4 features detected
+2026-07-25 16:53:28 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-25 16:53:28 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-25 16:53:28 | ERROR | System | seo_node failed: SEO service unavailable
+2026-07-25 16:53:28 | INFO | System | Starting website intelligence analysis.
+2026-07-25 16:53:28 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-25 16:53:28 | INFO | System | Extracting website snapshot
+2026-07-25 16:53:28 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 16:53:28 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 16:53:28 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-25 16:53:28 | INFO | System | Extracting website snapshot
+2026-07-25 16:53:28 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 16:53:28 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 16:53:28 | INFO | System | Extracting business features from target.com
+2026-07-25 16:53:28 | SUCCESS | System | 1 features detected
+2026-07-25 16:53:28 | INFO | System | Extracting business features from competitor.com
+2026-07-25 16:53:28 | SUCCESS | System | 2 features detected
+2026-07-25 16:53:28 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 16:53:28 | INFO | System | Detecting technologies for target.com
+2026-07-25 16:53:28 | SUCCESS | System | 1 technologies detected
+2026-07-25 16:53:28 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 16:53:28 | SUCCESS | System | 1 technologies detected
+2026-07-25 16:53:28 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 16:53:28 | INFO | System | Analyzing SEO for target.com
+2026-07-25 16:53:28 | SUCCESS | System | SEO Score = 54
+2026-07-25 16:53:28 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 16:53:28 | SUCCESS | System | SEO Score = 54
+2026-07-25 16:53:28 | INFO | System | Executing ComparisonStep
+2026-07-25 16:53:28 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 16:53:28 | INFO | System | Executing ReportGenerationStep
+2026-07-25 16:53:28 | INFO | System | Generating report for https://target.com
+2026-07-25 16:53:28 | SUCCESS | System | Report generated successfully.
+2026-07-25 16:53:28 | SUCCESS | System | Analysis completed.
+2026-07-25 16:53:28 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'b' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'a' (depends_on=('b',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'a' (depends_on=('nonexistent',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 16:53:28 | INFO | System | Executing workflow: 4 stage(s), 5 agent(s)
+2026-07-25 16:53:28 | INFO | System | Stage 0: ('web_crawler',)
+2026-07-25 16:53:28 | INFO | System | Stage 1: ('competitor_crawler', 'competitor_discovery')
+2026-07-25 16:53:28 | INFO | System | Stage 2: ('seo_audit',)
+2026-07-25 16:53:28 | INFO | System | Stage 3: ('performance',)
+2026-07-25 16:53:28 | INFO | System | Workflow complete: 5/5 succeeded
+2026-07-25 16:53:28 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'c' (depends_on=('b',))
+2026-07-25 16:53:28 | INFO | System | Executing workflow: 3 stage(s), 3 agent(s)
+2026-07-25 16:53:28 | INFO | System | Stage 0: ('a',)
+2026-07-25 16:53:28 | ERROR | System | Agent 'a' failed after 1 attempt(s): [a] a failed
+2026-07-25 16:53:28 | INFO | System | Stage 1: ('b',)
+2026-07-25 16:53:28 | WARNING | System | Skipping 'b' — a dependency failed
+2026-07-25 16:53:28 | INFO | System | Stage 2: ('c',)
+2026-07-25 16:53:28 | WARNING | System | Skipping 'c' — a dependency failed
+2026-07-25 16:53:28 | INFO | System | Workflow complete: 0/3 succeeded
+2026-07-25 16:53:28 | INFO | System | Registered agent 'root' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Registered agent 'bad_branch' (depends_on=('root',))
+2026-07-25 16:53:28 | INFO | System | Registered agent 'good_branch' (depends_on=('root',))
+2026-07-25 16:53:28 | INFO | System | Executing workflow: 2 stage(s), 3 agent(s)
+2026-07-25 16:53:28 | INFO | System | Stage 0: ('root',)
+2026-07-25 16:53:28 | INFO | System | Stage 1: ('bad_branch', 'good_branch')
+2026-07-25 16:53:28 | ERROR | System | Agent 'bad_branch' failed after 1 attempt(s): [bad_branch] bad_branch failed
+2026-07-25 16:53:28 | INFO | System | Workflow complete: 2/3 succeeded
+2026-07-25 16:53:28 | INFO | System | Registered agent 'flaky' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 16:53:28 | INFO | System | Stage 0: ('flaky',)
+2026-07-25 16:53:28 | WARNING | System | Agent 'flaky' failed (attempt 1/3), retrying: [flaky] transient failure
+2026-07-25 16:53:28 | WARNING | System | Agent 'flaky' failed (attempt 2/3), retrying: [flaky] transient failure
+2026-07-25 16:53:28 | INFO | System | Workflow complete: 1/1 succeeded
+2026-07-25 16:53:28 | INFO | System | Registered agent 'hanging' (depends_on=())
+2026-07-25 16:53:28 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 16:53:28 | INFO | System | Stage 0: ('hanging',)
+2026-07-25 16:53:28 | ERROR | System | Agent 'hanging' failed after 1 attempt(s): [hanging] timed out after 0.05s
+2026-07-25 16:53:28 | INFO | System | Workflow complete: 0/1 succeeded
+2026-07-25 16:53:28 | INFO | System | Generating report for tezhealth.ai
+2026-07-25 16:53:28 | SUCCESS | System | Report generated successfully.
+2026-07-25 16:53:28 | INFO | System | Analyzing SEO for example.com
+2026-07-25 16:53:28 | SUCCESS | System | SEO Score = 59
+2026-07-25 16:53:28 | INFO | System | Detecting technologies for example.com
+2026-07-25 16:53:28 | SUCCESS | System | 3 technologies detected
+2026-07-25 16:55:34 | INFO | web_crawler | Starting web_crawler
+2026-07-25 16:55:34 | INFO | web_crawler | Starting crawl: https://slack.com/
+2026-07-25 16:55:34 | INFO | CrawlerManager | Starting crawl for https://slack.com/
+2026-07-25 16:55:34 | INFO | System | Cache hit for crawl target: https://slack.com/
+2026-07-25 16:55:34 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://slack.com/
+2026-07-25 16:55:34 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 16:55:34 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-25 16:55:36 | INFO | web_crawler | Starting web_crawler
+2026-07-25 16:55:36 | INFO | web_crawler | Starting crawl: https://slack.com/
+2026-07-25 16:55:36 | INFO | CrawlerManager | Starting crawl for https://slack.com/
+2026-07-25 16:55:36 | INFO | System | Cache hit for crawl target: https://slack.com/
+2026-07-25 16:55:36 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://slack.com/
+2026-07-25 16:55:36 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 16:55:36 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-25 16:56:10 | INFO | System | Incoming discovery request https://slack.com/
+2026-07-25 16:56:10 | INFO | System | CompetitorDiscoveryAgent started [838197c5-b3cd-4106-9d7b-3746b4179df6]
+2026-07-25 16:56:10 | INFO | System | Starting competitor discovery for https://slack.com/
+2026-07-25 16:56:10 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 16:56:10 | SUCCESS | System | Validated 3 competitors in 0.00s
+2026-07-25 16:56:10 | SUCCESS | System | Discovery completed [838197c5-b3cd-4106-9d7b-3746b4179df6]
+2026-07-25 16:56:13 | INFO | System | Incoming discovery request https://slack.com/
+2026-07-25 16:56:13 | INFO | System | CompetitorDiscoveryAgent started [84fc27bb-b09b-45f0-96b5-78ca51c654df]
+2026-07-25 16:56:13 | INFO | System | Starting competitor discovery for https://slack.com/
+2026-07-25 16:56:13 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 16:56:13 | SUCCESS | System | Validated 3 competitors in 0.00s
+2026-07-25 16:56:13 | SUCCESS | System | Discovery completed [84fc27bb-b09b-45f0-96b5-78ca51c654df]
+2026-07-25 17:12:36 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 17:12:43 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 17:12:43 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 17:12:43 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 17:12:46 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 17:15:42 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 17:15:49 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 17:15:49 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 17:15:49 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 17:19:49 | INFO | System | Starting website intelligence analysis.
+2026-07-25 17:19:49 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-25 17:19:49 | INFO | System | Extracting website snapshot
+2026-07-25 17:19:49 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 17:19:49 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 17:19:49 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-25 17:19:49 | INFO | System | Extracting website snapshot
+2026-07-25 17:19:49 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 17:19:49 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 17:19:49 | INFO | System | Extracting business features from target.com
+2026-07-25 17:19:49 | SUCCESS | System | 1 features detected
+2026-07-25 17:19:49 | INFO | System | Extracting business features from competitor.com
+2026-07-25 17:19:49 | SUCCESS | System | 2 features detected
+2026-07-25 17:19:49 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 17:19:49 | INFO | System | Detecting technologies for target.com
+2026-07-25 17:19:49 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:19:49 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 17:19:49 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:19:49 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 17:19:49 | INFO | System | Analyzing SEO for target.com
+2026-07-25 17:19:49 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:19:49 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 17:19:49 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:19:49 | INFO | System | Executing ComparisonStep
+2026-07-25 17:19:49 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:19:49 | INFO | System | Executing ReportGenerationStep
+2026-07-25 17:19:49 | INFO | System | Generating report for https://target.com/
+2026-07-25 17:19:49 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:19:49 | SUCCESS | System | Analysis completed.
+2026-07-25 17:19:49 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-25 17:19:49 | INFO | System | CompetitorDiscoveryAgent started [58646595-db5c-4016-ac31-7dcb565de342]
+2026-07-25 17:19:49 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 17:19:49 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 17:19:49 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-25 17:19:49 | SUCCESS | System | Discovery completed [58646595-db5c-4016-ac31-7dcb565de342]
+2026-07-25 17:19:49 | INFO | web_crawler | Starting web_crawler
+2026-07-25 17:19:49 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-25 17:19:49 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 17:19:49 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-25 17:19:49 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-25 17:19:49 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 17:19:49 | SUCCESS | web_crawler | web_crawler completed in 0.02s
+2026-07-25 17:19:57 | INFO | System | Starting crawl
+2026-07-25 17:19:57 | INFO | System | Crawl completed
+2026-07-25 17:19:57 | INFO | System | Starting crawl
+2026-07-25 17:19:57 | WARNING | System | Crawl attempt 1 failed for https://example.com: API Error. Retrying...
+2026-07-25 17:19:57 | WARNING | System | Crawl attempt 2 failed for https://example.com: API Error. Retrying...
+2026-07-25 17:20:06 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:20:06 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 17:20:06 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 17:20:06 | SUCCESS | System | Validated 2 competitors in 0.02s
+2026-07-25 17:20:06 | INFO | System | Extracting website snapshot
+2026-07-25 17:20:06 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-25 17:20:06 | INFO | System | Crawling https://example.com
+2026-07-25 17:20:06 | INFO | System | Cache hit https://example.com
+2026-07-25 17:20:06 | INFO | web_crawler | Starting crawl: https://example.com
+2026-07-25 17:20:06 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-25 17:20:06 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 17:20:06 | INFO | CrawlerManager | Crawl finished in 0.00s
+2026-07-25 17:20:06 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-25 17:20:06 | INFO | System | Extracting business features from example.com
+2026-07-25 17:20:06 | SUCCESS | System | 4 features detected
+2026-07-25 17:20:06 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-25 17:20:06 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-25 17:20:07 | ERROR | System | seo_node failed: SEO service unavailable
+2026-07-25 17:20:08 | INFO | System | Starting website intelligence analysis.
+2026-07-25 17:20:08 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-25 17:20:08 | INFO | System | Extracting website snapshot
+2026-07-25 17:20:08 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 17:20:08 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 17:20:08 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-25 17:20:08 | INFO | System | Extracting website snapshot
+2026-07-25 17:20:08 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 17:20:08 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 17:20:08 | INFO | System | Extracting business features from target.com
+2026-07-25 17:20:08 | SUCCESS | System | 1 features detected
+2026-07-25 17:20:08 | INFO | System | Extracting business features from competitor.com
+2026-07-25 17:20:08 | SUCCESS | System | 2 features detected
+2026-07-25 17:20:08 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 17:20:08 | INFO | System | Detecting technologies for target.com
+2026-07-25 17:20:08 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:20:08 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 17:20:08 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:20:08 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 17:20:08 | INFO | System | Analyzing SEO for target.com
+2026-07-25 17:20:08 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:20:08 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 17:20:08 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:20:08 | INFO | System | Executing ComparisonStep
+2026-07-25 17:20:08 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:20:08 | INFO | System | Executing ReportGenerationStep
+2026-07-25 17:20:08 | INFO | System | Generating report for https://target.com
+2026-07-25 17:20:08 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:20:08 | SUCCESS | System | Analysis completed.
+2026-07-25 17:20:08 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'b' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'a' (depends_on=('b',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'a' (depends_on=('nonexistent',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:20:08 | INFO | System | Executing workflow: 4 stage(s), 5 agent(s)
+2026-07-25 17:20:08 | INFO | System | Stage 0: ('web_crawler',)
+2026-07-25 17:20:08 | INFO | System | Stage 1: ('competitor_crawler', 'competitor_discovery')
+2026-07-25 17:20:08 | INFO | System | Stage 2: ('seo_audit',)
+2026-07-25 17:20:08 | INFO | System | Stage 3: ('performance',)
+2026-07-25 17:20:08 | INFO | System | Workflow complete: 5/5 succeeded
+2026-07-25 17:20:08 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'c' (depends_on=('b',))
+2026-07-25 17:20:08 | INFO | System | Executing workflow: 3 stage(s), 3 agent(s)
+2026-07-25 17:20:08 | INFO | System | Stage 0: ('a',)
+2026-07-25 17:20:08 | ERROR | System | Agent 'a' failed after 1 attempt(s): [a] a failed
+2026-07-25 17:20:08 | INFO | System | Stage 1: ('b',)
+2026-07-25 17:20:08 | WARNING | System | Skipping 'b' — a dependency failed
+2026-07-25 17:20:08 | INFO | System | Stage 2: ('c',)
+2026-07-25 17:20:08 | WARNING | System | Skipping 'c' — a dependency failed
+2026-07-25 17:20:08 | INFO | System | Workflow complete: 0/3 succeeded
+2026-07-25 17:20:08 | INFO | System | Registered agent 'root' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Registered agent 'bad_branch' (depends_on=('root',))
+2026-07-25 17:20:08 | INFO | System | Registered agent 'good_branch' (depends_on=('root',))
+2026-07-25 17:20:08 | INFO | System | Executing workflow: 2 stage(s), 3 agent(s)
+2026-07-25 17:20:08 | INFO | System | Stage 0: ('root',)
+2026-07-25 17:20:08 | INFO | System | Stage 1: ('bad_branch', 'good_branch')
+2026-07-25 17:20:08 | ERROR | System | Agent 'bad_branch' failed after 1 attempt(s): [bad_branch] bad_branch failed
+2026-07-25 17:20:08 | INFO | System | Workflow complete: 2/3 succeeded
+2026-07-25 17:20:08 | INFO | System | Registered agent 'flaky' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 17:20:08 | INFO | System | Stage 0: ('flaky',)
+2026-07-25 17:20:08 | WARNING | System | Agent 'flaky' failed (attempt 1/3), retrying: [flaky] transient failure
+2026-07-25 17:20:08 | WARNING | System | Agent 'flaky' failed (attempt 2/3), retrying: [flaky] transient failure
+2026-07-25 17:20:08 | INFO | System | Workflow complete: 1/1 succeeded
+2026-07-25 17:20:08 | INFO | System | Registered agent 'hanging' (depends_on=())
+2026-07-25 17:20:08 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 17:20:08 | INFO | System | Stage 0: ('hanging',)
+2026-07-25 17:20:08 | ERROR | System | Agent 'hanging' failed after 1 attempt(s): [hanging] timed out after 0.05s
+2026-07-25 17:20:08 | INFO | System | Workflow complete: 0/1 succeeded
+2026-07-25 17:20:08 | INFO | System | Generating report for tezhealth.ai
+2026-07-25 17:20:08 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:20:08 | INFO | System | Analyzing SEO for example.com
+2026-07-25 17:20:08 | SUCCESS | System | SEO Score = 59
+2026-07-25 17:20:08 | INFO | System | Detecting technologies for example.com
+2026-07-25 17:20:08 | SUCCESS | System | 3 technologies detected
+2026-07-25 17:20:33 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 17:20:40 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 17:20:40 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 17:20:40 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 17:20:52 | INFO | System | Starting website intelligence analysis.
+2026-07-25 17:20:52 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-25 17:20:52 | INFO | System | Extracting website snapshot
+2026-07-25 17:20:52 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 17:20:52 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 17:20:52 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-25 17:20:52 | INFO | System | Extracting website snapshot
+2026-07-25 17:20:52 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 17:20:52 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 17:20:52 | INFO | System | Extracting business features from target.com
+2026-07-25 17:20:52 | SUCCESS | System | 1 features detected
+2026-07-25 17:20:52 | INFO | System | Extracting business features from competitor.com
+2026-07-25 17:20:52 | SUCCESS | System | 2 features detected
+2026-07-25 17:20:52 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 17:20:52 | INFO | System | Detecting technologies for target.com
+2026-07-25 17:20:52 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:20:52 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 17:20:52 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:20:52 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 17:20:52 | INFO | System | Analyzing SEO for target.com
+2026-07-25 17:20:52 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:20:52 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 17:20:52 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:20:52 | INFO | System | Executing ComparisonStep
+2026-07-25 17:20:52 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:20:52 | INFO | System | Executing ReportGenerationStep
+2026-07-25 17:20:52 | INFO | System | Generating report for https://target.com/
+2026-07-25 17:20:52 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:20:52 | SUCCESS | System | Analysis completed.
+2026-07-25 17:20:52 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-25 17:20:52 | INFO | System | CompetitorDiscoveryAgent started [0c33fe75-797b-4fd2-936a-a33e60ef1dec]
+2026-07-25 17:20:52 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 17:20:52 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 17:20:52 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-25 17:20:52 | SUCCESS | System | Discovery completed [0c33fe75-797b-4fd2-936a-a33e60ef1dec]
+2026-07-25 17:20:53 | INFO | web_crawler | Starting web_crawler
+2026-07-25 17:20:53 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-25 17:20:53 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 17:20:53 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-25 17:20:53 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-25 17:20:53 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 17:20:53 | SUCCESS | web_crawler | web_crawler completed in 0.03s
+2026-07-25 17:21:01 | INFO | System | Starting crawl
+2026-07-25 17:21:01 | INFO | System | Crawl completed
+2026-07-25 17:21:01 | INFO | System | Starting crawl
+2026-07-25 17:21:01 | WARNING | System | Crawl attempt 1 failed for https://example.com: API Error. Retrying...
+2026-07-25 17:21:01 | WARNING | System | Crawl attempt 2 failed for https://example.com: API Error. Retrying...
+2026-07-25 17:21:09 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:21:09 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 17:21:09 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 17:21:09 | SUCCESS | System | Validated 2 competitors in 0.01s
+2026-07-25 17:21:09 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:09 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-25 17:21:09 | INFO | System | Crawling https://example.com
+2026-07-25 17:21:09 | INFO | System | Cache hit https://example.com
+2026-07-25 17:21:09 | INFO | web_crawler | Starting crawl: https://example.com
+2026-07-25 17:21:09 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-25 17:21:09 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 17:21:09 | INFO | CrawlerManager | Crawl finished in 0.00s
+2026-07-25 17:21:09 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-25 17:21:10 | INFO | System | Extracting business features from example.com
+2026-07-25 17:21:10 | SUCCESS | System | 4 features detected
+2026-07-25 17:21:10 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-25 17:21:10 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-25 17:21:11 | ERROR | System | seo_node failed: SEO service unavailable
+2026-07-25 17:21:11 | INFO | System | Starting website intelligence analysis.
+2026-07-25 17:21:11 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-25 17:21:11 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:11 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 17:21:11 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 17:21:11 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-25 17:21:11 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:11 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 17:21:11 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 17:21:11 | INFO | System | Extracting business features from target.com
+2026-07-25 17:21:11 | SUCCESS | System | 1 features detected
+2026-07-25 17:21:11 | INFO | System | Extracting business features from competitor.com
+2026-07-25 17:21:11 | SUCCESS | System | 2 features detected
+2026-07-25 17:21:11 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 17:21:11 | INFO | System | Detecting technologies for target.com
+2026-07-25 17:21:11 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:21:11 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 17:21:11 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:21:11 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 17:21:11 | INFO | System | Analyzing SEO for target.com
+2026-07-25 17:21:11 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:21:11 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 17:21:11 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:21:11 | INFO | System | Executing ComparisonStep
+2026-07-25 17:21:11 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:21:11 | INFO | System | Executing ReportGenerationStep
+2026-07-25 17:21:11 | INFO | System | Generating report for https://target.com
+2026-07-25 17:21:11 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:21:11 | SUCCESS | System | Analysis completed.
+2026-07-25 17:21:11 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'b' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'a' (depends_on=('b',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'a' (depends_on=('nonexistent',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:21:11 | INFO | System | Executing workflow: 4 stage(s), 5 agent(s)
+2026-07-25 17:21:11 | INFO | System | Stage 0: ('web_crawler',)
+2026-07-25 17:21:11 | INFO | System | Stage 1: ('competitor_crawler', 'competitor_discovery')
+2026-07-25 17:21:11 | INFO | System | Stage 2: ('seo_audit',)
+2026-07-25 17:21:11 | INFO | System | Stage 3: ('performance',)
+2026-07-25 17:21:11 | INFO | System | Workflow complete: 5/5 succeeded
+2026-07-25 17:21:11 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'c' (depends_on=('b',))
+2026-07-25 17:21:11 | INFO | System | Executing workflow: 3 stage(s), 3 agent(s)
+2026-07-25 17:21:11 | INFO | System | Stage 0: ('a',)
+2026-07-25 17:21:11 | ERROR | System | Agent 'a' failed after 1 attempt(s): [a] a failed
+2026-07-25 17:21:11 | INFO | System | Stage 1: ('b',)
+2026-07-25 17:21:11 | WARNING | System | Skipping 'b' — a dependency failed
+2026-07-25 17:21:11 | INFO | System | Stage 2: ('c',)
+2026-07-25 17:21:11 | WARNING | System | Skipping 'c' — a dependency failed
+2026-07-25 17:21:11 | INFO | System | Workflow complete: 0/3 succeeded
+2026-07-25 17:21:11 | INFO | System | Registered agent 'root' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Registered agent 'bad_branch' (depends_on=('root',))
+2026-07-25 17:21:11 | INFO | System | Registered agent 'good_branch' (depends_on=('root',))
+2026-07-25 17:21:11 | INFO | System | Executing workflow: 2 stage(s), 3 agent(s)
+2026-07-25 17:21:11 | INFO | System | Stage 0: ('root',)
+2026-07-25 17:21:11 | INFO | System | Stage 1: ('bad_branch', 'good_branch')
+2026-07-25 17:21:11 | ERROR | System | Agent 'bad_branch' failed after 1 attempt(s): [bad_branch] bad_branch failed
+2026-07-25 17:21:11 | INFO | System | Workflow complete: 2/3 succeeded
+2026-07-25 17:21:11 | INFO | System | Registered agent 'flaky' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 17:21:11 | INFO | System | Stage 0: ('flaky',)
+2026-07-25 17:21:11 | WARNING | System | Agent 'flaky' failed (attempt 1/3), retrying: [flaky] transient failure
+2026-07-25 17:21:11 | WARNING | System | Agent 'flaky' failed (attempt 2/3), retrying: [flaky] transient failure
+2026-07-25 17:21:11 | INFO | System | Workflow complete: 1/1 succeeded
+2026-07-25 17:21:11 | INFO | System | Registered agent 'hanging' (depends_on=())
+2026-07-25 17:21:11 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 17:21:11 | INFO | System | Stage 0: ('hanging',)
+2026-07-25 17:21:11 | ERROR | System | Agent 'hanging' failed after 1 attempt(s): [hanging] timed out after 0.05s
+2026-07-25 17:21:11 | INFO | System | Workflow complete: 0/1 succeeded
+2026-07-25 17:21:11 | INFO | System | Generating report for tezhealth.ai
+2026-07-25 17:21:11 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:21:11 | INFO | System | Analyzing SEO for example.com
+2026-07-25 17:21:11 | SUCCESS | System | SEO Score = 59
+2026-07-25 17:21:11 | INFO | System | Detecting technologies for example.com
+2026-07-25 17:21:11 | SUCCESS | System | 3 technologies detected
+2026-07-25 17:21:26 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 17:21:30 | INFO | System | Starting Website Intelligence Platform
+2026-07-25 17:21:30 | INFO | StorageManager | Initializing storage directory structure...
+2026-07-25 17:21:30 | SUCCESS | StorageManager | All storage directories initialized and verified writable.
+2026-07-25 17:21:38 | INFO | System | Stopping Website Intelligence Platform
+2026-07-25 17:21:45 | INFO | System | Starting website intelligence analysis.
+2026-07-25 17:21:45 | INFO | System | Executing TargetExtractionStep for https://target.com/
+2026-07-25 17:21:45 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:45 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 17:21:45 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 17:21:45 | INFO | System | Crawling competitor URL: https://competitor.com/
+2026-07-25 17:21:45 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:45 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 17:21:45 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 17:21:45 | INFO | System | Extracting business features from target.com
+2026-07-25 17:21:45 | SUCCESS | System | 1 features detected
+2026-07-25 17:21:45 | INFO | System | Extracting business features from competitor.com
+2026-07-25 17:21:45 | SUCCESS | System | 2 features detected
+2026-07-25 17:21:45 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 17:21:45 | INFO | System | Detecting technologies for target.com
+2026-07-25 17:21:45 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:21:45 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 17:21:45 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:21:45 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 17:21:45 | INFO | System | Analyzing SEO for target.com
+2026-07-25 17:21:45 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:21:45 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 17:21:45 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:21:45 | INFO | System | Executing ComparisonStep
+2026-07-25 17:21:45 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:21:45 | INFO | System | Executing ReportGenerationStep
+2026-07-25 17:21:45 | INFO | System | Generating report for https://target.com/
+2026-07-25 17:21:45 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:21:45 | SUCCESS | System | Analysis completed.
+2026-07-25 17:21:45 | INFO | System | Incoming discovery request https://deepmind.google/
+2026-07-25 17:21:45 | INFO | System | CompetitorDiscoveryAgent started [e06ac34e-fdee-4853-91a9-a4d610ddc3d3]
+2026-07-25 17:21:45 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 17:21:45 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 17:21:45 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-25 17:21:45 | SUCCESS | System | Discovery completed [e06ac34e-fdee-4853-91a9-a4d610ddc3d3]
+2026-07-25 17:21:45 | INFO | web_crawler | Starting web_crawler
+2026-07-25 17:21:45 | INFO | web_crawler | Starting crawl: https://example.com/
+2026-07-25 17:21:45 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 17:21:45 | INFO | System | Cache hit for crawl target: https://example.com/
+2026-07-25 17:21:45 | SUCCESS | CrawlerManager | Cache hit. Returning cached results for https://example.com/
+2026-07-25 17:21:45 | SUCCESS | web_crawler | Crawl completed (1 pages)
+2026-07-25 17:21:45 | SUCCESS | web_crawler | web_crawler completed in 0.00s
+2026-07-25 17:21:45 | WARNING | System | Primary provider 'primary' failed ([primary] simulated failure), falling back to 'secondary'
+2026-07-25 17:21:45 | WARNING | System | Primary provider 'primary' failed ([primary] simulated failure), falling back to 'secondary'
+2026-07-25 17:21:45 | INFO | System | Starting crawl
+2026-07-25 17:21:45 | INFO | System | Crawl completed
+2026-07-25 17:21:45 | INFO | System | Starting crawl
+2026-07-25 17:21:45 | WARNING | System | Crawl attempt 1 failed for https://example.com: API Error. Retrying...
+2026-07-25 17:21:45 | WARNING | System | Crawl attempt 2 failed for https://example.com: API Error. Retrying...
+2026-07-25 17:21:48 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:21:48 | INFO | System | Starting competitor discovery for https://deepmind.google/
+2026-07-25 17:21:48 | INFO | System | Provider 'mock-search' returned 3 candidates
+2026-07-25 17:21:48 | SUCCESS | System | Validated 2 competitors in 0.00s
+2026-07-25 17:21:48 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:48 | SUCCESS | System | Website snapshot created [example.com]
+2026-07-25 17:21:48 | INFO | System | Crawling https://example.com
+2026-07-25 17:21:48 | INFO | System | Cache hit https://example.com
+2026-07-25 17:21:48 | INFO | web_crawler | Starting crawl: https://example.com
+2026-07-25 17:21:48 | SUCCESS | web_crawler | Crawl completed (0 pages)
+2026-07-25 17:21:48 | INFO | CrawlerManager | Starting crawl for https://example.com/
+2026-07-25 17:21:48 | INFO | CrawlerManager | Crawl finished in 0.00s
+2026-07-25 17:21:48 | SUCCESS | CrawlerManager | Crawled 0 pages successfully.
+2026-07-25 17:21:48 | INFO | System | Extracting business features from example.com
+2026-07-25 17:21:48 | SUCCESS | System | 4 features detected
+2026-07-25 17:21:48 | INFO | firecrawl | Starting crawl | Target URL: https://example.com/
+2026-07-25 17:21:48 | SUCCESS | firecrawl | Crawl completed | Target: https://example.com/ | Status: success
+2026-07-25 17:21:49 | ERROR | System | seo_node failed: SEO service unavailable
+2026-07-25 17:21:49 | INFO | System | Starting website intelligence analysis.
+2026-07-25 17:21:49 | INFO | System | Executing TargetExtractionStep for https://target.com
+2026-07-25 17:21:49 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:49 | SUCCESS | System | Website snapshot created [target.com]
+2026-07-25 17:21:49 | INFO | System | Executing CompetitorExtractionStep
+2026-07-25 17:21:49 | INFO | System | Crawling competitor URL: https://competitor.com
+2026-07-25 17:21:49 | INFO | System | Extracting website snapshot
+2026-07-25 17:21:49 | SUCCESS | System | Website snapshot created [competitor.com]
+2026-07-25 17:21:49 | INFO | System | Executing FeatureExtractionStep
+2026-07-25 17:21:49 | INFO | System | Extracting business features from target.com
+2026-07-25 17:21:49 | SUCCESS | System | 1 features detected
+2026-07-25 17:21:49 | INFO | System | Extracting business features from competitor.com
+2026-07-25 17:21:49 | SUCCESS | System | 2 features detected
+2026-07-25 17:21:49 | INFO | System | Executing TechnologyDetectionStep
+2026-07-25 17:21:49 | INFO | System | Detecting technologies for target.com
+2026-07-25 17:21:49 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:21:49 | INFO | System | Detecting technologies for competitor.com
+2026-07-25 17:21:49 | SUCCESS | System | 1 technologies detected
+2026-07-25 17:21:49 | INFO | System | Executing SEOAnalysisStep
+2026-07-25 17:21:49 | INFO | System | Analyzing SEO for target.com
+2026-07-25 17:21:49 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:21:49 | INFO | System | Analyzing SEO for competitor.com
+2026-07-25 17:21:49 | SUCCESS | System | SEO Score = 54
+2026-07-25 17:21:49 | INFO | System | Executing ComparisonStep
+2026-07-25 17:21:49 | INFO | System | Comparing target.com vs competitor.com
+2026-07-25 17:21:49 | INFO | System | Executing ReportGenerationStep
+2026-07-25 17:21:49 | INFO | System | Generating report for https://target.com
+2026-07-25 17:21:49 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:21:49 | SUCCESS | System | Analysis completed.
+2026-07-25 17:21:49 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'b' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'a' (depends_on=('b',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'a' (depends_on=('nonexistent',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'web_crawler' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'competitor_discovery' (depends_on=('web_crawler',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'competitor_crawler' (depends_on=('web_crawler',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'seo_audit' (depends_on=('competitor_discovery', 'competitor_crawler'))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'performance' (depends_on=('seo_audit',))
+2026-07-25 17:21:49 | INFO | System | Executing workflow: 4 stage(s), 5 agent(s)
+2026-07-25 17:21:49 | INFO | System | Stage 0: ('web_crawler',)
+2026-07-25 17:21:49 | INFO | System | Stage 1: ('competitor_crawler', 'competitor_discovery')
+2026-07-25 17:21:49 | INFO | System | Stage 2: ('seo_audit',)
+2026-07-25 17:21:49 | INFO | System | Stage 3: ('performance',)
+2026-07-25 17:21:49 | INFO | System | Workflow complete: 5/5 succeeded
+2026-07-25 17:21:49 | INFO | System | Registered agent 'a' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'b' (depends_on=('a',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'c' (depends_on=('b',))
+2026-07-25 17:21:49 | INFO | System | Executing workflow: 3 stage(s), 3 agent(s)
+2026-07-25 17:21:49 | INFO | System | Stage 0: ('a',)
+2026-07-25 17:21:49 | ERROR | System | Agent 'a' failed after 1 attempt(s): [a] a failed
+2026-07-25 17:21:49 | INFO | System | Stage 1: ('b',)
+2026-07-25 17:21:49 | WARNING | System | Skipping 'b' — a dependency failed
+2026-07-25 17:21:49 | INFO | System | Stage 2: ('c',)
+2026-07-25 17:21:49 | WARNING | System | Skipping 'c' — a dependency failed
+2026-07-25 17:21:49 | INFO | System | Workflow complete: 0/3 succeeded
+2026-07-25 17:21:49 | INFO | System | Registered agent 'root' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Registered agent 'bad_branch' (depends_on=('root',))
+2026-07-25 17:21:49 | INFO | System | Registered agent 'good_branch' (depends_on=('root',))
+2026-07-25 17:21:49 | INFO | System | Executing workflow: 2 stage(s), 3 agent(s)
+2026-07-25 17:21:49 | INFO | System | Stage 0: ('root',)
+2026-07-25 17:21:49 | INFO | System | Stage 1: ('bad_branch', 'good_branch')
+2026-07-25 17:21:49 | ERROR | System | Agent 'bad_branch' failed after 1 attempt(s): [bad_branch] bad_branch failed
+2026-07-25 17:21:49 | INFO | System | Workflow complete: 2/3 succeeded
+2026-07-25 17:21:49 | INFO | System | Registered agent 'flaky' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 17:21:49 | INFO | System | Stage 0: ('flaky',)
+2026-07-25 17:21:49 | WARNING | System | Agent 'flaky' failed (attempt 1/3), retrying: [flaky] transient failure
+2026-07-25 17:21:49 | WARNING | System | Agent 'flaky' failed (attempt 2/3), retrying: [flaky] transient failure
+2026-07-25 17:21:49 | INFO | System | Workflow complete: 1/1 succeeded
+2026-07-25 17:21:49 | INFO | System | Registered agent 'hanging' (depends_on=())
+2026-07-25 17:21:49 | INFO | System | Executing workflow: 1 stage(s), 1 agent(s)
+2026-07-25 17:21:49 | INFO | System | Stage 0: ('hanging',)
+2026-07-25 17:21:49 | ERROR | System | Agent 'hanging' failed after 1 attempt(s): [hanging] timed out after 0.05s
+2026-07-25 17:21:49 | INFO | System | Workflow complete: 0/1 succeeded
+2026-07-25 17:21:49 | INFO | System | Generating report for tezhealth.ai
+2026-07-25 17:21:49 | SUCCESS | System | Report generated successfully.
+2026-07-25 17:21:49 | INFO | System | Analyzing SEO for example.com
+2026-07-25 17:21:49 | SUCCESS | System | SEO Score = 59
+2026-07-25 17:21:49 | INFO | System | Detecting technologies for example.com
+2026-07-25 17:21:49 | SUCCESS | System | 3 technologies detected

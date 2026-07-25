@@ -39,11 +39,20 @@ class CrawlerManager:
 
     async def crawl(
         self,
-        request: CrawlRequest | CrawlInput,
+        request: CrawlRequest | CrawlInput | str,
         bypass_cache: bool = False,
     ) -> CrawlResult:
-        # Normalize CrawlInput to CrawlRequest if needed (avoids circular imports)
-        if not isinstance(request, CrawlRequest):
+        # Normalize CrawlInput or str to CrawlRequest if needed (avoids circular imports)
+        if isinstance(request, str):
+            request = CrawlRequest(
+                url=request,
+                max_pages=50,
+                follow_links=True,
+                provider="firecrawl",
+                strategy="full_site",
+                use_cache=True
+            )
+        elif not isinstance(request, CrawlRequest):
             request = CrawlRequest(
                 url=request.url,
                 max_pages=getattr(request, "max_pages", 50),
