@@ -1,13 +1,12 @@
-from __future__ import annotations
-
+from app.ai.providers.factory import AIProviderFactory
 from .prompt_manager import PromptManager
 
 
 class InsightGenerator:
 
-    def __init__(self, provider):
+    def __init__(self, provider=None):
 
-        self.provider = provider
+        self.provider = provider or AIProviderFactory.create()
 
     async def generate(
         self,

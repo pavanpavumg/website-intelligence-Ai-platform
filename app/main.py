@@ -8,12 +8,33 @@ from app.config import settings
 from app.services.storage import storage
 from app.api.v1.router import api_router
 
+def _check_provider_keys():
+    provider = settings.AI_PROVIDER.lower()
+    if provider == "gemini":
+        key = (
+            settings.GEMINI_API_KEY.get_secret_value()
+            if hasattr(settings.GEMINI_API_KEY, "get_secret_value")
+            else settings.GEMINI_API_KEY
+        )
+        if not key:
+            logger.warning("GEMINI_API_KEY is not configured but required for the active 'gemini' provider.")
+    elif provider == "openai":
+        key = (
+            settings.OPENAI_API_KEY.get_secret_value()
+            if hasattr(settings.OPENAI_API_KEY, "get_secret_value")
+            else settings.OPENAI_API_KEY
+        )
+        if not key:
+            logger.warning("OPENAI_API_KEY is not configured but required for the active 'openai' provider.")
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """
     Startup
     """
     logger.info("Starting Website Intelligence Platform")
+    _check_provider_keys()
     storage.initialize()
     yield
     """

@@ -6,6 +6,8 @@ class Settings(BaseSettings):
     # AI Models
     OPENAI_API_KEY: SecretStr = SecretStr("")
     ANTHROPIC_API_KEY: SecretStr = SecretStr("")
+    GEMINI_API_KEY: SecretStr = SecretStr("")
+    AI_PROVIDER: str = "gemini"
 
     # Crawling
     FIRECRAWL_API_KEY: SecretStr = SecretStr("")
