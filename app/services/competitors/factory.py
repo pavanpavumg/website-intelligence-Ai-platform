@@ -4,6 +4,7 @@ Competitor search provider factory.
 
 from .enums import DiscoveryProvider
 from .providers import BaseSearchProvider, MockSearchProvider
+from .providers.tavily_search_provider import TavilySearchProvider
 
 
 class DiscoveryProviderFactory:
@@ -17,9 +18,11 @@ class DiscoveryProviderFactory:
     ) -> BaseSearchProvider:
 
         if provider == DiscoveryProvider.SEARCH:
-            return MockSearchProvider()
+            return TavilySearchProvider()
 
         if provider == DiscoveryProvider.HYBRID:
+            # Still on the mock until a real hybrid (search + LLM
+            # re-ranking) implementation exists.
             return MockSearchProvider()
 
         if provider == DiscoveryProvider.LLM:

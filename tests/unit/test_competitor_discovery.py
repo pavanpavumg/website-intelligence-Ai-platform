@@ -1,4 +1,5 @@
 import pytest
+import respx
 
 from app.services.competitors import discovery_manager
 from app.services.competitors.enums import DiscoveryProvider, DiscoveryStatus
@@ -69,3 +70,54 @@ async def test_competitor_validator():
     # The duplicate anthropic should be removed, deepmind.google should be filtered out
     assert len(competitors) == 1
     assert competitors[0].name == "Anthropic"
+
+
+@pytest.mark.asyncio
+@respx.mock
+async def test_tavily_search_provider():
+    from unittest.mock import patch
+    from httpx import Response
+    from pydantic import SecretStr
+    import respx
+    from app.config import settings
+    from app.services.competitors.providers.tavily_search_provider import TavilySearchProvider
+
+    with patch.object(settings, "TAVILY_API_KEY", SecretStr("test-tavily-key")):
+        provider = TavilySearchProvider()
+        request = CompetitorDiscoveryRequest(
+            target_url="https://google.com/",
+            max_results=2,
+            provider=DiscoveryProvider.SEARCH
+        )
+        
+        mock_route = respx.post("https://api.tavily.com/search").mock(
+            return_value=Response(
+                200,
+                json={
+                    "results": [
+                        {
+                            "title": "Bing",
+                            "url": "https://bing.com",
+                            "content": "Microsoft search engine",
+                            "score": 0.95
+                        },
+                        {
+                            "title": "Yahoo",
+                            "url": "https://yahoo.com",
+                            "content": "Yahoo search portal",
+                            "score": 0.8
+                        }
+                    ]
+                }
+            )
+        )
+        
+        response = await provider.search(request)
+        
+        assert response.success is True
+        assert len(response.candidates) == 2
+        assert response.candidates[0].title == "Bing"
+        assert str(response.candidates[0].url) == "https://bing.com/"
+        assert response.candidates[0].snippet == "Microsoft search engine"
+        assert response.candidates[1].title == "Yahoo"
+        assert mock_route.called

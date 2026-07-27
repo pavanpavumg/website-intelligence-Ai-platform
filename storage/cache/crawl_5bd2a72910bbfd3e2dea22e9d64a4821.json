@@ -44,14 +44,14 @@
         "article_section": null,
         "source_url": "https://example.com/",
         "status_code": 200,
-        "scrape_id": "019f9920-f0eb-7702-953b-56190bd0a4fd",
+        "scrape_id": "019fa1e7-d8dd-74ed-b569-e2bfb1007bdf",
         "num_pages": null,
         "total_pages": null,
         "content_type": "text/html",
         "proxy_used": "basic",
         "timezone": null,
         "cache_state": "hit",
-        "cached_at": "2026-07-25T11:52:13.227Z",
+        "cached_at": "2026-07-27T04:47:25.622Z",
         "credits_used": 1,
         "concurrency_limited": false,
         "concurrency_queue_duration_ms": null,
@@ -64,9 +64,9 @@
     "total_pages": 1,
     "successful_pages": 1,
     "failed_pages": 0,
-    "crawl_duration": 1.4732
+    "crawl_duration": 1.368113
   },
-  "started_at": "2026-07-25T12:01:30.556930Z",
-  "completed_at": "2026-07-25T12:01:32.030130Z",
+  "started_at": "2026-07-27T04:55:45.436527Z",
+  "completed_at": "2026-07-27T04:55:46.804640Z",
   "errors": []
 }
