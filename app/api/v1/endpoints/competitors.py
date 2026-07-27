@@ -51,6 +51,7 @@ async def discover_competitors(
         request=CompetitorDiscoveryRequest(
             target_url=request.url,
             max_results=request.max_results,
+            provider=request.provider,
         ),
     )
 

@@ -3,6 +3,7 @@ API schemas for competitor discovery.
 """
 
 from pydantic import BaseModel, Field, HttpUrl
+from app.services.competitors.enums import DiscoveryProvider
 
 
 class CompetitorDiscoverRequest(BaseModel):
@@ -19,6 +20,8 @@ class CompetitorDiscoverRequest(BaseModel):
         ge=1,
         le=50,
     )
+
+    provider: DiscoveryProvider = DiscoveryProvider.HYBRID
 
 
 class CompetitorResponse(BaseModel):

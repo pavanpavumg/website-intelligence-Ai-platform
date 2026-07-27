@@ -21,8 +21,6 @@ class DiscoveryProviderFactory:
             return TavilySearchProvider()
 
         if provider == DiscoveryProvider.HYBRID:
-            # Still on the mock until a real hybrid (search + LLM
-            # re-ranking) implementation exists.
             return MockSearchProvider()
 
         if provider == DiscoveryProvider.LLM:
