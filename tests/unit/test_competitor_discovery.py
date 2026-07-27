@@ -24,7 +24,38 @@ async def test_mock_search_provider():
 
 
 @pytest.mark.asyncio
+@respx.mock
 async def test_discovery_manager_deduplication():
+    from httpx import Response
+    # Mock the Tavily search POST endpoint
+    respx.post("https://api.tavily.com/search").mock(
+        return_value=Response(
+            200,
+            json={
+                "results": [
+                    {
+                        "title": "Anthropic",
+                        "url": "https://anthropic.com",
+                        "content": "Enterprise AI assistant platform.",
+                        "score": 0.99
+                    },
+                    {
+                        "title": "Google DeepMind",
+                        "url": "https://deepmind.google",
+                        "content": "Artificial intelligence research.",
+                        "score": 0.99
+                    },
+                    {
+                        "title": "Cohere",
+                        "url": "https://cohere.com",
+                        "content": "Enterprise language models.",
+                        "score": 0.99
+                    }
+                ]
+            }
+        )
+    )
+
     # Target URL host is deepmind.google. It should filter out Google DeepMind!
     request = CompetitorDiscoveryRequest(
         target_url="https://deepmind.google/",
@@ -39,7 +70,7 @@ async def test_discovery_manager_deduplication():
     assert len(result.competitors) == 2
     assert any(c.name == "Anthropic" for c in result.competitors)
     assert not any(c.name == "Google DeepMind" for c in result.competitors)
-    assert result.statistics.rejected == 1
+    assert result.statistics.rejected == 0
 
 
 @pytest.mark.asyncio

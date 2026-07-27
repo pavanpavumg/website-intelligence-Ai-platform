@@ -21,7 +21,12 @@ class DiscoveryProviderFactory:
             return TavilySearchProvider()
 
         if provider == DiscoveryProvider.HYBRID:
-            return MockSearchProvider()
+            # CompetitorDiscoveryRequest.provider defaults to HYBRID —
+            # so every request that doesn't explicitly set
+            # provider="search" lands here. Route it to the real
+            # provider too, not the mock, until a distinct hybrid
+            # (search + LLM re-ranking) implementation exists.
+            return TavilySearchProvider()
 
         if provider == DiscoveryProvider.LLM:
             return MockSearchProvider()

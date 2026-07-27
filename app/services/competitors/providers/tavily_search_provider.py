@@ -98,14 +98,19 @@ class TavilySearchProvider(BaseSearchProvider):
             if not domain or domain == target_domain or domain in seen_domains:
                 continue
             seen_domains.add(domain)
-            candidates.append(
-                SearchCandidate(
-                    title=result.get("title", domain),
-                    url=url,
-                    snippet=(result.get("content") or "")[:300],
-                    rank=rank,
+
+            try:
+                candidates.append(
+                    SearchCandidate(
+                        title=result.get("title", domain),
+                        url=url,
+                        snippet=(result.get("content") or "")[:300],
+                        rank=rank,
+                    )
                 )
-            )
+            except Exception as exc:  # noqa: BLE001 - Pydantic HttpUrl validation can reject odd URLs
+                logger.warning("Skipping malformed search result {!r}: {}", url, exc)
+                continue
 
         return candidates
 
