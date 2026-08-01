@@ -12,9 +12,20 @@ logger.remove()
 # Configure default extra values to avoid KeyErrors when using the default logger
 logger.configure(extra={"agent": "System"})
 
+import sys
+
+def safe_print(msg: str) -> None:
+    try:
+        sys.stdout.write(msg)
+        sys.stdout.flush()
+    except UnicodeEncodeError:
+        enc = sys.stdout.encoding or "utf-8"
+        sys.stdout.write(msg.encode(enc, errors="replace").decode(enc))
+        sys.stdout.flush()
+
 # Console logging
 logger.add(
-    sink=lambda msg: print(msg, end=""),
+    sink=safe_print,
     level="INFO",
     colorize=True,
     format=(

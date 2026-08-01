@@ -78,7 +78,7 @@ class AgentOrchestrator:
                         agent_name=agent_name, status=AgentRunStatus.SKIPPED
                     )
                     failed_or_skipped.add(agent_name)
-                    logger.warning("Skipping '{}' — a dependency failed", agent_name)
+                    logger.warning("Skipping '{}' - a dependency failed", agent_name)
                 else:
                     runnable.append(agent_name)
 

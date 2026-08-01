@@ -68,6 +68,7 @@ class ContentExtractor:
                     "headings": self._headings(soup),
                     "navigation": self._navigation(soup),
                     "structured_data": self._structured_data(soup),
+                    "html": html,
                 },
                 seo=SEOData(
                     title=self._title(soup),

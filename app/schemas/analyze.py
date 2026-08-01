@@ -24,3 +24,5 @@ class AnalyzeResponse(BaseModel):
     job_id: str
 
     message: str
+
+    report: dict | None = None

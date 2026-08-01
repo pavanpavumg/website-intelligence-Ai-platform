@@ -52,6 +52,7 @@ async def discover_competitors(
             target_url=request.url,
             max_results=request.max_results,
             provider=request.provider,
+            location=request.location,
         ),
     )
 
@@ -68,6 +69,7 @@ async def discover_competitors(
                     confidence=c.confidence,
                     competitor_type=c.competitor_type.value,
                     description=c.description,
+                    location=c.location,
                 )
                 for c in result.competitors
             ],

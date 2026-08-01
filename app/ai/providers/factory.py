@@ -1,5 +1,5 @@
 """
-AI Provider Factory — UPDATED.
+AI Provider Factory - UPDATED.
 
 The original was already config-driven (not hardcoded to a mock —
 good), but had three gaps: no clear error if AI_PROVIDER is
@@ -39,7 +39,7 @@ class AIProviderFactory:
 
         if not name:
             raise LLMProviderError(
-                "AI_PROVIDER is not configured — set it in your environment/config "
+                "AI_PROVIDER is not configured - set it in your environment/config "
                 f"(supported: {', '.join(_PROVIDER_REGISTRY)})",
                 provider_name="factory",
             )
@@ -73,7 +73,7 @@ class AIProviderFactory:
         Build the configured primary provider wrapped with automatic
         fallback to a secondary provider on failure. Only useful (and
         only used) when you actually have both providers' API keys
-        configured — with both OPENAI_API_KEY and GEMINI_API_KEY set,
+        configured - with both OPENAI_API_KEY and GEMINI_API_KEY set,
         this means a Gemini outage/rate-limit no longer takes down
         every AI-dependent node in the graph.
         """
@@ -85,7 +85,7 @@ class AIProviderFactory:
         primary_provider = AIProviderFactory.create(primary_name)
         if not fallback_name or fallback_name == primary_name:
             logger.warning(
-                "No distinct fallback provider available — running without fallback"
+                "No distinct fallback provider available - running without fallback"
             )
             return primary_provider
 
@@ -97,7 +97,7 @@ class FallbackLLMProvider(LLMProvider):
     """
     Wraps two LLMProviders: tries `primary`, and on LLMProviderError
     falls back to `secondary` once. Does not retry indefinitely or
-    alternate — one fallback attempt is enough to survive a transient
+    alternate - one fallback attempt is enough to survive a transient
     outage without masking a persistent problem with both providers.
     """
 

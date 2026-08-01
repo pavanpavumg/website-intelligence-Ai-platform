@@ -11,9 +11,10 @@ from time import perf_counter
 
 from loguru import logger
 
-from .enums import DiscoveryStatus
+from .enums import CompetitorType, DiscoveryProvider, DiscoveryStatus
 from .factory import DiscoveryProviderFactory
 from .models import (
+    Competitor,
     CompetitorDiscoveryRequest,
     CompetitorDiscoveryResult,
     CompetitorDiscoveryStatistics,
@@ -74,10 +75,26 @@ class DiscoveryManager:
             len(search_response.candidates),
         )
 
-        competitors = await self.validator.validate(
-            target=str(request.target_url),
-            candidates=search_response.candidates,
-        )
+        if request.provider == DiscoveryProvider.SEARCH:
+            competitors = [
+                Competitor(
+                    name=c.title,
+                    domain=c.url,
+                    competitor_type=CompetitorType.DIRECT,
+                    confidence=0.90,
+                    description=c.snippet,
+                )
+                for c in search_response.candidates
+            ]
+        else:
+            competitors = await self.validator.validate(
+                target=str(request.target_url),
+                candidates=search_response.candidates,
+                location=request.location,
+                max_results=request.max_results,
+            )
+
+        competitors = competitors[: request.max_results]
 
         duration = perf_counter() - timer
 
@@ -90,8 +107,7 @@ class DiscoveryManager:
         statistics = CompetitorDiscoveryStatistics(
             candidates_found=len(search_response.candidates),
             validated=len(competitors),
-            rejected=len(search_response.candidates)
-            - len(competitors),
+            rejected=len(search_response.candidates) - len(competitors),
             duration_seconds=duration,
         )
 

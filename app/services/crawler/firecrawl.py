@@ -64,8 +64,8 @@ class FirecrawlProvider(BaseCrawlerProvider):
 
     def _build_options(self, request: CrawlRequest) -> dict:
         return {
-            "formats": ["markdown", "html"],
-            "only_main_content": True
+            "formats": ["markdown", "html", "rawHtml"],
+            "only_main_content": False
         }
 
     async def _execute(self, url: HttpUrl, options: dict) -> dict:
@@ -77,6 +77,7 @@ class FirecrawlProvider(BaseCrawlerProvider):
                     "url": str(url),
                     "markdown": f"# Mock Page\n\nWelcome to the mock page for {url}.\n\nThis content is generated as a fallback.",
                     "html": "<h1>Mock Audited Page</h1>",
+                    "raw_html": "<html><head><title>Mocked Page</title></head><body><h1>Mock Audited Page</h1></body></html>",
                     "metadata": {
                         "title": f"Mocked Page - {url}",
                         "description": "Mock description because the API key is not configured."
@@ -98,6 +99,7 @@ class FirecrawlProvider(BaseCrawlerProvider):
                     "url": str(url),
                     "markdown": doc_dict.get("markdown"),
                     "html": doc_dict.get("html"),
+                    "raw_html": doc_dict.get("raw_html"),
                     "metadata": doc_dict.get("metadata", {}),
                 }
             }
@@ -122,7 +124,7 @@ class FirecrawlProvider(BaseCrawlerProvider):
         pages = []
         for data in data_items:
             markdown_content = data.get("markdown", "")
-            html_content = data.get("html", "")
+            html_content = data.get("raw_html") or data.get("html") or ""
             metadata = data.get("metadata", {})
 
             extracted = extract_metadata_from_html(html_content) if html_content else {}
@@ -169,5 +171,7 @@ class FirecrawlProvider(BaseCrawlerProvider):
             statistics=stats,
             started_at=started_at,
             completed_at=completed_at,
-            errors=errors
+            errors=errors,
+            crawler_version=3,
+            firecrawl_options=self._build_options(request)
         )

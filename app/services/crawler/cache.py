@@ -25,7 +25,18 @@ class CrawlerCache:
         if cache_path.exists():
             try:
                 logger.info(f"Cache hit for crawl target: {request.url}")
-                return storage.load_model(cache_path, CrawlResult)
+                result = storage.load_model(cache_path, CrawlResult)
+                
+                # Auto-invalidate caches from crawler version < 3 or with incorrect options
+                if (
+                    getattr(result, "crawler_version", 1) < 3
+                    or not result.firecrawl_options
+                    or result.firecrawl_options.get("only_main_content") is not False
+                ):
+                    logger.warning(f"Cache invalidated for {request.url} due to old crawler version or options.")
+                    return None
+                
+                return result
             except Exception as e:
                 logger.warning(f"Failed to load crawl cache: {e}")
                 

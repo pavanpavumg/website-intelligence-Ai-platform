@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     ANTHROPIC_API_KEY: SecretStr = SecretStr("")
     GEMINI_API_KEY: SecretStr = SecretStr("")
     AI_PROVIDER: str = "gemini"
-    GEMINI_MODEL: str = "gemini-2.5-pro"
+    GEMINI_MODEL: str = "gemini-3.1-flash-lite"
     OPENAI_MODEL: str = "gpt-4"
 
     # Crawling

@@ -43,3 +43,5 @@ class CrawlResult(BaseModel):
     started_at: datetime
     completed_at: datetime
     errors: list[str] = Field(default_factory=list)
+    crawler_version: int = 1
+    firecrawl_options: dict[str, Any] = Field(default_factory=dict)

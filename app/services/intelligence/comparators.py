@@ -92,19 +92,7 @@ class SEOComparator:
         target_audit,
         competitor_audit,
     ):
-
-        if competitor_audit.score == 0:
-            return 100
-
-        score = (
-            target_audit.score
-            / competitor_audit.score
-        ) * 100
-
-        return round(
-            min(score, 100),
-            2,
-        )
+        return float(competitor_audit.score)
 
 
 class ContentComparator:

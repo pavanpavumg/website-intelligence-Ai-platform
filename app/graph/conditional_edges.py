@@ -4,7 +4,7 @@ from .state import AnalysisState
 
 
 def route_after_crawl(state: AnalysisState) -> str:
-    """If crawling failed outright, there's nothing to analyze — skip straight to the report."""
+    """If crawling failed outright, there's nothing to analyze - skip straight to the report."""
     if state.get("crawl_result", {}).get("status") == "failed":
         return "report"
     return "content"

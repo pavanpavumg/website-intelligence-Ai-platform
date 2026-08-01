@@ -198,9 +198,19 @@ class ReportGenerationStep(PipelineStep):
         
         logger.info("Executing ReportGenerationStep")
         
+        target_feature_score = len(context.target_snapshot.features) if context.target_snapshot else 0
+        target_tech_score = len(context.target_snapshot.technologies) if context.target_snapshot else 0
+        target_seo_score = context.target_audit.score if context.target_audit else 100.0
+
         report = await self.generator.generate(
-            context.target_url,
-            context.comparisons
+            target=context.target_url,
+            comparisons=context.comparisons,
+            target_feature_score=target_feature_score,
+            target_tech_score=target_tech_score,
+            target_seo_score=target_seo_score,
+            target_snapshot=context.target_snapshot,
+            target_audit=context.target_audit,
+            competitor_audits=context.competitor_audits,
         )
         
         report.target = context.target_snapshot

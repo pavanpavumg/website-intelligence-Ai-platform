@@ -2,6 +2,7 @@
 SEO analysis models.
 """
 
+from typing import Any
 from pydantic import BaseModel, Field
 
 
@@ -28,5 +29,10 @@ class SEOAudit(BaseModel):
     )
 
     issues: list[SEOIssue] = Field(default_factory=list)
-
     recommendations: list[str] = Field(default_factory=list)
+    canonical: Any = None
+    structured_data: Any = None
+    robots: Any = None
+    sitemap: Any = None
+    title_evidence: str | None = None
+    desc_evidence: str | None = None

@@ -46,7 +46,7 @@ class WorkflowContext:
             return self._outputs[agent_name]
         except KeyError as exc:
             raise KeyError(
-                f"No output recorded for agent '{agent_name}' — it either "
+                f"No output recorded for agent '{agent_name}' - it either "
                 "hasn't run yet or was skipped due to a failed dependency"
             ) from exc
 

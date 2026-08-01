@@ -90,3 +90,21 @@ cd website-intelligence-platform
 
 coverage run -m pytest
 coverage report
+
+.\.venv\Scripts\python.exe -m http.server 5173 --directory frontend
+
+$env:PYTHONPATH="."
+.\.venv\Scripts\python.exe -m app.main
+
+
+
+# Navigate to the project root directory
+cd "c:\Users\TezHealth\Desktop\Pavan Ai\website-intelligence-platform"
+
+# Activate the virtual environment
+.\.venv\Scripts\Activate.ps1
+
+# Run the Python HTTP server to serve the frontend folder
+.\.venv\Scripts\python.exe -m http.server 5173 --directory frontend
+
+http://localhost:5173/

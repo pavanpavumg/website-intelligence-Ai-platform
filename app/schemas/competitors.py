@@ -23,6 +23,11 @@ class CompetitorDiscoverRequest(BaseModel):
 
     provider: DiscoveryProvider = DiscoveryProvider.HYBRID
 
+    location: str | None = Field(
+        default=None,
+        description="Optional target company location to restrict search (e.g. Bangalore)"
+    )
+
 
 class CompetitorResponse(BaseModel):
     """
@@ -38,6 +43,8 @@ class CompetitorResponse(BaseModel):
     competitor_type: str
 
     description: str | None = None
+
+    location: str | None = None
 
 
 class CompetitorDiscoverResponse(BaseModel):

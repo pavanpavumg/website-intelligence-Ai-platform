@@ -18,7 +18,7 @@ class LLMProviderError(Exception):
 
     `provider_name` and `cause` are optional so this stays compatible
     with any existing `raise LLMProviderError("message")` call sites
-    in gemini_provider.py / openai_provider.py — only the factory
+    in gemini_provider.py / openai_provider.py - only the factory
     (which now wraps construction/call failures) needs to pass them.
     """
 

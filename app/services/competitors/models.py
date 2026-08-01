@@ -32,6 +32,8 @@ class Competitor(BaseModel):
 
     description: str | None = None
 
+    location: str | None = None
+
 
 class CompetitorDiscoveryRequest(BaseModel):
     """
@@ -43,6 +45,8 @@ class CompetitorDiscoveryRequest(BaseModel):
     max_results: int = Field(default=10, ge=1, le=50)
 
     provider: DiscoveryProvider = DiscoveryProvider.HYBRID
+
+    location: str | None = None
 
 
 class CompetitorDiscoveryStatistics(BaseModel):
