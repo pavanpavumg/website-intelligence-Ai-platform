@@ -75,6 +75,22 @@ class DiscoveryManager:
             len(search_response.candidates),
         )
 
+        # Normalize domains and filter target self-matches
+        def get_normalized_domain(url: str) -> str:
+            try:
+                from urllib.parse import urlparse
+                url_str = str(url)
+                netloc = urlparse(url_str).netloc or urlparse(f"//{url_str}").netloc
+                return netloc.lower().removeprefix("www.")
+            except Exception:
+                return ""
+
+        target_domain = get_normalized_domain(request.target_url)
+        search_response.candidates = [
+            c for c in search_response.candidates
+            if get_normalized_domain(c.url) and get_normalized_domain(c.url) != target_domain
+        ]
+
         if request.provider == DiscoveryProvider.SEARCH:
             competitors = [
                 Competitor(
@@ -94,6 +110,11 @@ class DiscoveryManager:
                 max_results=request.max_results,
             )
 
+        # Double check output competitors list
+        competitors = [
+            c for c in competitors
+            if get_normalized_domain(c.domain) and get_normalized_domain(c.domain) != target_domain
+        ]
         competitors = competitors[: request.max_results]
 
         duration = perf_counter() - timer

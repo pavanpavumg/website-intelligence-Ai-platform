@@ -198,8 +198,26 @@ class ReportGenerationStep(PipelineStep):
         
         logger.info("Executing ReportGenerationStep")
         
-        target_feature_score = len(context.target_snapshot.features) if context.target_snapshot else 0
-        target_tech_score = len(context.target_snapshot.technologies) if context.target_snapshot else 0
+        target_feature_score = 0.0
+        if context.target_snapshot:
+            detected_features = [f.name for f in context.target_snapshot.features]
+            all_expected_features = [
+                "Authentication", "Appointment Booking Wizard", "Doctor Search Filter",
+                "Online Teleconsultation", "Patient Dashboard", "Review Schema",
+                "Informational Blog", "FAQ Accordion", "Testimonial Slider"
+            ]
+            unique_extra = [f for f in detected_features if f not in all_expected_features]
+            total_possible = len(all_expected_features) + len(unique_extra)
+            target_feature_score = round((len(detected_features) / total_possible) * 100, 1) if total_possible > 0 else 0.0
+
+        target_tech_score = 0.0
+        if context.target_snapshot:
+            detected_tech = [t.name for t in context.target_snapshot.technologies]
+            all_expected_tech = ["Google Analytics", "Cloudflare CDN", "Schema.org markup", "Redis Cache", "Image Delivery Optimization"]
+            unique_extra_tech = [t for t in detected_tech if t not in all_expected_tech]
+            total_possible_tech = len(all_expected_tech) + len(unique_extra_tech)
+            target_tech_score = round((len(detected_tech) / total_possible_tech) * 100, 1) if total_possible_tech > 0 else 0.0
+
         target_seo_score = context.target_audit.score if context.target_audit else 100.0
 
         report = await self.generator.generate(

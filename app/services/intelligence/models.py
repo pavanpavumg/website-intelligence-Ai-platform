@@ -13,6 +13,7 @@ from .enums import (
     TechnologyCategory,
     WebsiteType,
 )
+from .seo_models import SEOCategoryDetails, CompetitorSEOComparison
 
 
 class Feature(BaseModel):
@@ -274,6 +275,18 @@ class SEOAnalysis(BaseModel):
     robots: RobotsDetails | None = None
     sitemap: SitemapDetails | None = None
 
+    # New advanced SEO auditing categories (100% additive)
+    technical_seo: SEOCategoryDetails | None = None
+    on_page_seo: SEOCategoryDetails | None = None
+    content_seo: SEOCategoryDetails | None = None
+    eeat_seo: SEOCategoryDetails | None = None
+    local_seo: SEOCategoryDetails | None = None
+    authority_seo: SEOCategoryDetails | None = None
+    serp_seo: SEOCategoryDetails | None = None
+    ux_seo: SEOCategoryDetails | None = None
+
+    competitor_comparisons: list[CompetitorSEOComparison] = Field(default_factory=list)
+
 
 class PerformanceAnalysis(BaseModel):
     """
@@ -359,6 +372,12 @@ class RecommendationItem(BaseModel):
     development_effort: str
     estimated_score_improvement: float
     expected_user_benefit: str | None = None
+
+    # New advanced SEO reporting fields (100% additive)
+    estimated_time: str | None = None
+    expected_seo_improvement: float | None = None
+    expected_business_improvement: str | None = None
+    dependencies: list[str] | None = None
 
 
 class ScoringMethodology(BaseModel):

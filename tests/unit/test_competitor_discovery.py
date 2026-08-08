@@ -486,3 +486,51 @@ async def test_discovery_manager_hybrid_vs_search():
         )
         await manager.discover(req_hybrid)
         assert mock_validator.validate.called
+
+@pytest.mark.asyncio
+async def test_discovery_manager_filters_target_self_match():
+    from unittest.mock import AsyncMock, patch
+    from app.services.competitors import DiscoveryManager
+    from app.services.competitors.models import CompetitorDiscoveryRequest
+    from app.services.competitors.enums import DiscoveryProvider
+    from app.services.competitors.providers.models import SearchResponse, SearchCandidate
+
+    manager = DiscoveryManager()
+    
+    mock_provider = AsyncMock()
+    mock_provider.provider_name = "mock"
+    mock_provider.search.return_value = SearchResponse(
+        query="test",
+        provider="mock",
+        duration_seconds=0.1,
+        candidates=[
+            SearchCandidate(
+                title="Target Self Match",
+                url="https://www.target.com/path",
+                snippet="Snippet",
+                rank=1,
+            ),
+            SearchCandidate(
+                title="Real Competitor",
+                url="https://competitor.com",
+                snippet="Snippet",
+                rank=2,
+            )
+        ],
+        success=True,
+    )
+
+    with patch(
+        "app.services.competitors.manager.DiscoveryProviderFactory.create",
+        return_value=mock_provider,
+    ):
+        req = CompetitorDiscoveryRequest(
+            target_url="https://target.com",
+            max_results=5,
+            provider=DiscoveryProvider.SEARCH,
+        )
+        result = await manager.discover(req)
+        
+        assert len(result.competitors) == 1
+        assert result.competitors[0].name == "Real Competitor"
+        assert str(result.competitors[0].domain) == "https://competitor.com/"

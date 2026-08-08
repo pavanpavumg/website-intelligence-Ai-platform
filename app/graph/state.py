@@ -21,6 +21,18 @@ class AnalysisState(TypedDict):
     comparison_result: NotRequired[dict[str, Any] | None]
     ai_summary: NotRequired[dict[str, Any] | None]
     final_report: NotRequired[dict[str, Any]]
+    target_blog_analysis: NotRequired[dict[str, Any]]
+
+    # ---- new fanned-out SEO sub-analysis fields ----
+    technical_seo_analysis: NotRequired[dict[str, Any]]
+    on_page_seo_analysis: NotRequired[dict[str, Any]]
+    local_seo_analysis: NotRequired[dict[str, Any]]
+    eeat_analysis: NotRequired[dict[str, Any]]
+    content_authority_analysis: NotRequired[dict[str, Any]]
+    entity_intelligence_analysis: NotRequired[dict[str, Any]]
+    search_intent_analysis: NotRequired[dict[str, Any]]
+    serp_analysis: NotRequired[dict[str, Any]]
+    backlink_analysis: NotRequired[dict[str, Any]]
 
     # ---- written by MULTIPLE nodes concurrently -> reducer required ----
     execution_logs: Annotated[list[str], operator.add]

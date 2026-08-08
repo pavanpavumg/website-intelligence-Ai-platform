@@ -78,8 +78,21 @@ class ReportAgent(BaseAgent):
             snapshot = await feature_extractor.extract(snapshot)
             snapshot = await tech_detector.detect(snapshot)
             
-            target_feature_score = len(snapshot.features)
-            target_tech_score = len(snapshot.technologies)
+            detected_features = [f.name for f in snapshot.features]
+            all_expected_features = [
+                "Authentication", "Appointment Booking Wizard", "Doctor Search Filter",
+                "Online Teleconsultation", "Patient Dashboard", "Review Schema",
+                "Informational Blog", "FAQ Accordion", "Testimonial Slider"
+            ]
+            unique_extra = [f for f in detected_features if f not in all_expected_features]
+            total_possible = len(all_expected_features) + len(unique_extra)
+            target_feature_score = round((len(detected_features) / total_possible) * 100, 1) if total_possible > 0 else 0.0
+            
+            detected_tech = [t.name for t in snapshot.technologies]
+            all_expected_tech = ["Google Analytics", "Cloudflare CDN", "Schema.org markup", "Redis Cache", "Image Delivery Optimization"]
+            unique_extra_tech = [t for t in detected_tech if t not in all_expected_tech]
+            total_possible_tech = len(all_expected_tech) + len(unique_extra_tech)
+            target_tech_score = round((len(detected_tech) / total_possible_tech) * 100, 1) if total_possible_tech > 0 else 0.0
 
         target_seo_dict = context.get_output("seo_audit")
         if target_seo_dict and "score" in target_seo_dict:

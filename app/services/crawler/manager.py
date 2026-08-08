@@ -95,6 +95,40 @@ class CrawlerManager:
                         raise CrawlProviderError("Crawler returned None.")
                     if result.status is None:
                         raise CrawlProviderError("Invalid crawler response.")
+                        
+                    # Verify target domain consistency & check for third-party checkout contamination
+                    if result.pages:
+                        from urllib.parse import urlparse
+                        try:
+                            resolved_url = result.pages[0].url
+                            requested_domain = urlparse(str(request.url)).netloc.lower().removeprefix("www.")
+                            resolved_domain = urlparse(str(resolved_url)).netloc.lower().removeprefix("www.")
+                            
+                            # Subdomain/domain redirect compatibility
+                            domains_match = (
+                                resolved_domain == requested_domain
+                                or resolved_domain.endswith("." + requested_domain)
+                                or requested_domain.endswith("." + resolved_domain)
+                            )
+                            
+                            page_title = result.pages[0].title or ""
+                            page_html = result.pages[0].html or ""
+                            
+                            third_party_clues = ["razorpay checkout", "stripe checkout", "paypal checkout"]
+                            is_third_party = any(clue in page_title.lower() for clue in third_party_clues)
+                            
+                            if not domains_match:
+                                raise CrawlProviderError(
+                                    f"Crawl resolved to inconsistent domain: '{resolved_domain}' (expected target: '{requested_domain}')"
+                                )
+                            if is_third_party:
+                                raise CrawlProviderError(
+                                    f"Crawl returned third-party payment checkout widget (title: '{page_title}')"
+                                )
+                        except Exception as parse_exc:
+                            if isinstance(parse_exc, CrawlProviderError):
+                                raise
+                            logger.warning(f"Cache contamination checks skipped due to: {parse_exc}")
                     break
                 except Exception as exc:
                     last_error = exc

@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import asyncio
+from typing import ClassVar
 from loguru import logger
 from app.agents.base.agent import BaseAgent, AgentMetadata, WorkflowContext
 from app.services.intelligence.extractor import ContentExtractor
@@ -62,11 +64,10 @@ class CompetitorAnalysisAgent(BaseAgent):
         comparison_engine = ComparisonEngine()
         seo_analyzer = SEOAnalyzer()
 
-        # 3. Compare each competitor against the target
-        for comp_domain, comp_crawl in competitor_crawls.items():
+        async def process_competitor(comp_domain, comp_crawl):
             comp_pages = comp_crawl.get("pages", [])
             if not comp_pages:
-                continue
+                return None
 
             comp_homepage = comp_pages[0]
             comp_url = comp_crawl.get("root_url") or comp_homepage.get("url") or f"http://{comp_domain}"
@@ -167,8 +168,18 @@ Respond with ONLY the JSON object, no other text."""
                     logger.warning(f"Competitor analysis LLM extraction failed for {comp_domain}: {llm_exc} - using fallback")
 
                 comparison.competitor_audit = comp_seo_audit.model_dump() if hasattr(comp_seo_audit, "model_dump") else comp_seo_audit
-                comparison_results[comp_domain] = comparison.model_dump()
+                return comp_domain, comparison.model_dump()
             except Exception as e:
                 logger.error(f"Failed to compare competitor {comp_domain}: {e}")
+                return None
+
+        # 3. Compare each competitor concurrently
+        tasks = [process_competitor(domain, crawl) for domain, crawl in competitor_crawls.items()]
+        results = await asyncio.gather(*tasks)
+
+        for res in results:
+            if res:
+                domain, comparison_dict = res
+                comparison_results[domain] = comparison_dict
 
         return comparison_results
